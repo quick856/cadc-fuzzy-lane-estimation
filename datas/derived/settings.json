@@ -1,0 +1,17 @@
+{
+  "section_m": 6.5,
+  "min_x_m": 4.5,
+  "max_x_m": 16.0,
+  "window_frames": 7,
+  "maximum_heading_difference_deg": 12.0,
+  "association_gate_m": 0.65,
+  "lane_width_mean_m": 3.375,
+  "lane_width_std_m": 0.15,
+  "lane_width_bounds_m": [
+    2.9,
+    4.0
+  ],
+  "bootstrap_replicates": 200,
+  "bootstrap_block_frames": 2,
+  "seed": 20261201
+}

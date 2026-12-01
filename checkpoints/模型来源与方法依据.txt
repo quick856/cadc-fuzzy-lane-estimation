@@ -1,0 +1,23 @@
+模型来源与方法依据（2026-12-01）
+
+1. 本次使用的模型文件
+culane_dla34.onnx：63,868,504 字节；SHA256：
+e50e749faead640caa422927621d069d7a2e5c84b6f99ee2acde9d4b9718a8f8
+该校验值与 Mr-Nothing-L/clrnet-lane-detection 的 v1.0.0 发布资产完全一致。发布方说明其为基于 CULane 的 CLRNet DLA34 模型，输入为 1×3×320×800。它是第三方 ONNX 导出文件；本项目未实施其与官方 PyTorch 权重的逐层数值一致性验证。
+下载：https://github.com/Mr-Nothing-L/clrnet-lane-detection/releases/download/v1.0.0/culane_dla34.onnx
+校验依据：https://github.com/Mr-Nothing-L/clrnet-lane-detection/releases/expanded_assets/v1.0.0
+
+2. 算法归属与选择
+CLRNet 源自 Zheng 等的“CLRNet: Cross Layer Refinement Network for Lane Detection”（CVPR 2022，898–907），通过跨层逐次细化结合语义信息与精细位置。原算法官方仓库采用 Apache License 2.0；第三方导出仓库的 README 另标称 MIT，未据此改变原算法归属。本项目保留现有可复现的 DLA34 权重，以便把图像检测、米制投影和时序估计分别核查。
+官方论文：https://arxiv.org/abs/2203.10350
+官方代码与许可证：https://github.com/Turoad/CLRNet
+https://raw.githubusercontent.com/Turoad/CLRNet/main/LICENSE
+CLRerNet（Honda、Uchida，WACV 2024，1176–1185）利用 LaneIoU 改进检测置信度与定位质量的一致性，可作为后续对照；其置信度不是道路横向位置的模糊宽度。本次未调用 CLRerNet。两者的 CULane 结果不能直接作为 CADC 雪天精度。
+https://github.com/hirotomusiker/CLRerNet
+
+3. 位置范围的估计性质
+本项目组合 CLRNet 检测、激光雷达路面投影、位姿补偿的时序稳健拟合及块 Bootstrap。测试时增强在同一图像上改变亮度等条件，再比较检测结果；它反映模型对这些输入变化的敏感性。Magalhães、Bernardino（IEEE IV 2023，DOI:10.1109/IV55152.2023.10186713）在自动驾驶目标检测中研究了此思路，其原任务是目标框，不是本项目的车道模糊标定。
+https://researchportal.ulisboa.pt/pt/publications/quantifying-object-detection-uncertainty-in-autonomous-driving-wi/
+块 Bootstrap 对连续帧组成的数据块重复抽样，以保留局部时间相关性；依据为 Künsch（1989），The Jackknife and the Bootstrap for General Stationary Observations，The Annals of Statistics 17(3):1217–1241，DOI:10.1214/aos/1176347265。
+https://projecteuclid.org/journals/annals-of-statistics/volume-17/issue-3/The-Jackknife-and-the-Bootstrap-for-General-Stationary-Observations/10.1214/aos/1176347265.full
+本项目以 Huber 稳健拟合位置作为三角模糊数的中心；下端、上端初取重复估计的 5%、95% 分位数，必要时扩展到包含该中心。这里不再使用 50% 分位数作为中心。将这些数值写成三角隶属函数是本项目的表示选择，Bootstrap 本身不产生模糊隶属度。所得范围表示当前证据、几何模型及明确先验共同作用下的估计变化；没有经独立车道真值验证时，不将其称为已校准的 90% 置信区间。车道宽度先验与单侧缺失补全须随结果一起记录。
