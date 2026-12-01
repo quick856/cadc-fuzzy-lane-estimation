@@ -3,8 +3,8 @@
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 167,
-      "sha256": "e74548af386667fa94389fd1857776db3756ae74423445fad03fa9511ab8a42e"
+      "bytes": 187,
+      "sha256": "6582baf3bb42513c6156b5b9f7cb19f6509488fd6dbd25ea13251bd8b75c3e94"
     },
     {
       "path": ".gitignore",
@@ -1674,7 +1674,7 @@
     {
       "path": "datas/derived/verification.json",
       "bytes": 2156,
-      "sha256": "34113fff5ca5d8079d708e06e59d5e86e75d52d78da1fb265aed017d5db22783"
+      "sha256": "385de0bb5969d3eef459fdd514613b1e6d321389659eea299d3fc5c57a62433d"
     },
     {
       "path": "datas/source_manifest.json",
@@ -1778,8 +1778,8 @@
     },
     {
       "path": "README.txt",
-      "bytes": 6319,
-      "sha256": "68930adb07a3618789cba2acd633501cc65a9340cecd8a61a97c9a0ae88d7668"
+      "bytes": 6527,
+      "sha256": "4eda1cf12cb3961d41168ccd32912bb559646cb9ebae47dbf12870ca2e51de4e"
     },
     {
       "path": "requirements.txt",
@@ -1792,9 +1792,13 @@
       "sha256": "79542349246ef5f25570bbc1cebf853dd9f03e7a9b534728ccd7ce77c38f8f97"
     }
   ],
-  "total_bytes": 353403788,
+  "total_bytes": 353404016,
   "source_data_external_at_runtime": false,
   "model_download_at_runtime": false,
   "notebooks_executed": 3,
-  "git_remote_status": "awaiting_GitHub_authentication"
+  "git_remote_status": "local_only_as_requested",
+  "relocation_check": {
+    "source_hash_validation": true,
+    "fresh_frame31_matches_saved": true
+  }
 }
