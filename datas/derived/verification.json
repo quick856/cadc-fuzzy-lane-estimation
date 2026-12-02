@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "generated_utc": "2026-12-01T14:38:09.409800+00:00",
+  "generated_utc": "2026-12-02T13:39:41.645311+00:00",
   "sources": {
     "files": 315,
     "bytes": 317992996,
@@ -44,7 +44,7 @@
       27,
       28,
       29,
-      46,
+      43,
       47,
       48,
       49,
@@ -54,8 +54,8 @@
     ],
     "status_counts": {
       "no_lane_evidence": 30,
-      "one_side_and_width_prior": 16,
-      "history_only": 17,
+      "one_side_and_width_prior": 17,
+      "history_only": 16,
       "two_sides_observed": 37
     },
     "bootstrap_replicates": 200,
@@ -72,17 +72,17 @@
     "no_evidence_has_no_fabricated_values": true
   },
   "runtime_code": {
-    "python_files": 8,
+    "python_files": 11,
     "parsed_successfully": true,
     "no_absolute_windows_paths": true,
     "no_historical_daily_folder_paths": true
   },
   "derived_sha256": {
     "settings.json": "9680b49fcb7d8ee24b1326aa82bac03db6cd0be1f5b3aa498b5a5d3b0516d739",
-    "lane_estimates.csv": "f47d366b2a53e57b64baecef99acb94662f26e480c5d7a48211b23ceb1822c32",
-    "bootstrap_curves.npz": "7849a7f8f4e0c67d404e48ebc7d27fdae3da771f67cc5cd69479cbe864d797e6",
+    "lane_estimates.csv": "0007076d5c5030d5221a722470326c2ffd0d25fcc8acc3fd08b2d7a3530d045e",
+    "bootstrap_curves.npz": "749fe6cdbde0d8320cfe1bb9befa2de03f39790eab55f250ea347ad2d9811ca1",
     "detections.json": "5032304f6a331ca6c84de02f006329516156bff4616e4ec29090f1a059914df3",
     "ground_quality.csv": "39f2b56fc12b073b895ea4a155b26875e59c2ce5f9078a9bff064945548dd0b4",
-    "summary.json": "40bb52082e4836b4583b0a06443b89c6db8bbd0d24de8df689d5473d6eb1b50c"
+    "summary.json": "358d3bafcba7e2afc95c0aabcb831d1a7ffc2a16eb5c057083e7febc745c4004"
   }
 }

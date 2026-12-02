@@ -1,10 +1,11 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
+  "local_only": true,
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 187,
-      "sha256": "6582baf3bb42513c6156b5b9f7cb19f6509488fd6dbd25ea13251bd8b75c3e94"
+      "bytes": 251,
+      "sha256": "98a511b58faeb5ccdc4430980dba6baa2ea3a6eab7007eb84642b51c51b8f84c"
     },
     {
       "path": ".gitignore",
@@ -27,14 +28,19 @@
       "sha256": "f5cb1582840902bf07d9ee49512808ee10f6a46d7e0f9bc4930845ea36764681"
     },
     {
+      "path": "codes/comparison_figures.py",
+      "bytes": 13305,
+      "sha256": "76b243c9f09694a992949175f60378ed366b4bfbfeed2e1477345d9bdd86476c"
+    },
+    {
       "path": "codes/detector.py",
       "bytes": 3964,
       "sha256": "73aefb678e6146bd76ab32886bf74d1a1d34e7ef6146bdfcbd07939acca3bac8"
     },
     {
       "path": "codes/estimation.py",
-      "bytes": 12266,
-      "sha256": "54a2b0482e43742a74db333ea35d2a98a542018d8cf3eb19d3faf1c883c6eda4"
+      "bytes": 14878,
+      "sha256": "fb74f706c524f78b4f2bbca21a7011f3cfae2ca71b0c0aeb5f6513bb8d3da08e"
     },
     {
       "path": "codes/figures.py",
@@ -47,14 +53,24 @@
       "sha256": "c9d063866d16a6f09a71767fe7ed5fb00128aab3b81c6b7e33b379558b43461f"
     },
     {
+      "path": "codes/motion_fusion.py",
+      "bytes": 23542,
+      "sha256": "54d88a52aee56cb8574308b13e2f6c9296be028dc1566c736de837172f01da96"
+    },
+    {
       "path": "codes/run.py",
-      "bytes": 1146,
-      "sha256": "d4056cc87189f4ba82a8bbec492f00c17985c44d8cb72e670bf94f15ce2c0eca"
+      "bytes": 1819,
+      "sha256": "3380c8e980a40ee318a41285726723e2a99bd95dab2fb6f71f59064a93241962"
     },
     {
       "path": "codes/test_geometry.py",
       "bytes": 8740,
       "sha256": "76c430f263ca47c574709738dbf3e39ca4278e58b2f8be0764442a7188d7fff8"
+    },
+    {
+      "path": "codes/test_motion_fusion.py",
+      "bytes": 8538,
+      "sha256": "a6a7870150d349d1df89ff40b5c50a56ea1446e4dc6f5bc24eb1f7bb44d67220"
     },
     {
       "path": "codes/validation.py",
@@ -1633,8 +1649,8 @@
     },
     {
       "path": "datas/derived/bootstrap_curves.npz",
-      "bytes": 441025,
-      "sha256": "7849a7f8f4e0c67d404e48ebc7d27fdae3da771f67cc5cd69479cbe864d797e6"
+      "bytes": 441073,
+      "sha256": "749fe6cdbde0d8320cfe1bb9befa2de03f39790eab55f250ea347ad2d9811ca1"
     },
     {
       "path": "datas/derived/detections.json",
@@ -1653,13 +1669,68 @@
     },
     {
       "path": "datas/derived/lane_estimates.csv",
-      "bytes": 23783,
-      "sha256": "f47d366b2a53e57b64baecef99acb94662f26e480c5d7a48211b23ceb1822c32"
+      "bytes": 27227,
+      "sha256": "0007076d5c5030d5221a722470326c2ffd0d25fcc8acc3fd08b2d7a3530d045e"
+    },
+    {
+      "path": "datas/derived/motion_fusion/comparison_summary.json",
+      "bytes": 5144,
+      "sha256": "99000e2b51e721eef3597a52aa2707a056a2290c28eec5c5144acdef16f96974"
+    },
+    {
+      "path": "datas/derived/motion_fusion/holdout_curves.npz",
+      "bytes": 162281,
+      "sha256": "84b0970b5ab0b81efd8a5458a50aba5f6ee210ebebdb88d8fae77a1c4f74dacb"
+    },
+    {
+      "path": "datas/derived/motion_fusion/holdout_errors.csv",
+      "bytes": 5240,
+      "sha256": "d0234108b2348f0eca59985af7d167ae5bdc0da513af4d458f7d5f4b23cf59f1"
+    },
+    {
+      "path": "datas/derived/motion_fusion/holdout_windows.csv",
+      "bytes": 344,
+      "sha256": "a0816dcfbd533901db1b22581d39913db665d69c4e02933d4c9aba1339f1b4d8"
+    },
+    {
+      "path": "datas/derived/motion_fusion/lane_maps.json",
+      "bytes": 454149,
+      "sha256": "7e7e755533a09d9cdcf609d4ac1026293c5a2d70b133106e187c5c14f1ade7f6"
+    },
+    {
+      "path": "datas/derived/motion_fusion/method_curves.npz",
+      "bytes": 32992604,
+      "sha256": "0e6a2a24bc5664e6c9c17bc56d167576a37d28e2c57908d4880b2d86e8c15bf8"
+    },
+    {
+      "path": "datas/derived/motion_fusion/method_estimates.csv",
+      "bytes": 51446,
+      "sha256": "e3f2f6934ae1dd3f9892145ff4a393364ad2eb5c372494ac8e5a4364fc6c0652"
+    },
+    {
+      "path": "datas/derived/motion_fusion/notebook_verification.json",
+      "bytes": 121,
+      "sha256": "e9f2c034d7a0fb2b0246f8a6a883ae68e3f4c95e5262d9e4eecb29706865357b"
+    },
+    {
+      "path": "datas/derived/motion_fusion/original_image_reference_audit.json",
+      "bytes": 15955,
+      "sha256": "b829f8294c26e033555e8c0d219b34844385cb7caff8017de2c58deb43edb730"
+    },
+    {
+      "path": "datas/derived/motion_fusion/release_reproduction.json",
+      "bytes": 166,
+      "sha256": "601a194da64b4cb086241ce65140a5948ecaab77f963b1e2eb41fba25eb6f8b4"
+    },
+    {
+      "path": "datas/derived/motion_fusion/verification.json",
+      "bytes": 400,
+      "sha256": "f657e550aacb06e691873e176ad8d1181f095084dac17e35433d38d68891fd39"
     },
     {
       "path": "datas/derived/notebook_verification.json",
-      "bytes": 384,
-      "sha256": "311ed2334b62111921034f9d10b6bfb9b416935b7540e185828fab29a468525b"
+      "bytes": 520,
+      "sha256": "b2f6b56c77fea4fe8eedcb5bd045f3e047207f19a8bbdaf44239d19e92e0cfa5"
     },
     {
       "path": "datas/derived/settings.json",
@@ -1669,12 +1740,12 @@
     {
       "path": "datas/derived/summary.json",
       "bytes": 598,
-      "sha256": "40bb52082e4836b4583b0a06443b89c6db8bbd0d24de8df689d5473d6eb1b50c"
+      "sha256": "358d3bafcba7e2afc95c0aabcb831d1a7ffc2a16eb5c057083e7febc745c4004"
     },
     {
       "path": "datas/derived/verification.json",
-      "bytes": 2156,
-      "sha256": "385de0bb5969d3eef459fdd514613b1e6d321389659eea299d3fc5c57a62433d"
+      "bytes": 2157,
+      "sha256": "a6488e2456c7b6cfc8b629bac457f2bf49c4693404a8145365758531a9ed11ce"
     },
     {
       "path": "datas/source_manifest.json",
@@ -1684,7 +1755,7 @@
     {
       "path": "figs/final/lane_position_overlays.pdf",
       "bytes": 737579,
-      "sha256": "c4ff9bb7d4d1e4b1c73c8825316c5ed99bd14a4d83fd571b24c7df5359e61915"
+      "sha256": "9d73a5ea09ea0d146fe84749613f1bbfd34ae874d63cc5ccd0c26ebe08f9328e"
     },
     {
       "path": "figs/final/lane_position_overlays.png",
@@ -1693,18 +1764,18 @@
     },
     {
       "path": "figs/final/lane_positions_over_time.pdf",
-      "bytes": 21251,
-      "sha256": "bd260c5016ed8cddf233ed74bb7b8f6d75a4984b63afcb65ab22b4420bb0e7f7"
+      "bytes": 21426,
+      "sha256": "6efdcc1741ed20d91992be63592cbe129e75c265e0aedb8342f9c87f79aa295e"
     },
     {
       "path": "figs/final/lane_positions_over_time.png",
-      "bytes": 291651,
-      "sha256": "fe10b9bb1bfb99f7dd63371890081dadfd1111cd7a8a4bbce3d7a80cf57f0b13"
+      "bytes": 375087,
+      "sha256": "f4f17d7a72f9f3f0d4e7c473be8d6747c1795ccbaf9b9db4908d7decec57a71a"
     },
     {
       "path": "figs/final/metric_lane_geometry.pdf",
       "bytes": 22328,
-      "sha256": "6710df7a98667ff11f2e7538c6113d87e80ac216a8d76f81bfba116e5f2c61d8"
+      "sha256": "d9d0c1a69a13ebdd9c12653a520643ddf88ae08c1db72f3719776e946a9bf6a6"
     },
     {
       "path": "figs/final/metric_lane_geometry.png",
@@ -1712,19 +1783,84 @@
       "sha256": "84401503283a9501e95248d4f0bb1ccea648364c10590cf3fb2b4820840ccc1e"
     },
     {
+      "path": "figs/final/motion_fusion/figure_metadata.json",
+      "bytes": 1301,
+      "sha256": "b87e6514ad17e455ed919e5a1d33adeaf999d23bb645c28f5d935510216d386a"
+    },
+    {
+      "path": "figs/final/motion_fusion/fusion_overlays.pdf",
+      "bytes": 758455,
+      "sha256": "73e4ff3452b32011e74eabb2366a5d7f1082cec1524764a00a1996b5b92d7342"
+    },
+    {
+      "path": "figs/final/motion_fusion/fusion_overlays.png",
+      "bytes": 5615884,
+      "sha256": "9f2c191d8ec3f7dc7fa614d316b1c1cde4192af1b988c14da077887ea58f0b09"
+    },
+    {
+      "path": "figs/final/motion_fusion/heldout_observation_consistency.pdf",
+      "bytes": 25285,
+      "sha256": "a24ddc53ffe4d0c472e408861527a4ec1f8ab14b15d30b20c2a7c61bdbca8509"
+    },
+    {
+      "path": "figs/final/motion_fusion/heldout_observation_consistency.png",
+      "bytes": 133483,
+      "sha256": "9e3398f020c6aad77bfdf87d5c172f526817108d8363209ae2a1cedc9b73eb2a"
+    },
+    {
+      "path": "figs/final/motion_fusion/image_overlays.pdf",
+      "bytes": 758243,
+      "sha256": "c44c388ef243145913f157d9c753a42383cbdaf021a9eaaa2d52f2008e0ca09f"
+    },
+    {
+      "path": "figs/final/motion_fusion/image_overlays.png",
+      "bytes": 5624988,
+      "sha256": "44091ba86d246d55af38002c02eb36fb22b23e3fa1d354f1cd6f9a76ecabf133"
+    },
+    {
+      "path": "figs/final/motion_fusion/motion_overlays.pdf",
+      "bytes": 758340,
+      "sha256": "ad4fd4f100f7a2fe9569edf90daf9865aaa775aa26dd2eea21251fbcb57864c9"
+    },
+    {
+      "path": "figs/final/motion_fusion/motion_overlays.png",
+      "bytes": 5616700,
+      "sha256": "54a936a3c5d4e9f2a1f9d02761c41a519cbf9a1d43d647cc5a90f2e9d110f7f6"
+    },
+    {
+      "path": "figs/final/motion_fusion/positions_and_fuzzy_ranges.pdf",
+      "bytes": 34723,
+      "sha256": "88e5290a9f5f65379f9a3671a3e0ba95a38f5a8e4084b87810fb1f8a466fce2d"
+    },
+    {
+      "path": "figs/final/motion_fusion/positions_and_fuzzy_ranges.png",
+      "bytes": 602929,
+      "sha256": "44b7218ba4f59cb0d97a28b6085dc09bc199e6256f21a59a4ee4db60515836bd"
+    },
+    {
+      "path": "figs/final/motion_fusion/world_lane_map.pdf",
+      "bytes": 22079,
+      "sha256": "98b854fbf737cc76310af3e117fe41a809fd10e4ddd4fd33e3ad1c34d9139291"
+    },
+    {
+      "path": "figs/final/motion_fusion/world_lane_map.png",
+      "bytes": 165241,
+      "sha256": "19fff2255b46de5f7979387c6a47ef5587f3573016b2aadfcac6803d7fe1e37f"
+    },
+    {
       "path": "figs/final/uncertainty_widths.pdf",
-      "bytes": 18851,
-      "sha256": "8e1924bbb82ec6ed607e0799c049ef3e430e1efeed399d43a33254cbef6763a7"
+      "bytes": 18802,
+      "sha256": "46b868e0e5999abc9707644b2043026c74658d1d61a72f965344bc16ac49f100"
     },
     {
       "path": "figs/final/uncertainty_widths.png",
-      "bytes": 191311,
-      "sha256": "15e9283df16e29f4bd9824f47076c55cdd6e939328d76392426dad40c07a18c7"
+      "bytes": 193931,
+      "sha256": "b77d0d193de587563a3bceaa3b290b9ebf669937c562789fd53e843c3e891bec"
     },
     {
       "path": "figs/intermediate/clrnet_candidates.pdf",
       "bytes": 722663,
-      "sha256": "3aa3d8005f584c5377f8b08dfd02b09476161f65257203b698bbb1e60ab579ff"
+      "sha256": "dfb4787e988e0cc9d34a11687c1248d62a6719c7dcb7cb7067eed33b010353f0"
     },
     {
       "path": "figs/intermediate/clrnet_candidates.png",
@@ -1734,7 +1870,7 @@
     {
       "path": "figs/intermediate/lidar_road_surface.pdf",
       "bytes": 58698,
-      "sha256": "c36bd9878c25f43dc1fd260d99ae27cd7b082cf801def3d45f900c13f5af87f8"
+      "sha256": "9716048615c8844702985636648dfa6d0c423b9b2dc50bcea82086f53662dc0a"
     },
     {
       "path": "figs/intermediate/lidar_road_surface.png",
@@ -1773,13 +1909,18 @@
     },
     {
       "path": "notebooks/03_时序融合与模糊估计.ipynb",
-      "bytes": 5343443,
-      "sha256": "c205b58d0e9495dc69ed3cb1591592d25d8ea677600b5811b451cfcd50ae7273"
+      "bytes": 5458143,
+      "sha256": "4842fb38d39fe099fb9e9944c832524daf8c7d3667ab9b1abb44cb5d1c323cef"
+    },
+    {
+      "path": "notebooks/04_图像运动融合与留出对比.ipynb",
+      "bytes": 8306797,
+      "sha256": "8ae2eee9017bb73850f9c41ae31ad60b7fd5ce6018a21cef9dba901cdd23eb96"
     },
     {
       "path": "README.txt",
-      "bytes": 6527,
-      "sha256": "4eda1cf12cb3961d41168ccd32912bb559646cb9ebae47dbf12870ca2e51de4e"
+      "bytes": 5541,
+      "sha256": "b2527f32b24fe272e1f3ab18dbeaa0033bfec480133fe0bafe0ea8d7efcb3913"
     },
     {
       "path": "requirements.txt",
@@ -1788,17 +1929,8 @@
     },
     {
       "path": "方法选择与后续融合方案.txt",
-      "bytes": 6307,
-      "sha256": "79542349246ef5f25570bbc1cebf853dd9f03e7a9b534728ccd7ce77c38f8f97"
+      "bytes": 2525,
+      "sha256": "44c0c7b9f6161be2128f70a9d093ab2aa1365a02c30bffae86d56c9ac8b9a3ba"
     }
-  ],
-  "total_bytes": 353404016,
-  "source_data_external_at_runtime": false,
-  "model_download_at_runtime": false,
-  "notebooks_executed": 3,
-  "git_remote_status": "local_only_as_requested",
-  "relocation_check": {
-    "source_hash_validation": true,
-    "fresh_frame31_matches_saved": true
-  }
+  ]
 }

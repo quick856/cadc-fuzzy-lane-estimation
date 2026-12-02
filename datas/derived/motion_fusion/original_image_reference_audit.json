@@ -1,0 +1,363 @@
+{
+  "audit_date": "2026-12-02",
+  "scope": "CADC 2019_02_27/0027 image_00 selected original snow images",
+  "review_kind": "assistant visual audit of original images; not a completed expert lane-ground-truth annotation",
+  "protocol": {
+    "source": "Unmodified 1280x1024 labeled PNG files. Labeled is the official release name, not lane annotations.",
+    "prediction_files_read_during_this_audit": false,
+    "clear_weather_reference_used": false,
+    "coordinate_convention": "Original image pixels: u rightwards from left edge, v downwards from top edge; no coordinates are supplied where paint identity cannot be established.",
+    "inspection": "Two contact sheets plus original-resolution images; contact sheets crop y=0..753, original-resolution inspection covers the full image.",
+    "acceptance": "Only an identifiable painted longitudinal boundary of the ego lane with a reliable visible centreline can receive reference points. Tyre tracks, snow ridges, curbs, lane-width assumptions and model predictions cannot supply missing paint labels."
+  },
+  "summary": {
+    "frames_reviewed": 14,
+    "eligible_ego_lane_reference_frames": 0,
+    "reliable_ego_lane_reference_points": 0,
+    "true_lane_position_rmse_available": false,
+    "reason_zh": "这14帧未提供能够从雪天原图可靠点选的本车左右油漆标线参考；当前审计不能生成真实车道位置RMSE。",
+    "possible_evaluation_zh": "可做有明确身份的非目标路面标记局部几何核查、跨帧一致性和人工场景可用性检查；这些不能替代本车车道线定位准确率。"
+  },
+  "frames": [
+    {
+      "frame": 20,
+      "time_s": 6.0,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000020.png",
+      "source_sha256": "9e39ab55c7fb6b5adb359039b1f42149c7802dba28c1b5ed916fe6a9327d07a3",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "ambiguous",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "中央可见浅色细带和横向浅色块，但与压实雪面、轮迹边缘混合；不能确定为本车左右油漆分界线。右侧近车还遮挡部分路面。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": false,
+      "non_target_feature_note_zh": null
+    },
+    {
+      "frame": 25,
+      "time_s": 7.5,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000025.png",
+      "source_sha256": "5c20ddc178ca9775523d1f910850f5362ec93d7d1a889e700848440d82635314",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "ambiguous",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "与20帧相似，中央浅色形状存在，但缺少足以区分油漆与积雪的连续边缘及明确左右标线身份。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": false,
+      "non_target_feature_note_zh": null
+    },
+    {
+      "frame": 31,
+      "time_s": 9.3,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000031.png",
+      "source_sha256": "e97a89bc9b0f3870fdc3f120d379b23692641422bdf05133398b457334d19cbd",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "ambiguous",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "中央浅色条状、矩形纹理较明显；可见轮迹及右侧车辆，但无法可靠建立本车左右油漆边界的连续像素点列。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": false,
+      "non_target_feature_note_zh": null
+    },
+    {
+      "frame": 35,
+      "time_s": 10.5,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000035.png",
+      "source_sha256": "aa116a46d14fdc9af8d8b88ed24a5ac45b944b1b4a38b4fc2c4c0f19dd0e7c80",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "车辆前方有多条明暗相间的纵向纹理，积雪覆盖严重；无法确认哪些属于油漆分界线。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": false,
+      "non_target_feature_note_zh": null
+    },
+    {
+      "frame": 37,
+      "time_s": 11.1,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000037.png",
+      "source_sha256": "5b10096b53d555cb11cebfca449274d470657d69ee84ac620cffa96e92b85c0d",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "可见行驶方向和轮迹，右侧车辆附近也有雪面明暗带；未辨识出可独立标注的本车油漆边界。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": false,
+      "non_target_feature_note_zh": null
+    },
+    {
+      "frame": 40,
+      "time_s": 12.0,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000040.png",
+      "source_sha256": "a0bc21e1101229ee17eda361386b9500998005f39c9234957d1d99be3cb425aa",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "进入路口区域，左下方能见绿色路面涂装；这是其他路面标记，不是本车当前左右纵向车道分界线。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": true,
+      "non_target_feature_note_zh": "路口绿色涂装；50和53帧还可见相邻斜向白色道路标记，不作当前纵向车道边界标签。"
+    },
+    {
+      "frame": 45,
+      "time_s": 13.5,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000045.png",
+      "source_sha256": "9eff7000c4419e8e3f6c6b2efd47d759b2762531667a5b3f01b6133448f2b1d2",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "转向中的路口视角，绿色涂装及交错车辙可见；无法把路口标记可靠指定为当前车道左右边界。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": true,
+      "non_target_feature_note_zh": "路口绿色涂装；50和53帧还可见相邻斜向白色道路标记，不作当前纵向车道边界标签。"
+    },
+    {
+      "frame": 50,
+      "time_s": 15.0,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000050.png",
+      "source_sha256": "b28bd351a127e400ecb916e10146f4f8f23beb568a329b507602b1e6fba7dd34",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "绿色路面涂装及相邻斜向白色道路标记明显，可确认存在路面涂装；它们横跨当前转向区域，不能作为本车左右纵向标线参考。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": true,
+      "non_target_feature_note_zh": "路口绿色涂装；50和53帧还可见相邻斜向白色道路标记，不作当前纵向车道边界标签。"
+    },
+    {
+      "frame": 53,
+      "time_s": 15.9,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000053.png",
+      "source_sha256": "af3eefbb9db6aac2ad2322dfb4fb892486b10b17bbf6153107dccf28c050e5f2",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "绿色涂装残段及斜向白色标记位于近处路口；前向新道路主要是雪面与轮迹，不能把近处路口标记转作新道路左右车道线。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": true,
+      "non_target_feature_note_zh": "路口绿色涂装；50和53帧还可见相邻斜向白色道路标记，不作当前纵向车道边界标签。"
+    },
+    {
+      "frame": 60,
+      "time_s": 18.0,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000060.png",
+      "source_sha256": "d24a428b0d9efaab06ba0f2f854958abb24523da00c31d9ec749c260e2f0e592",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "转弯后道路覆盖积雪，多个暗色纵向带为轮迹候选；无足够证据确定本车左右油漆分界线。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": false,
+      "non_target_feature_note_zh": null
+    },
+    {
+      "frame": 65,
+      "time_s": 19.5,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000065.png",
+      "source_sha256": "c7264d335d69e934601d54d77e757a3a28014247d4e3116e05fe3a70b506117d",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "路面存在多组纵向轮迹、压雪带，左右积雪路缘较明显，但油漆标线身份和像素位置无法可靠确定。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": false,
+      "non_target_feature_note_zh": null
+    },
+    {
+      "frame": 77,
+      "time_s": 23.1,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000077.png",
+      "source_sha256": "69a362e7c6f20c62129b6ed555e5c79d34c4c6aace5236fd455936297d6bc09d",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "左侧明显边缘为雪堆/路缘，前方与右侧车辆能够辅助判断交通方向；这不足以把轮迹或雪堆边缘作为油漆标线。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": false,
+      "non_target_feature_note_zh": null
+    },
+    {
+      "frame": 85,
+      "time_s": 25.5,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000085.png",
+      "source_sha256": "566f5488812fd93681be15f4f2b1b97b7a6db1a1ce225a9bf28170c8f157d7ce",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "本车前方和右侧均有车辆，路面轮迹可见，左侧为雪堆边缘；没有可靠可点选的左右油漆标线。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": false,
+      "non_target_feature_note_zh": null
+    },
+    {
+      "frame": 95,
+      "time_s": 28.5,
+      "source_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\cadc\\2019_02_27\\0027\\labeled\\image_00\\data\\0000000095.png",
+      "source_sha256": "07df10e8c195fc00bc09366777ebb21d2623b12fe9bc14b6b04bc976d5ec8d8a",
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "reviewed_at_original_resolution": true,
+      "target_lane_paint_visibility": "not_reliably_identifiable",
+      "target_lane_reference_eligible": false,
+      "reason_zh": "前车遮挡较多，近处雪面上有轮迹与明暗纹理，左右油漆分界线无法可靠识别。",
+      "left_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "right_marking": {
+        "points_uv": [],
+        "visibility": "not_reliably_identifiable"
+      },
+      "non_target_road_paint_visible": false,
+      "non_target_feature_note_zh": null
+    }
+  ],
+  "contact_sheets": [
+    "raw_contact_1.jpg",
+    "raw_contact_2.jpg"
+  ]
+}

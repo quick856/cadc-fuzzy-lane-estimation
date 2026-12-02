@@ -1,0 +1,10 @@
+{
+  "method_curves.npz": {
+    "keys": 709,
+    "matches_daily_run": true
+  },
+  "holdout_curves.npz": {
+    "keys": 145,
+    "matches_daily_run": true
+  }
+}

@@ -3,8 +3,8 @@
   "status_counts": {
     "two_sides_observed": 37,
     "no_lane_evidence": 30,
-    "history_only": 17,
-    "one_side_and_width_prior": 16
+    "one_side_and_width_prior": 17,
+    "history_only": 16
   },
   "method": "CLRNet + LiDAR ground projection + pose-compensated Huber fit + block bootstrap",
   "interval": "Huber estimate as centre; 5/95% bootstrap endpoints expanded to include centre; triangular membership is a representation choice",

@@ -115,6 +115,48 @@ def block_resample(frames,block,rng):
         out.extend(frames[start:start+block])
     return out[:len(frames)]
 
+def record_lane_reason(xyz, side, cfg):
+    """Validate a stored marking in the current vehicle coordinate frame.
+
+    Sign and implied-centre limits match the single-line checks in select_lanes.
+    The reported cross-section must lie inside the actual observed x span.
+    """
+    xyz=np.asarray(xyz)
+    if len(xyz)<4 or not np.isfinite(xyz).all():
+        return 'insufficient_finite_points'
+    section=cfg['section_m']
+    if not xyz[:,0].min()<=section<=xyz[:,0].max():
+        return 'section_outside_observed_support'
+    if np.ptp(xyz[:,0])<1.e-6:
+        return 'insufficient_longitudinal_span'
+    at=float(np.polyfit(xyz[:,0]-section,xyz[:,1],1)[1])
+    implied_centre=at-side*cfg['lane_width_mean_m']/2
+    if side*at<=.35 or abs(implied_centre)>=cfg['lane_width_mean_m']/2-.35:
+        return 'marking_outside_current_lane'
+    return None
+
+
+def fitted_lane_reason(beta, records, cfg):
+    """Require the fitted current-lane cross-section to contain the vehicle."""
+    if not np.isfinite(beta).all():
+        return 'nonfinite_lane_fit'
+    centre,width=float(beta[0]),float(beta[3])
+    if not cfg['lane_width_bounds_m'][0]<=width<=cfg['lane_width_bounds_m'][1]:
+        return 'fitted_width_outside_domain'
+    left,right=centre+width/2,centre-width/2
+    sides=set(record['side'] for record in records)
+    if len(sides)==2:
+        if not left>.3 or not right<-.3 or abs(centre)>1.65:
+            return 'fitted_lane_does_not_contain_vehicle'
+    elif not left>.35 or not right<-.35:
+        return 'fitted_lane_does_not_contain_vehicle'
+    for side in sides:
+        x=np.concatenate([record['xyz'][:,0] for record in records if record['side']==side])
+        if not x.min()<=cfg['section_m']<=x.max():
+            return 'section_outside_observed_support'
+    return None
+
+
 def estimate_sequence(root,config=None):
     root=Path(root); cfg=dict(DEFAULTS); cfg.update(config or {})
     g=Geometry(root/'datas/cadc')
@@ -138,7 +180,7 @@ def estimate_sequence(root,config=None):
             for r in group['rows']:
                 current.append(dict(r,side=side,weight=r['score']/count))
         record_history[frame]=current
-        records=[]
+        records=[]; rejection_reasons=[]
         for old in frames[max(0,frames.index(frame)-cfg['window_frames']+1):frames.index(frame)+1]:
             rotation=g.poses_world_lidar[frame,:3,:3].T@g.poses_world_lidar[old,:3,:3]
             if abs(np.rad2deg(np.arctan2(rotation[1,0],rotation[0,0])))>cfg['maximum_heading_difference_deg']:
@@ -148,6 +190,10 @@ def estimate_sequence(root,config=None):
                 valid=(xyz[:,0]>=cfg['min_x_m'])&(xyz[:,0]<=cfg['max_x_m'])
                 xyz=xyz[valid]
                 if len(xyz)<4: continue
+                reason=record_lane_reason(xyz,source['side'],cfg)
+                if reason is not None:
+                    rejection_reasons.append(reason)
+                    continue
                 target=next((c for s,c in selected if s==source['side']),None)
                 if target is not None:
                     at=np.polyfit(xyz[:,0]-cfg['section_m'],xyz[:,1],1)[1]
@@ -157,10 +203,18 @@ def estimate_sequence(root,config=None):
         plane_rows.append(dict(frame=frame,**{k:v for k,v in ground[frame].quality.items() if isinstance(v,(int,float,str))}))
         if not records:
             rows.append(dict(frame=frame,time_s=g.timestamps_s[frame],status='no_lane_evidence',
-                             current_sides=len(selected),history_frames=0))
+                             current_sides=0,history_frames=0,
+                             reason=';'.join(sorted(set(rejection_reasons))) if rejection_reasons else
+                                    'no_accepted_current_or_history_observation'))
             previous=None; previous_frame=None
             continue
         beta,residual=robust_fit(records,cfg)
+        reason=fitted_lane_reason(beta,records,cfg)
+        if reason is not None:
+            rows.append(dict(frame=frame,time_s=g.timestamps_s[frame],status='no_lane_evidence',
+                             current_sides=0,history_frames=0,reason=reason))
+            previous=None; previous_frame=None
+            continue
         bootstrap=[]; rng=np.random.default_rng(cfg['seed']+frame)
         history=sorted(set(r['frame'] for r in records))
         for _ in range(cfg['bootstrap_replicates']):
@@ -192,7 +246,8 @@ def estimate_sequence(root,config=None):
         row=dict(frame=frame,time_s=g.timestamps_s[frame],status='two_sides_observed' if len(selected)==2 else
                  'one_side_and_width_prior' if len(selected)==1 else 'history_only',
                  current_sides=len(selected),history_frames=len(history),fit_rmse_m=residual,
-                 c0=beta[0],slope=beta[1],curvature_coefficient=beta[2],width=beta[3])
+                 c0=beta[0],slope=beta[1],curvature_coefficient=beta[2],width=beta[3],
+                 reason='accepted_current_lane_geometry' if selected else 'valid_history_in_current_lane')
         for name,side in [('left',1),('centre',0),('right',-1)]:
             distribution=bootstrap[:,0]+side*bootstrap[:,3]/2
             lo,hi=np.quantile(distribution,[.05,.95])
