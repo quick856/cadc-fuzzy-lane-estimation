@@ -1,0 +1,800 @@
+[
+  {
+    "frame": 40,
+    "coefficients_z_ax_by_c": [
+      -0.013878124475397362,
+      -0.003806591247766722,
+      -2.2793831318050435
+    ],
+    "quality": {
+      "candidate_count": 1132,
+      "inlier_count": 875,
+      "inlier_fraction": 0.7729681978798587,
+      "orthogonal_rmse_m": 0.020241454154783737,
+      "orthogonal_median_abs_m": 0.006127854479018424,
+      "vertical_robust_scale_m": 0.00869990069055589,
+      "tilt_deg": 0.8244699201986729,
+      "x_span_m": 12.475044250488281,
+      "y_span_m": 6.994234800338745,
+      "height_at_6_5m_m": -2.3695909408951263,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 471,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 42,
+    "coefficients_z_ax_by_c": [
+      -0.012283069973489887,
+      -0.00821483703998771,
+      -2.2739096314594525
+    ],
+    "quality": {
+      "candidate_count": 1194,
+      "inlier_count": 926,
+      "inlier_fraction": 0.7755443886097152,
+      "orthogonal_rmse_m": 0.02305741703548172,
+      "orthogonal_median_abs_m": 0.018334229610025066,
+      "vertical_robust_scale_m": 0.026138589880073174,
+      "tilt_deg": 0.8465935161369742,
+      "x_span_m": 12.248584747314453,
+      "y_span_m": 6.9604270458221436,
+      "height_at_6_5m_m": -2.3537495862871367,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 473,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 44,
+    "coefficients_z_ax_by_c": [
+      -0.007182689751778916,
+      -0.01239019441329603,
+      -2.2762990751860457
+    ],
+    "quality": {
+      "candidate_count": 1287,
+      "inlier_count": 916,
+      "inlier_fraction": 0.7117327117327117,
+      "orthogonal_rmse_m": 0.026314165776659966,
+      "orthogonal_median_abs_m": 0.021403079234395994,
+      "vertical_robust_scale_m": 0.031019391286939944,
+      "tilt_deg": 0.8205105873227457,
+      "x_span_m": 11.772865295410156,
+      "y_span_m": 6.980310440063477,
+      "height_at_6_5m_m": -2.322986558572609,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 475,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 46,
+    "coefficients_z_ax_by_c": [
+      -0.00546069044310253,
+      -0.014722745732397957,
+      -2.29078522916141
+    ],
+    "quality": {
+      "candidate_count": 1332,
+      "inlier_count": 913,
+      "inlier_fraction": 0.6854354354354354,
+      "orthogonal_rmse_m": 0.027407384371563655,
+      "orthogonal_median_abs_m": 0.01906298421818242,
+      "vertical_robust_scale_m": 0.028349429818629614,
+      "tilt_deg": 0.8996310567994503,
+      "x_span_m": 14.485395431518555,
+      "y_span_m": 6.954759359359741,
+      "height_at_6_5m_m": -2.3262797170415763,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 477,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 48,
+    "coefficients_z_ax_by_c": [
+      -0.008118477907642679,
+      -0.015622424997800977,
+      -2.280549676342486
+    ],
+    "quality": {
+      "candidate_count": 1251,
+      "inlier_count": 853,
+      "inlier_fraction": 0.6818545163868905,
+      "orthogonal_rmse_m": 0.02265949679271259,
+      "orthogonal_median_abs_m": 0.016942798735006814,
+      "vertical_robust_scale_m": 0.021508348438451945,
+      "tilt_deg": 1.008643025216329,
+      "x_span_m": 11.92646598815918,
+      "y_span_m": 6.802403688430786,
+      "height_at_6_5m_m": -2.3333197827421635,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 479,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 50,
+    "coefficients_z_ax_by_c": [
+      -0.002140742325229075,
+      -0.02861724575506086,
+      -2.3059142560244084
+    ],
+    "quality": {
+      "candidate_count": 1159,
+      "inlier_count": 894,
+      "inlier_fraction": 0.7713546160483176,
+      "orthogonal_rmse_m": 0.03176700852696057,
+      "orthogonal_median_abs_m": 0.02356367588926611,
+      "vertical_robust_scale_m": 0.033864802539829,
+      "tilt_deg": 1.6437775538228983,
+      "x_span_m": 14.464250564575195,
+      "y_span_m": 6.570932149887085,
+      "height_at_6_5m_m": -2.3198290811383973,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 481,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 52,
+    "coefficients_z_ax_by_c": [
+      -0.0015792586878434936,
+      -0.03162273106757896,
+      -2.3051768102951975
+    ],
+    "quality": {
+      "candidate_count": 1145,
+      "inlier_count": 918,
+      "inlier_fraction": 0.8017467248908297,
+      "orthogonal_rmse_m": 0.03096883107150411,
+      "orthogonal_median_abs_m": 0.024394573092738403,
+      "vertical_robust_scale_m": 0.03649236443670381,
+      "tilt_deg": 1.8135012101965275,
+      "x_span_m": 14.48952865600586,
+      "y_span_m": 6.983588695526123,
+      "height_at_6_5m_m": -2.31544199176618,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 483,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 54,
+    "coefficients_z_ax_by_c": [
+      -0.0026035160535804536,
+      -0.03251603775828871,
+      -2.2842474533238466
+    ],
+    "quality": {
+      "candidate_count": 1187,
+      "inlier_count": 946,
+      "inlier_fraction": 0.7969671440606572,
+      "orthogonal_rmse_m": 0.03294062075518033,
+      "orthogonal_median_abs_m": 0.02414060899410675,
+      "vertical_robust_scale_m": 0.03544380887523719,
+      "tilt_deg": 1.8683316392327078,
+      "x_span_m": 14.464645385742188,
+      "y_span_m": 6.7396321296691895,
+      "height_at_6_5m_m": -2.3011703076721197,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 485,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 56,
+    "coefficients_z_ax_by_c": [
+      -0.001990282719415155,
+      -0.02972234811239982,
+      -2.2696993611920777
+    ],
+    "quality": {
+      "candidate_count": 1238,
+      "inlier_count": 988,
+      "inlier_fraction": 0.7980613893376414,
+      "orthogonal_rmse_m": 0.03439736035140595,
+      "orthogonal_median_abs_m": 0.024606023915524355,
+      "vertical_robust_scale_m": 0.03669619892271636,
+      "tilt_deg": 1.7062742765262393,
+      "x_span_m": 14.438438415527344,
+      "y_span_m": 6.966851711273193,
+      "height_at_6_5m_m": -2.282636198868276,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 487,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 58,
+    "coefficients_z_ax_by_c": [
+      -0.005208895656193894,
+      -0.027686974729049574,
+      -2.2722655661845996
+    ],
+    "quality": {
+      "candidate_count": 1078,
+      "inlier_count": 894,
+      "inlier_fraction": 0.8293135435992579,
+      "orthogonal_rmse_m": 0.033835904486008136,
+      "orthogonal_median_abs_m": 0.02857189955904227,
+      "vertical_robust_scale_m": 0.03998587476266473,
+      "tilt_deg": 1.6137500933532871,
+      "x_span_m": 14.47589111328125,
+      "y_span_m": 6.919564723968506,
+      "height_at_6_5m_m": -2.30612338794986,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 489,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 60,
+    "coefficients_z_ax_by_c": [
+      -0.007855553454387737,
+      -0.02667765126930366,
+      -2.2649768580696383
+    ],
+    "quality": {
+      "candidate_count": 988,
+      "inlier_count": 902,
+      "inlier_fraction": 0.9129554655870445,
+      "orthogonal_rmse_m": 0.03468774285559476,
+      "orthogonal_median_abs_m": 0.02959870949181842,
+      "vertical_robust_scale_m": 0.04211177391899545,
+      "tilt_deg": 1.592996054514958,
+      "x_span_m": 14.472408294677734,
+      "y_span_m": 6.989222526550293,
+      "height_at_6_5m_m": -2.3160379555231585,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 491,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 62,
+    "coefficients_z_ax_by_c": [
+      -0.007250765685859433,
+      -0.01914413547995819,
+      -2.274067516069561
+    ],
+    "quality": {
+      "candidate_count": 962,
+      "inlier_count": 917,
+      "inlier_fraction": 0.9532224532224532,
+      "orthogonal_rmse_m": 0.03532718000690616,
+      "orthogonal_median_abs_m": 0.029384349401031518,
+      "vertical_robust_scale_m": 0.043578010792604115,
+      "tilt_deg": 1.172751652345494,
+      "x_span_m": 14.476890563964844,
+      "y_span_m": 6.991876602172852,
+      "height_at_6_5m_m": -2.3211974930276473,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 493,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 64,
+    "coefficients_z_ax_by_c": [
+      -0.006902595895553647,
+      -0.018822687259122173,
+      -2.2758087247235577
+    ],
+    "quality": {
+      "candidate_count": 1009,
+      "inlier_count": 987,
+      "inlier_fraction": 0.9781962338949455,
+      "orthogonal_rmse_m": 0.035914769834006016,
+      "orthogonal_median_abs_m": 0.02922251952697774,
+      "vertical_robust_scale_m": 0.042983505024062514,
+      "tilt_deg": 1.1485363324716322,
+      "x_span_m": 14.496715545654297,
+      "y_span_m": 6.9665443897247314,
+      "height_at_6_5m_m": -2.3206755980446565,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 495,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 66,
+    "coefficients_z_ax_by_c": [
+      -0.0017194576744632203,
+      -0.012447809714322577,
+      -2.2926966788139334
+    ],
+    "quality": {
+      "candidate_count": 1032,
+      "inlier_count": 989,
+      "inlier_fraction": 0.9583333333333334,
+      "orthogonal_rmse_m": 0.034771763295665906,
+      "orthogonal_median_abs_m": 0.023762972256145876,
+      "vertical_robust_scale_m": 0.03424369901889428,
+      "tilt_deg": 0.719941204403637,
+      "x_span_m": 14.451026916503906,
+      "y_span_m": 6.994552135467529,
+      "height_at_6_5m_m": -2.3038731536979444,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 497,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 68,
+    "coefficients_z_ax_by_c": [
+      0.0009292107864663269,
+      0.0022810761243405864,
+      -2.3132623467251987
+    ],
+    "quality": {
+      "candidate_count": 1046,
+      "inlier_count": 864,
+      "inlier_fraction": 0.8260038240917782,
+      "orthogonal_rmse_m": 0.0162773930446991,
+      "orthogonal_median_abs_m": 0.006163963101360803,
+      "vertical_robust_scale_m": 0.009260187921691188,
+      "tilt_deg": 0.141123545990933,
+      "x_span_m": 14.463363647460938,
+      "y_span_m": 6.2055487632751465,
+      "height_at_6_5m_m": -2.3072224766131675,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 499,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 70,
+    "coefficients_z_ax_by_c": [
+      -0.0026192905638649415,
+      0.004335492960202636,
+      -2.311769931431929
+    ],
+    "quality": {
+      "candidate_count": 1020,
+      "inlier_count": 851,
+      "inlier_fraction": 0.8343137254901961,
+      "orthogonal_rmse_m": 0.015426616249870463,
+      "orthogonal_median_abs_m": 0.004920271102164975,
+      "vertical_robust_scale_m": 0.007421856036799034,
+      "tilt_deg": 0.290217367157304,
+      "x_span_m": 14.440006256103516,
+      "y_span_m": 6.521028280258179,
+      "height_at_6_5m_m": -2.328795320097051,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 501,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 72,
+    "coefficients_z_ax_by_c": [
+      -0.0035485415119486945,
+      0.0057314796724381445,
+      -2.3045555487315568
+    ],
+    "quality": {
+      "candidate_count": 1146,
+      "inlier_count": 872,
+      "inlier_fraction": 0.7609075043630017,
+      "orthogonal_rmse_m": 0.016936401466443197,
+      "orthogonal_median_abs_m": 0.007300886745103208,
+      "vertical_robust_scale_m": 0.010043217116646446,
+      "tilt_deg": 0.386228930887532,
+      "x_span_m": 14.461875915527344,
+      "y_span_m": 6.981839895248413,
+      "height_at_6_5m_m": -2.3276210685592233,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 503,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 74,
+    "coefficients_z_ax_by_c": [
+      -0.0009655463538351399,
+      0.004631782896578063,
+      -2.295638805969026
+    ],
+    "quality": {
+      "candidate_count": 1171,
+      "inlier_count": 893,
+      "inlier_fraction": 0.762596071733561,
+      "orthogonal_rmse_m": 0.018512654345693377,
+      "orthogonal_median_abs_m": 0.008859999134458896,
+      "vertical_robust_scale_m": 0.012819347737466177,
+      "tilt_deg": 0.2710844831301463,
+      "x_span_m": 14.438434600830078,
+      "y_span_m": 6.967226505279541,
+      "height_at_6_5m_m": -2.3019148572689545,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 505,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 76,
+    "coefficients_z_ax_by_c": [
+      -0.003210261504351107,
+      0.0019132605321758867,
+      -2.2789157588198523
+    ],
+    "quality": {
+      "candidate_count": 1180,
+      "inlier_count": 908,
+      "inlier_fraction": 0.7694915254237288,
+      "orthogonal_rmse_m": 0.020109255573552955,
+      "orthogonal_median_abs_m": 0.008235706366022555,
+      "vertical_robust_scale_m": 0.012044442655078164,
+      "tilt_deg": 0.2141223446423575,
+      "x_span_m": 11.582221984863281,
+      "y_span_m": 6.569267272949219,
+      "height_at_6_5m_m": -2.2997824585981346,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 507,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 78,
+    "coefficients_z_ax_by_c": [
+      -0.009951528005253407,
+      0.0015386381986810527,
+      -2.2646480626305987
+    ],
+    "quality": {
+      "candidate_count": 1154,
+      "inlier_count": 898,
+      "inlier_fraction": 0.7781629116117851,
+      "orthogonal_rmse_m": 0.021781776674264668,
+      "orthogonal_median_abs_m": 0.007587723892436893,
+      "vertical_robust_scale_m": 0.010679720027966879,
+      "tilt_deg": 0.5769359619334838,
+      "x_span_m": 12.219425201416016,
+      "y_span_m": 6.823908805847168,
+      "height_at_6_5m_m": -2.3293329946647456,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 509,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  },
+  {
+    "frame": 80,
+    "coefficients_z_ax_by_c": [
+      -0.013881482508501153,
+      0.004821808511869641,
+      -2.2590940706674805
+    ],
+    "quality": {
+      "candidate_count": 1156,
+      "inlier_count": 875,
+      "inlier_fraction": 0.7569204152249135,
+      "orthogonal_rmse_m": 0.019291078667297113,
+      "orthogonal_median_abs_m": 0.006560206293559023,
+      "vertical_robust_scale_m": 0.008946457593966237,
+      "tilt_deg": 0.8419054998332989,
+      "x_span_m": 12.590049743652344,
+      "y_span_m": 6.760558128356934,
+      "height_at_6_5m_m": -2.349323706972738,
+      "distance_threshold_m": 0.075,
+      "ransac_iterations": 400,
+      "seed": 511,
+      "roi_m": [
+        [
+          3.5,
+          18.0
+        ],
+        [
+          -3.5,
+          3.5
+        ],
+        [
+          -3.0,
+          -1.0
+        ]
+      ],
+      "covariance_definition": "conditional Huber-weighted least-squares coefficient covariance"
+    }
+  }
+]

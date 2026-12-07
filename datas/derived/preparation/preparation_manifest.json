@@ -1,0 +1,31 @@
+{
+  "repository": "D:\\Desktop\\cadc-fuzzy-lane-estimation",
+  "output": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\derived\\preparation",
+  "stage": "all",
+  "input_policy": "Only repository-local files; no network or external datasets.",
+  "geometry": {
+    "raw_pose_reconstruction_max_abs_error": {
+      "clear": 0.0,
+      "snow": 0.0
+    },
+    "snow_frames": 100,
+    "snow_span_seconds": 29.700000000000003,
+    "clear_image_frames": 50,
+    "clear_original_timestamps": 100,
+    "clear_available_image_span_seconds": 9.8,
+    "clear_all_timestamp_span_seconds": 9.9,
+    "clear_opposite_travel_direction": true,
+    "fixed_lane_width_used": false
+  },
+  "snow_measurements": "observations/clusters.jsonl",
+  "spatial_split_reconstruction": "all supported station positions agree with frozen inputs within 1e-9 m",
+  "prior_numeric_max_abs_change": {
+    "anchor_s": 0.0,
+    "state_mean3": 0.0,
+    "state_cov3x3": 0.0,
+    "q": 0.0,
+    "train_R_m2": 0.0
+  },
+  "test_labels_used_for_fit": false,
+  "historical_calibration_scale_used_by_snow_tracker": false
+}

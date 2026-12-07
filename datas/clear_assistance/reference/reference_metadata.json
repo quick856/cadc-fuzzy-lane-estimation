@@ -1,0 +1,94 @@
+{
+  "reference": "Center of a single visible yellow painted divider, not the road/lane center",
+  "sources": [
+    "2018_04_02/0070",
+    "2019_02_27/0027"
+  ],
+  "clear_frame_ids": [
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80
+  ],
+  "supported_road_station_m": [
+    -19.5,
+    6.5
+  ],
+  "n_spatial_sections": 105,
+  "section_spacing_m": 0.25,
+  "minimum_clear_frames": 3,
+  "road_definition": {
+    "world_origin_utm": [
+      538630.5205395026,
+      4812610.112249747,
+      292.83700128169994
+    ],
+    "origin_xy": [
+      0.24894187369498522,
+      -1.1196866467566282
+    ],
+    "axes": [
+      [
+        0.2630304438380711,
+        0.9647875339235823
+      ],
+      [
+        -0.9647875339235823,
+        0.2630304438380711
+      ]
+    ],
+    "calibration": "own date calibration; labeled undistorted domain",
+    "alignment": "absolute NovAtel UTM + LiDAR leverarm; no fit to snowy estimates",
+    "pair": [
+      "2019_02_27/0027",
+      "2018_04_02/0070"
+    ]
+  },
+  "reference_method": "Color ridge inside visually selected yellow-paint corridors, per-frame robust quadratic outlier removal, median across independent clear frames at common road sections. No neural lane output or snowy estimate used. Only observed spans are interpolated; no extrapolation.",
+  "reference_uncertainty": "q05/q95 and std summarize cross-frame projection variation, not surveyed truth uncertainty. No independent static-landmark registration residual has been established.",
+  "alignment": "absolute NovAtel UTM plus own-date calibrated LiDAR-IMU leverarm; no fitted registration to snow lanes",
+  "pose_marginal_std": {
+    "clear_latitude_std_range_m": [
+      0.00800000037997961,
+      0.009999999776482582
+    ],
+    "clear_longitude_std_range_m": [
+      0.008999999612569809,
+      0.010999999940395355
+    ],
+    "snow_latitude_std_range_m": [
+      0.00700000021607,
+      0.00899999961257
+    ],
+    "snow_longitude_std_range_m": [
+      0.00700000021607,
+      0.00899999961257
+    ],
+    "clear_azimuth_std_range_deg": [
+      0.013836613856256008,
+      0.013937602750957012
+    ],
+    "snow_azimuth_std_range_deg": [
+      0.0164138637483,
+      0.0167623702437
+    ]
+  },
+  "physical_scope": "yellow paint before intersection only; clear pass travels opposite direction and does not take the snowy left turn; no right white boundary or centerline truth fabricated"
+}

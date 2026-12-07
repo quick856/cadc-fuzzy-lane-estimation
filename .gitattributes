@@ -3,3 +3,11 @@ checkpoints/*.onnx filter=lfs diff=lfs merge=lfs -text
 datas/cadc/**/*.png filter=lfs diff=lfs merge=lfs -text
 datas/cadc/**/*.bin filter=lfs diff=lfs merge=lfs -text
 datas/derived/**/*.npz filter=lfs diff=lfs merge=lfs -text
+datas/clear_reference/**/*.png filter=lfs diff=lfs merge=lfs -text
+datas/clear_reference/**/*.bin filter=lfs diff=lfs merge=lfs -text
+datas/installers/wheelhouse/*.whl filter=lfs diff=lfs merge=lfs -text
+datas/installers/*.zip filter=lfs diff=lfs merge=lfs -text
+datas/installers/*.exe filter=lfs diff=lfs merge=lfs -text
+datas/runtime/fonts/*.otf filter=lfs diff=lfs merge=lfs -text
+figs/**/*.png filter=lfs diff=lfs merge=lfs -text
+figs/**/*.jpg filter=lfs diff=lfs merge=lfs -text

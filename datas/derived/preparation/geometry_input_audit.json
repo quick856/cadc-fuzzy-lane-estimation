@@ -1,0 +1,14 @@
+{
+  "raw_pose_reconstruction_max_abs_error": {
+    "clear": 0.0,
+    "snow": 0.0
+  },
+  "snow_frames": 100,
+  "snow_span_seconds": 29.700000000000003,
+  "clear_image_frames": 50,
+  "clear_original_timestamps": 100,
+  "clear_available_image_span_seconds": 9.8,
+  "clear_all_timestamp_span_seconds": 9.9,
+  "clear_opposite_travel_direction": true,
+  "fixed_lane_width_used": false
+}

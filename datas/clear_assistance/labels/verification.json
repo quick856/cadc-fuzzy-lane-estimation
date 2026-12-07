@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "anchors_and_color_settings_preserved": true,
+  "global_polynomial_filter_removed": true,
+  "raw_points_disjoint_by_spatial_split": true,
+  "all_interpolation_endpoints_same_split_and_frame": true,
+  "max_interpolation_source_gap_m": 0.8490829303304634,
+  "cross_split_interpolation_count": 0,
+  "extrapolation_count": 0,
+  "minimum_frames_enforced": 3,
+  "unsupported_values_empty": true,
+  "original_reference_hashes_unchanged": true,
+  "grid_counts": {
+    "train": {
+      "total": 81,
+      "supported": 62
+    },
+    "calibration": {
+      "total": 16,
+      "supported": 15
+    },
+    "test": {
+      "total": 27,
+      "supported": 26
+    }
+  },
+  "units": "pixels and meters as declared in metadata.json",
+  "test_raw_domain": "s>=0; scoring grid0..6.5",
+  "test_boundary_revision_preserves_train_calibration_hashes": true,
+  "test_s6_5_supported": true,
+  "test_s0_still_missing": true
+}

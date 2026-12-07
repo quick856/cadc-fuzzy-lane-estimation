@@ -1,0 +1,209 @@
+{
+  "status": "passed",
+  "platform": "Windows x64",
+  "scope": "Independent real-file copy; 12-frame, 20-draw portability smoke test, not the 100-frame scientific release.",
+  "copied_folders": [
+    "codes",
+    "checkpoints",
+    "datas/cadc",
+    "datas/clear_reference",
+    "datas/clear_assistance",
+    "datas/derived/preparation",
+    "datas/runtime/python",
+    "datas/runtime/fonts"
+  ],
+  "copy_is_real_files": true,
+  "deliberately_excluded": [
+    ".git",
+    "figs",
+    "runtime caches",
+    "datas/derived/current"
+  ],
+  "executable": "datas/runtime/python/python.exe",
+  "injected_ignored_environment": {
+    "PYTHONPATH": "C:/deliberately-invalid-pythonpath",
+    "PYTHONHOME": "C:/deliberately-invalid-pythonhome"
+  },
+  "all_imported_python_modules_within_relocated_project": true,
+  "all_python_data_file_reads_within_relocated_project": true,
+  "standard_os_device_used": "Windows NUL device",
+  "reparse_points": [],
+  "test_label_file_reads": [],
+  "external_file_reads": [],
+  "stages": {
+    "data": {
+      "status": "passed",
+      "elapsed_seconds": 5.012,
+      "module_count": 302,
+      "opened_file_count": 374
+    },
+    "detector31": {
+      "status": "passed",
+      "elapsed_seconds": 4.275,
+      "module_count": 427,
+      "opened_file_count": 537
+    },
+    "geometry": {
+      "status": "passed",
+      "elapsed_seconds": 3.294,
+      "module_count": 300,
+      "opened_file_count": 476
+    },
+    "track12": {
+      "status": "passed",
+      "elapsed_seconds": 14.117,
+      "module_count": 597,
+      "opened_file_count": 842
+    },
+    "verify12": {
+      "status": "passed",
+      "elapsed_seconds": 3.198,
+      "module_count": 503,
+      "opened_file_count": 656
+    }
+  },
+  "frame31": {
+    "candidates": 6,
+    "variants": [
+      3,
+      4,
+      5
+    ],
+    "max_score_difference": 0.0,
+    "max_pixel_difference": 0.0,
+    "same_original_frame31_detections": true
+  },
+  "geometry": {
+    "raw_pose_reconstruction_max_abs_error": {
+      "clear": 0.0,
+      "snow": 0.0
+    },
+    "snow_frames": 100,
+    "snow_span_seconds": 29.700000000000003,
+    "clear_image_frames": 50,
+    "clear_original_timestamps": 100,
+    "clear_available_image_span_seconds": 9.8,
+    "clear_all_timestamp_span_seconds": 9.9,
+    "clear_opposite_travel_direction": true,
+    "fixed_lane_width_used": false
+  },
+  "tracker": {
+    "frames": 12,
+    "mc_draws": 20,
+    "prediction_sha256": "fec9c6d60d21e90722db2d29b2520b3db9d868c9637a283f55353fdbdf10138c",
+    "source_causality": true,
+    "no_duplicate_assimilation": true,
+    "pre_update_motion_excludes_current_observation": true,
+    "independent_current_image_intermediate": true,
+    "center_from_valid_independent_pair": true,
+    "test_labels_read": false
+  },
+  "code_and_checkpoint_sha256": [
+    {
+      "path": "codes/__init__.py",
+      "sha256": "f5cb1582840902bf07d9ee49512808ee10f6a46d7e0f9bc4930845ea36764681"
+    },
+    {
+      "path": "codes/detector.py",
+      "sha256": "73aefb678e6146bd76ab32886bf74d1a1d34e7ef6146bdfcbd07939acca3bac8"
+    },
+    {
+      "path": "codes/evaluate_reference.py",
+      "sha256": "f8ac55cfe15ccbc99dce15616b1ceafb1d231f88707fbac5c7878695d9ead28a"
+    },
+    {
+      "path": "codes/execute_notebooks.py",
+      "sha256": "90c161a3db517a1184f09259580a72592a2ccabc6ce2c4c538c4e6b35ba4b201"
+    },
+    {
+      "path": "codes/geometry.py",
+      "sha256": "c9d063866d16a6f09a71767fe7ed5fb00128aab3b81c6b7e33b379558b43461f"
+    },
+    {
+      "path": "codes/launch_notebooks.py",
+      "sha256": "60d9c7799863ed43ea5f0d681d6d046ec23b135e2893776e4e44a1cc9246b133"
+    },
+    {
+      "path": "codes/preparation/__init__.py",
+      "sha256": "f856126313ac9ef020d537fa52e4035c06c749e4a128acfe778b3ed3c4b84b33"
+    },
+    {
+      "path": "codes/preparation/clear_labels.py",
+      "sha256": "9d3b58d751880487f3b8b428e4e227638000cfa27ebdfd0e4c1900c8d1105682"
+    },
+    {
+      "path": "codes/preparation/clear_spatial_model.py",
+      "sha256": "6e5bb0dee5778796ee0ad5a0b4c0956a0ce125501d4c333cacdc0c5d19d8db7e"
+    },
+    {
+      "path": "codes/preparation/linear_clusters.py",
+      "sha256": "40d09ba901c3bc38a42b42f6a03e278042cf3cac1fb945d3cff66eaf57c3df82"
+    },
+    {
+      "path": "codes/preparation/observation_utils.py",
+      "sha256": "a119159ff40e5badbbe077b9aa295b90da953c6988c514c5b17b2f2132f27152"
+    },
+    {
+      "path": "codes/preparation/snow_observations.py",
+      "sha256": "6d070ac3e6692886ba2c6dec04ae29bf230b982ad9caa8678a9bc315900b816d"
+    },
+    {
+      "path": "codes/prepare_inputs.py",
+      "sha256": "fcf0c7711deb833abf83f4fb462ce43d07a3a06a0df8a0397f970cc259496684"
+    },
+    {
+      "path": "codes/release_validation.py",
+      "sha256": "340ccabf01562b771d8d26cb7c84b78bdfd9f96163922294c00fb5aef94e9270"
+    },
+    {
+      "path": "codes/run.py",
+      "sha256": "b96483d836e8ef033001f0007a3e68734b85ea36b88d09c83de81e9990f9ee67"
+    },
+    {
+      "path": "codes/sequence_core.py",
+      "sha256": "3e770011a1b10e68b851f05a3bf05c84906c6c832a56d015449176763b282fd5"
+    },
+    {
+      "path": "codes/sequence_tracker.py",
+      "sha256": "d11c28e5d74264d804f2390d4d0471ee272f1642c4ca1adad34f10f6b0c69846"
+    },
+    {
+      "path": "codes/test_geometry.py",
+      "sha256": "76c430f263ca47c574709738dbf3e39ca4278e58b2f8be0764442a7188d7fff8"
+    },
+    {
+      "path": "codes/verify_sequence.py",
+      "sha256": "d31093b71a9370053844e57a7db0429b5ef115ec54264d82de199bf728793995"
+    },
+    {
+      "path": "codes/visualization.py",
+      "sha256": "a114fc3ba9e6ac7dd89b5ea892ed19a63e25c8fc703a8717e8b5883fb44d8bec"
+    },
+    {
+      "path": "checkpoints/culane_dla34.onnx",
+      "sha256": "e50e749faead640caa422927621d069d7a2e5c84b6f99ee2acde9d4b9718a8f8"
+    },
+    {
+      "path": "checkpoints/licenses/CADC-devkit-license.txt",
+      "sha256": "abdd521b885d0c3c1f5b04cc216eb06dabf8bdd2cf8f3071d2311e9f75d0b57b"
+    },
+    {
+      "path": "checkpoints/licenses/CLRNet-Apache-2.0.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "checkpoints/licenses/ONNX-export-source-README.txt",
+      "sha256": "01639419574b5437fa3706e860eabe521f9a79e5bf7cf5ce42a7a4e2008ca3a5"
+    },
+    {
+      "path": "checkpoints/model_manifest.json",
+      "sha256": "60d7d7e82027e5027f489803618822e87e680d6dc3f7c53a3a44d5596af55d4f"
+    },
+    {
+      "path": "checkpoints/模型来源与方法依据.txt",
+      "sha256": "5b85d268e956b08dd6968a9076f7c48aadefc6bf9a862e0d63ab00b1879c0056"
+    }
+  ],
+  "audit_mechanism": "Python audit hook rejects opened files outside copied project (standard Windows NUL device excepted); every imported module.__file__ is checked against copied root.",
+  "limitation": "Windows operating-system DLLs remain standard OS dependencies; this is not a clean Windows virtual-machine test."
+}

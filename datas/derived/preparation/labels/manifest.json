@@ -1,0 +1,211 @@
+{
+  "root": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\derived\\preparation\\labels",
+  "files": [
+    {
+      "path": "calibration.csv",
+      "bytes": 3474,
+      "sha256": "45430b5a78b0f1f6f8c9dcea1a19f7ace30dc0b7658a8e39e4ece6b863a897bf"
+    },
+    {
+      "path": "calibration_per_frame_samples.csv",
+      "bytes": 16127,
+      "sha256": "f8f309d0cf4e2d78c7992b8beb4fac38c5f218e5c13d5db8008b754b57f5c319"
+    },
+    {
+      "path": "calibration_raw_points.csv",
+      "bytes": 89230,
+      "sha256": "3e1a83552380b660ebd314634e36bab8d7751e5f1595b73f56211a40220458b8"
+    },
+    {
+      "path": "calibration_supported.csv",
+      "bytes": 3392,
+      "sha256": "029bfb0e7e2704c1333b04699708b97eb7905e751842877cf89a7b9aa913e559"
+    },
+    {
+      "path": "clear_road_planes.json",
+      "bytes": 20864,
+      "sha256": "2305dff926ae57aa90f0cab1bbcba388979be4fdc8a34d137bbbacd23692bbb3"
+    },
+    {
+      "path": "frame_point_counts.csv",
+      "bytes": 455,
+      "sha256": "333ccd6d442d2eaeec19344454c16186409af21c9b78223f0bfb31c986543e75"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 17979,
+      "sha256": "2daf7bd98e3a30788585fbe4bea583f1e89375dfe615585f51d7ec20aaef1683"
+    },
+    {
+      "path": "overlays/frame_040.jpg",
+      "bytes": 287151,
+      "sha256": "7f7e227f71236f26397fa50675a4fcb49ff71f962dfe211616caa711c978751f"
+    },
+    {
+      "path": "overlays/frame_042.jpg",
+      "bytes": 288302,
+      "sha256": "35be318128e26380c478075cdef53802968ba0d0953d43e27748748f3578aeef"
+    },
+    {
+      "path": "overlays/frame_044.jpg",
+      "bytes": 290287,
+      "sha256": "e44a6398bdcb65f28af39672dd6094b4ea642c6fce720a734c985f14c80f3dc4"
+    },
+    {
+      "path": "overlays/frame_046.jpg",
+      "bytes": 289724,
+      "sha256": "4fc6ad60106ffe454d72cbfb044a80b793a460195334e88e8d1ed4547a70f609"
+    },
+    {
+      "path": "overlays/frame_048.jpg",
+      "bytes": 290124,
+      "sha256": "22312d3b101fff93f35bff2868de4a4c02205c1221f626828570da2e6e3f444b"
+    },
+    {
+      "path": "overlays/frame_050.jpg",
+      "bytes": 284964,
+      "sha256": "2b3cf662c248ae9ef053e361b1172ac9b6552cc351c78e9e0e6424fa7071c5e8"
+    },
+    {
+      "path": "overlays/frame_052.jpg",
+      "bytes": 282252,
+      "sha256": "41799963b53bd8523e5ba6231f251ed44a87989456594a3cd746e97d0a633d63"
+    },
+    {
+      "path": "overlays/frame_054.jpg",
+      "bytes": 282453,
+      "sha256": "16a1982db1ede68ff3a446b8d3e815cc311a0cfefedaa9fde5be4ba5ea69873c"
+    },
+    {
+      "path": "overlays/frame_056.jpg",
+      "bytes": 283001,
+      "sha256": "43dba691c31fcdf2373353a132fc01ab06495e70df62cb3ff78a2c1e04710b48"
+    },
+    {
+      "path": "overlays/frame_058.jpg",
+      "bytes": 279416,
+      "sha256": "250e8df0dc315ac64012609d7859581cb329bb00481920cfe3524db0a3a412b6"
+    },
+    {
+      "path": "overlays/frame_060.jpg",
+      "bytes": 278695,
+      "sha256": "60fc46ea19ea008af038bd7151cc124c190c67176c03ab01c93d58ede333fdb7"
+    },
+    {
+      "path": "overlays/frame_062.jpg",
+      "bytes": 276486,
+      "sha256": "ab3efd95ea9e5a08d4a34a2849eb14634d5782633e1358ecbc03a3082e06dd47"
+    },
+    {
+      "path": "overlays/frame_064.jpg",
+      "bytes": 274741,
+      "sha256": "b1ee95c68885cf53a3b7ceb8156c56dd16c5dfa682e17c7fcc5e24f0adf3a9ba"
+    },
+    {
+      "path": "overlays/frame_066.jpg",
+      "bytes": 275001,
+      "sha256": "20cbe5717b0910e340db23b9c133ccec89aaccefecb2681a98f1e597ad45b55f"
+    },
+    {
+      "path": "overlays/frame_068.jpg",
+      "bytes": 275743,
+      "sha256": "ca76c5472338a45c7aded3193a31d832ec64fa87b5fc3bdbcee4771dc32c3d60"
+    },
+    {
+      "path": "overlays/frame_070.jpg",
+      "bytes": 271482,
+      "sha256": "0d8a665daf8af13d745dc75c0e9402b93a9253993a73ea7355febfc5d34c46b6"
+    },
+    {
+      "path": "overlays/frame_072.jpg",
+      "bytes": 271980,
+      "sha256": "de7b672a14b77f6d49732ab151071bc38b3066fd123271f52e8f3920f30b5233"
+    },
+    {
+      "path": "overlays/frame_074.jpg",
+      "bytes": 269916,
+      "sha256": "ce73b79df8971925498aae374e337b08d127a58a07dba167eef0765fc03e525c"
+    },
+    {
+      "path": "overlays/frame_076.jpg",
+      "bytes": 270389,
+      "sha256": "bb1704d741f7b38a6f2f86e81f9155e496171a7940c15968f060ec631bcfae17"
+    },
+    {
+      "path": "overlays/frame_078.jpg",
+      "bytes": 269786,
+      "sha256": "a6f02c4351887b0a7ebef3bb2122b7afc69aee91a9df4f4d1e7f974c5612bf4e"
+    },
+    {
+      "path": "overlays/frame_080.jpg",
+      "bytes": 268015,
+      "sha256": "06a2953c2dadf4fac0525ee94b0507affcde7311828e73409aeadde471646624"
+    },
+    {
+      "path": "raw_color_peaks_with_geometry_status.json",
+      "bytes": 1110143,
+      "sha256": "c70a9f924c8764d6c421061f6edce7d5200967a9860e7e22b92a2a02707b185d"
+    },
+    {
+      "path": "raw_points_grouped.json",
+      "bytes": 1157681,
+      "sha256": "0a471bb86b01bc34b89743073420eee319f8cf56cd8c8ddf5d4bac42c99281cc"
+    },
+    {
+      "path": "raw_projected_points.csv",
+      "bytes": 463839,
+      "sha256": "6c6d06739b58b7860c931ff80a5cb55e88e01c474e8a6f6619863e067d3c8291"
+    },
+    {
+      "path": "test.csv",
+      "bytes": 5517,
+      "sha256": "e57fce6b66ea7dfd0e5120b0b79c3ed883c054b833016e9156ca95abee8d13c8"
+    },
+    {
+      "path": "test_per_frame_samples.csv",
+      "bytes": 21929,
+      "sha256": "bafc7959b9018609f3bfdc8487b959c57b0d5a94a42d9fe453ccaa2a0d121f7e"
+    },
+    {
+      "path": "test_raw_points.csv",
+      "bytes": 148144,
+      "sha256": "385e028fe623906b874cf0fd6d697a5e3052c8a709ff1715eee62846a9e3ae5e"
+    },
+    {
+      "path": "test_supported.csv",
+      "bytes": 5443,
+      "sha256": "bbd7931f3b7dc9a93b3b51d2d48409b193c5360ebf5f952c66fd67b61999f14e"
+    },
+    {
+      "path": "train.csv",
+      "bytes": 13906,
+      "sha256": "4f162ec7ba72a9fec0ebb8357c980618c7d15b8bb4e145384aa7d70258a8016e"
+    },
+    {
+      "path": "train_per_frame_samples.csv",
+      "bytes": 40763,
+      "sha256": "b1410ade03464e5e0c782a65102e65d085eec85a3e05ad3cb1be7027c6b5104c"
+    },
+    {
+      "path": "train_raw_points.csv",
+      "bytes": 226895,
+      "sha256": "fee5ec62e71873d9f208e0b656b89c430679ca240674679fc646ee21c178bd88"
+    },
+    {
+      "path": "train_supported.csv",
+      "bytes": 12345,
+      "sha256": "0894dfac3e1d1b12ad50c15f80a8ac34e83d4456426d0c15f54be27f3c17809d"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 764,
+      "sha256": "6dca0b7c7e721570cf9783882a25f1d2f409375e20cfc9dcae478b6f223a1dd2"
+    }
+  ],
+  "generator": {
+    "path": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\codes\\preparation\\clear_labels.py",
+    "sha256": "9d3b58d751880487f3b8b428e4e227638000cfa27ebdfd0e4c1900c8d1105682"
+  },
+  "original_sources_unchanged": true,
+  "labels_not_neural_predictions": true
+}

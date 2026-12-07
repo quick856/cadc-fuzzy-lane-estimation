@@ -1,0 +1,926 @@
+{
+  "passed": true,
+  "frames": 100,
+  "measurement_clusters": 384,
+  "frames_with_clusters": 89,
+  "min_eigenvalue": 1.152917174364232e-07,
+  "trace_quantiles": [
+    6.71349852643572e-05,
+    0.0036167182348017983,
+    0.02391434860338402,
+    0.03945607735546943,
+    0.27145865572640626
+  ],
+  "covariance_symmetry_max": 3.469446951953614e-18,
+  "bootstrap_valid_min": 100,
+  "rejection_reasons": {
+    "fewer_than_two_variants": 681
+  },
+  "frame9_clusters": [
+    {
+      "frame": 9,
+      "time_s": 2.7,
+      "cluster_id": "009_000",
+      "s_mid": 5.347892172725722,
+      "z": [
+        0.32034278785059445,
+        -0.052945751668384056
+      ],
+      "R": [
+        [
+          0.0008863799241509727,
+          -0.00013571127967902712
+        ],
+        [
+          -0.00013571127967902712,
+          0.00017958102865701133
+        ]
+      ],
+      "variants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_observation_ids": [
+        "original:9:0",
+        "original:9:4",
+        "original:9:8",
+        "original:9:14",
+        "original:9:19",
+        "original:9:26"
+      ],
+      "all_member_observation_ids": [
+        "original:9:8",
+        "original:9:19",
+        "original:9:0",
+        "original:9:4",
+        "original:9:14",
+        "original:9:26"
+      ],
+      "scores": [
+        0.37933242321014404,
+        0.376859188079834,
+        0.38382524251937866,
+        0.32022398710250854,
+        0.38018563389778137,
+        0.2745403051376343
+      ],
+      "support_intervals_m": [
+        [
+          4.822061525634834,
+          5.873722819816608
+        ]
+      ],
+      "measurement_order": [
+        "road_lateral_position_m",
+        "dy_ds_slope"
+      ],
+      "heading_rad": -0.052896361275035185,
+      "R_components": {
+        "tta_sample_covariance": [
+          [
+            0.000881265195547057,
+            -0.00014778287422162318
+          ],
+          [
+            -0.0001477828742216232,
+            0.00016460161599209572
+          ]
+        ],
+        "residual_mixture_covariance": [
+          [
+            1.580455631977496e-06,
+            1.3304625022339133e-07
+          ],
+          [
+            1.3304625022339133e-07,
+            1.169533000429123e-05
+          ]
+        ],
+        "geometry_pose_bootstrap_covariance": [
+          [
+            4.847143106450445e-05,
+            4.1676352343983727e-07
+          ],
+          [
+            4.167635234398372e-07,
+            8.225986700235879e-08
+          ]
+        ],
+        "additive_covariance_diagnostic": [
+          [
+            0.0009313170822435389,
+            -0.00014723306444795997
+          ],
+          [
+            -0.00014723306444796,
+            0.00017637920586338932
+          ]
+        ]
+      },
+      "bootstrap_replicates_requested": 100,
+      "bootstrap_valid": 100,
+      "bootstrap_skips": {},
+      "diagnostics": {
+        "eigenvalues": [
+          0.00015441909287420031,
+          0.0009115418599337838
+        ],
+        "trace": 0.0010659609528079841,
+        "symmetry_error": 0.0,
+        "variant_fit_rmse_m": [
+          0.00027764426719269653,
+          0.00028140508277299487,
+          0.00037747252199657385,
+          0.0018264324518139777,
+          0.0006863931791388332,
+          0.0018556079597005332
+        ],
+        "variant_parameter_estimates": [
+          [
+            0.33515861642321737,
+            -0.06768982600639498
+          ],
+          [
+            0.33697380153160517,
+            -0.07065438543651464
+          ],
+          [
+            0.2655094960753493,
+            -0.05751226443070193
+          ],
+          [
+            0.3207549561816789,
+            -0.03974288750403422
+          ],
+          [
+            0.31993061951950996,
+            -0.04837923890606617
+          ],
+          [
+            0.28080723400922764,
+            -0.043374204571888814
+          ]
+        ],
+        "bootstrap_mean_minus_nominal": [
+          0.00022822717446591145,
+          -0.00017154753887673596
+        ],
+        "minimum_source_x_span_m": 1.051786986872754,
+        "numerical_common_station_span_m": 1.0516612941817742
+      },
+      "source_kind": "same_frame_TTA_cluster_position_and_slope",
+      "evidence_group": "frame:9",
+      "candidate_semantics": "unverified_network_marking_candidate",
+      "no_curvature_parameter": true,
+      "no_extrapolation": true,
+      "clear_reference_used": false
+    },
+    {
+      "frame": 9,
+      "time_s": 2.7,
+      "cluster_id": "009_001",
+      "s_mid": 5.206821251878228,
+      "z": [
+        -1.8029488174742245,
+        -0.0427729004354941
+      ],
+      "R": [
+        [
+          0.004260572953224392,
+          8.493769788518183e-05
+        ],
+        [
+          8.493769788518183e-05,
+          7.152704208695905e-06
+        ]
+      ],
+      "variants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_observation_ids": [
+        "original:9:1",
+        "original:9:5",
+        "original:9:9",
+        "original:9:16",
+        "original:9:22",
+        "original:9:25"
+      ],
+      "all_member_observation_ids": [
+        "original:9:1",
+        "original:9:9",
+        "original:9:5",
+        "original:9:16",
+        "original:9:25",
+        "original:9:22"
+      ],
+      "scores": [
+        0.3692331612110138,
+        0.3663494288921356,
+        0.36658599972724915,
+        0.29571831226348877,
+        0.2798355221748352,
+        0.287738561630249
+      ],
+      "support_intervals_m": [
+        [
+          4.7172009222495,
+          5.696441581506957
+        ]
+      ],
+      "measurement_order": [
+        "road_lateral_position_m",
+        "dy_ds_slope"
+      ],
+      "heading_rad": -0.04274684439154175,
+      "R_components": {
+        "tta_sample_covariance": [
+          [
+            0.005778792535271107,
+            0.00013234325626480304
+          ],
+          [
+            0.00013234325626480304,
+            6.863472830296486e-06
+          ]
+        ],
+        "residual_mixture_covariance": [
+          [
+            1.794332915946913e-07,
+            -6.441625179437324e-08
+          ],
+          [
+            -6.441625179437322e-08,
+            1.3157238880481252e-06
+          ]
+        ],
+        "geometry_pose_bootstrap_covariance": [
+          [
+            4.6825699452955854e-05,
+            7.203877146269534e-07
+          ],
+          [
+            7.203877146269534e-07,
+            1.1296390932935532e-07
+          ]
+        ],
+        "additive_covariance_diagnostic": [
+          [
+            0.005825797668015658,
+            0.00013299922772763562
+          ],
+          [
+            0.00013299922772763562,
+            8.292160627673966e-06
+          ]
+        ]
+      },
+      "bootstrap_replicates_requested": 100,
+      "bootstrap_valid": 100,
+      "bootstrap_skips": {},
+      "diagnostics": {
+        "eigenvalues": [
+          5.457236211623624e-06,
+          0.004262268421221464
+        ],
+        "trace": 0.004267725657433087,
+        "symmetry_error": 0.0,
+        "variant_fit_rmse_m": [
+          0.00036749245211540785,
+          0.0003569276153834187,
+          0.0003390659910941955,
+          0.00039016214606489797,
+          0.000363459273259138,
+          0.0003869237075657954
+        ],
+        "variant_parameter_estimates": [
+          [
+            -1.7260297850353066,
+            -0.042944775188675705
+          ],
+          [
+            -1.7900230311299488,
+            -0.042601025682312506
+          ],
+          [
+            -1.633751653984645,
+            -0.03912700822910173
+          ],
+          [
+            -1.8213766737498318,
+            -0.04519691877725932
+          ],
+          [
+            -1.8158746038185003,
+            -0.04023225523161963
+          ],
+          [
+            -1.8270766635607658,
+            -0.045729787830755764
+          ]
+        ],
+        "bootstrap_mean_minus_nominal": [
+          -0.01159296598317261,
+          -0.00015788630606598797
+        ],
+        "minimum_source_x_span_m": 0.9793569118731886,
+        "numerical_common_station_span_m": 0.9792406592574574
+      },
+      "source_kind": "same_frame_TTA_cluster_position_and_slope",
+      "evidence_group": "frame:9",
+      "candidate_semantics": "unverified_network_marking_candidate",
+      "no_curvature_parameter": true,
+      "no_extrapolation": true,
+      "clear_reference_used": false
+    },
+    {
+      "frame": 9,
+      "time_s": 2.7,
+      "cluster_id": "009_002",
+      "s_mid": 5.37568480282633,
+      "z": [
+        -0.22845886089445303,
+        -0.04789145735160773
+      ],
+      "R": [
+        [
+          0.0011767154407687998,
+          -0.00042928903991666374
+        ],
+        [
+          -0.00042928903991666374,
+          0.000186940245675817
+        ]
+      ],
+      "variants": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_observation_ids": [
+        "original:9:2",
+        "original:9:6",
+        "original:9:10",
+        "original:9:13",
+        "original:9:20",
+        "original:9:24"
+      ],
+      "all_member_observation_ids": [
+        "original:9:10",
+        "original:9:13",
+        "original:9:24",
+        "original:9:2",
+        "original:9:20",
+        "original:9:6"
+      ],
+      "scores": [
+        0.33534160256385803,
+        0.31554803252220154,
+        0.3587023615837097,
+        0.3577449917793274,
+        0.3323177397251129,
+        0.34988150000572205
+      ],
+      "support_intervals_m": [
+        [
+          4.71760940000674,
+          6.033760205645921
+        ]
+      ],
+      "measurement_order": [
+        "road_lateral_position_m",
+        "dy_ds_slope"
+      ],
+      "heading_rad": -0.04785489317358629,
+      "R_components": {
+        "tta_sample_covariance": [
+          [
+            0.0012025892831637485,
+            -0.00045302535168711706
+          ],
+          [
+            -0.0004530253516871171,
+            0.0001889723912926337
+          ]
+        ],
+        "residual_mixture_covariance": [
+          [
+            2.217887934361827e-07,
+            1.346388407600457e-08
+          ],
+          [
+            1.346388407600457e-08,
+            1.179770170528114e-06
+          ]
+        ],
+        "geometry_pose_bootstrap_covariance": [
+          [
+            4.790911873920589e-05,
+            2.676687714191411e-07
+          ],
+          [
+            2.676687714191411e-07,
+            6.887852228510558e-08
+          ]
+        ],
+        "additive_covariance_diagnostic": [
+          [
+            0.0012507201906963906,
+            -0.00045274421903162193
+          ],
+          [
+            -0.000452744219031622,
+            0.0001902210399854469
+          ]
+        ]
+      },
+      "bootstrap_replicates_requested": 100,
+      "bootstrap_valid": 100,
+      "bootstrap_skips": {},
+      "diagnostics": {
+        "eigenvalues": [
+          2.6692121407424486e-05,
+          0.0013369635650371924
+        ],
+        "trace": 0.0013636556864446167,
+        "symmetry_error": 0.0,
+        "variant_fit_rmse_m": [
+          0.0003514412053239462,
+          0.000605131023494895,
+          0.0004373018352945938,
+          0.0004076640420539304,
+          0.00029637448885539694,
+          0.00039426504418284465
+        ],
+        "variant_parameter_estimates": [
+          [
+            -0.1919226546104024,
+            -0.058096011528286494
+          ],
+          [
+            -0.20829939576027537,
+            -0.05631955002040239
+          ],
+          [
+            -0.1774711856786766,
+            -0.06354524771398068
+          ],
+          [
+            -0.25037355658592014,
+            -0.03304166212361583
+          ],
+          [
+            -0.25978240754514825,
+            -0.039463364682813064
+          ],
+          [
+            -0.24861832602863068,
+            -0.032520110598129474
+          ]
+        ],
+        "bootstrap_mean_minus_nominal": [
+          -0.0023561657134894,
+          0.001574872715848448
+        ],
+        "minimum_source_x_span_m": 1.31625573390318,
+        "numerical_common_station_span_m": 1.3161508056391806
+      },
+      "source_kind": "same_frame_TTA_cluster_position_and_slope",
+      "evidence_group": "frame:9",
+      "candidate_semantics": "unverified_network_marking_candidate",
+      "no_curvature_parameter": true,
+      "no_extrapolation": true,
+      "clear_reference_used": false
+    },
+    {
+      "frame": 9,
+      "time_s": 2.7,
+      "cluster_id": "009_004",
+      "s_mid": 5.200886058273932,
+      "z": [
+        -2.970853170553096,
+        -0.033008413253130975
+      ],
+      "R": [
+        [
+          0.000556277967318943,
+          5.0104544153652524e-05
+        ],
+        [
+          5.010454415365252e-05,
+          5.813811214199487e-05
+        ]
+      ],
+      "variants": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_observation_ids": [
+        "original:9:12",
+        "original:9:17",
+        "original:9:21",
+        "original:9:27"
+      ],
+      "all_member_observation_ids": [
+        "original:9:21",
+        "original:9:17",
+        "original:9:12",
+        "original:9:27"
+      ],
+      "scores": [
+        0.2659224569797516,
+        0.2847704589366913,
+        0.2849438786506653,
+        0.25418099761009216
+      ],
+      "support_intervals_m": [
+        [
+          4.716832224996277,
+          5.684939891551587
+        ]
+      ],
+      "measurement_order": [
+        "road_lateral_position_m",
+        "dy_ds_slope"
+      ],
+      "heading_rad": -0.03299643291972937,
+      "R_components": {
+        "tta_sample_covariance": [
+          [
+            0.0004236472917024456,
+            2.9842687665451197e-05
+          ],
+          [
+            2.9842687665451197e-05,
+            5.439699252331818e-05
+          ]
+        ],
+        "residual_mixture_covariance": [
+          [
+            1.4974320834669853e-07,
+            -4.141389830900115e-08
+          ],
+          [
+            -4.141389830900115e-08,
+            1.2447887967697907e-06
+          ]
+        ],
+        "geometry_pose_bootstrap_covariance": [
+          [
+            6.121275375088535e-05,
+            5.139921364419666e-07
+          ],
+          [
+            5.139921364419666e-07,
+            1.1660324295406373e-07
+          ]
+        ],
+        "additive_covariance_diagnostic": [
+          [
+            0.00048500978866167764,
+            3.0315265903584165e-05
+          ],
+          [
+            3.0315265903584165e-05,
+            5.575838456304203e-05
+          ]
+        ]
+      },
+      "bootstrap_replicates_requested": 100,
+      "bootstrap_valid": 100,
+      "bootstrap_skips": {},
+      "diagnostics": {
+        "eigenvalues": [
+          5.314841252895345e-05,
+          0.0005612676669319845
+        ],
+        "trace": 0.0006144160794609379,
+        "symmetry_error": 6.776263578034403e-21,
+        "variant_fit_rmse_m": [
+          0.00045222506102848473,
+          0.0002988747825773906,
+          0.0002934007110938894,
+          0.00029846257318941964
+        ],
+        "variant_parameter_estimates": [
+          [
+            -3.009691905265947,
+            -0.03562707983770045
+          ],
+          [
+            -2.9654672717583486,
+            -0.0303897466685615
+          ],
+          [
+            -2.9734280213182616,
+            -0.02331710720219156
+          ],
+          [
+            -2.968278319787931,
+            -0.04053975426748654
+          ]
+        ],
+        "bootstrap_mean_minus_nominal": [
+          -0.004293575159638241,
+          0.0006963058345663478
+        ],
+        "minimum_source_x_span_m": 0.9681937142494066,
+        "numerical_common_station_span_m": 0.9681076665553103
+      },
+      "source_kind": "same_frame_TTA_cluster_position_and_slope",
+      "evidence_group": "frame:9",
+      "candidate_semantics": "unverified_network_marking_candidate",
+      "no_curvature_parameter": true,
+      "no_extrapolation": true,
+      "clear_reference_used": false
+    },
+    {
+      "frame": 9,
+      "time_s": 2.7,
+      "cluster_id": "009_005",
+      "s_mid": 5.285429595751392,
+      "z": [
+        -1.474785811525873,
+        -0.058779989545860334
+      ],
+      "R": [
+        [
+          0.0029449593276284626,
+          0.000503486745367028
+        ],
+        [
+          0.000503486745367028,
+          8.919222076191756e-05
+        ]
+      ],
+      "variants": [
+        0,
+        1
+      ],
+      "source_observation_ids": [
+        "original:9:3",
+        "original:9:7"
+      ],
+      "all_member_observation_ids": [
+        "original:9:7",
+        "original:9:3"
+      ],
+      "scores": [
+        0.2773647606372833,
+        0.2809678018093109
+      ],
+      "support_intervals_m": [
+        [
+          4.7172580783273075,
+          5.8536011131754755
+        ]
+      ],
+      "measurement_order": [
+        "road_lateral_position_m",
+        "dy_ds_slope"
+      ],
+      "heading_rad": -0.058712432876568695,
+      "R_components": {
+        "tta_sample_covariance": [
+          [
+            0.0029243573214184884,
+            0.0005155651328547381
+          ],
+          [
+            0.000515565132854738,
+            9.089429813132112e-05
+          ]
+        ],
+        "residual_mixture_covariance": [
+          [
+            2.5197937305290627e-07,
+            -5.888211113298142e-08
+          ],
+          [
+            -5.8882111132981416e-08,
+            1.5713173620664533e-06
+          ]
+        ],
+        "geometry_pose_bootstrap_covariance": [
+          [
+            5.388017375582667e-05,
+            7.727082179553164e-08
+          ],
+          [
+            7.727082179553164e-08,
+            1.1182196377423378e-07
+          ]
+        ],
+        "additive_covariance_diagnostic": [
+          [
+            0.002978489474547368,
+            0.0005155835215654007
+          ],
+          [
+            0.0005155835215654006,
+            9.257743745716181e-05
+          ]
+        ]
+      },
+      "bootstrap_replicates_requested": 100,
+      "bootstrap_valid": 100,
+      "bootstrap_skips": {},
+      "diagnostics": {
+        "eigenvalues": [
+          3.0248024886521526e-06,
+          0.003031126745901728
+        ],
+        "trace": 0.00303415154839038,
+        "symmetry_error": 0.0,
+        "variant_fit_rmse_m": [
+          0.0004019607081783146,
+          0.0004815066774850759
+        ],
+        "variant_parameter_estimates": [
+          [
+            -1.4365473667260482,
+            -0.052038539474424626
+          ],
+          [
+            -1.5130242563256977,
+            -0.06552143961729605
+          ]
+        ],
+        "bootstrap_mean_minus_nominal": [
+          -0.0044198966994339894,
+          -0.000715234330475753
+        ],
+        "minimum_source_x_span_m": 1.1364397085650388,
+        "numerical_common_station_span_m": 1.136343034848168
+      },
+      "source_kind": "same_frame_TTA_cluster_position_and_slope",
+      "evidence_group": "frame:9",
+      "candidate_semantics": "unverified_network_marking_candidate",
+      "no_curvature_parameter": true,
+      "no_extrapolation": true,
+      "clear_reference_used": false
+    },
+    {
+      "frame": 9,
+      "time_s": 2.7,
+      "cluster_id": "009_007",
+      "s_mid": 5.3011036923838795,
+      "z": [
+        1.2887377349184603,
+        -0.05608458038289543
+      ],
+      "R": [
+        [
+          4.7945484099509654e-05,
+          -1.7993238855240544e-06
+        ],
+        [
+          -1.7993238855240546e-06,
+          2.5007243360611366e-05
+        ]
+      ],
+      "variants": [
+        3,
+        4
+      ],
+      "source_observation_ids": [
+        "original:9:18",
+        "original:9:23"
+      ],
+      "all_member_observation_ids": [
+        "original:9:18",
+        "original:9:23"
+      ],
+      "scores": [
+        0.2629028558731079,
+        0.25351518392562866
+      ],
+      "support_intervals_m": [
+        [
+          4.718011721488104,
+          5.884195663279656
+        ]
+      ],
+      "measurement_order": [
+        "road_lateral_position_m",
+        "dy_ds_slope"
+      ],
+      "heading_rad": -0.05602588680326854,
+      "R_components": {
+        "tta_sample_covariance": [
+          [
+            3.263286136910884e-07,
+            -2.802752253540965e-06
+          ],
+          [
+            -2.802752253540965e-06,
+            2.4072115852412244e-05
+          ]
+        ],
+        "residual_mixture_covariance": [
+          [
+            1.7774597783874738e-07,
+            6.955756216231055e-08
+          ],
+          [
+            6.955756216231055e-08,
+            1.4113804204037385e-06
+          ]
+        ],
+        "geometry_pose_bootstrap_covariance": [
+          [
+            4.786662828561912e-05,
+            3.142297009429018e-07
+          ],
+          [
+            3.142297009429018e-07,
+            1.0691555796027016e-07
+          ]
+        ],
+        "additive_covariance_diagnostic": [
+          [
+            4.837070287714895e-05,
+            -2.4189649904357526e-06
+          ],
+          [
+            -2.4189649904357526e-06,
+            2.5590411830776252e-05
+          ]
+        ]
+      },
+      "bootstrap_replicates_requested": 100,
+      "bootstrap_valid": 100,
+      "bootstrap_skips": {},
+      "diagnostics": {
+        "eigenvalues": [
+          2.486695855606772e-05,
+          4.80857689040533e-05
+        ],
+        "trace": 7.295272746012102e-05,
+        "symmetry_error": 2.117582368135751e-22,
+        "variant_fit_rmse_m": [
+          0.0003882055024773301,
+          0.0003580334428826431
+        ],
+        "variant_parameter_estimates": [
+          [
+            1.2891416709367176,
+            -0.059553882607580697
+          ],
+          [
+            1.288333798900203,
+            -0.05261527815821017
+          ]
+        ],
+        "bootstrap_mean_minus_nominal": [
+          -0.00011294767260117133,
+          -0.0002523308205196542
+        ],
+        "minimum_source_x_span_m": 1.1662667640960818,
+        "numerical_common_station_span_m": 1.1661839417915525
+      },
+      "source_kind": "same_frame_TTA_cluster_position_and_slope",
+      "evidence_group": "frame:9",
+      "candidate_semantics": "unverified_network_marking_candidate",
+      "no_curvature_parameter": true,
+      "no_extrapolation": true,
+      "clear_reference_used": false
+    }
+  ],
+  "config": {
+    "cluster_distance_m": 0.27,
+    "cluster_slope_gate": 0.2,
+    "min_variants": 2,
+    "bootstrap_replicates": 100,
+    "seed": 2026120409,
+    "min_numerical_s_span_m": 1e-06,
+    "physical_roi": {
+      "x_min": 4.5,
+      "x_max": 16.0,
+      "max_abs_y": 7.0
+    }
+  },
+  "input_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\derived\\preparation\\observations\\all_raw_observations.jsonl",
+  "input_sha256": "154349e37260b6130703fec01fe9dff0d54ceaf9e70e1088b88f92b986c93323",
+  "implementation_sha256": "40d09ba901c3bc38a42b42f6a03e278042cf3cac1fb945d3cff66eaf57c3df82",
+  "no_clear_reference_read": true,
+  "no_test_driven_selection": true,
+  "no_fixed_side_selection": true,
+  "covariance_definition": "Sample covariance of combined TTA + correlated-curve residual + plane/absolute-pose perturbation draws. TTA spread is not divided by variant count.",
+  "residual_definition": "rmse_squared * inverse(X.T W X), with W normalized to total 1 within a curve; mixture over variants, not covariance of their independent mean.",
+  "time_correlation": "One cluster is one frame-level candidate measurement. TTA/anchors are correlated. Consecutive frames may share detector bias, static scene and pose error; cross-time covariance is unavailable and not estimated.",
+  "uncertainty_limits": "Conditional on ground-plane fit, fixed road axes and candidate association. Semantic bias, extrinsic calibration error and cross-frame/global map alignment are not validated by this covariance."
+}

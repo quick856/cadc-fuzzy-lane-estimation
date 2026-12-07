@@ -1,0 +1,46 @@
+{
+  "inputs": {
+    "snow_frames": 100,
+    "first_last_camera_duration_s": 29.700000000000003,
+    "checkpoint_sha256_verified": true
+  },
+  "result_frames": 100,
+  "finite_lane_points_checked": 6540,
+  "causal_source_references_checked": 1485,
+  "summary": {
+    "left": {
+      "states": {
+        "clear_prior": 9,
+        "observed": 42,
+        "predicted": 38,
+        "unavailable": 11
+      },
+      "available_frames": 89,
+      "longest_missing_frames": 11,
+      "frames_with_finite_interval": 89
+    },
+    "right": {
+      "states": {
+        "observed": 38,
+        "predicted": 57,
+        "unavailable": 5
+      },
+      "available_frames": 95,
+      "longest_missing_frames": 5,
+      "frames_with_finite_interval": 95
+    },
+    "center": {
+      "states": {
+        "predicted": 68,
+        "observed": 11,
+        "unavailable": 21
+      },
+      "available_frames": 79,
+      "longest_missing_frames": 21,
+      "frames_with_finite_interval": 79
+    }
+  },
+  "external_source_path_literals": [],
+  "all_100_figures_checked": true,
+  "status": "passed"
+}

@@ -1,0 +1,33 @@
+{
+  "purpose": "Independent elevated-roadside point-cloud diagnostic; no road pixels, lane predictions or paint involved; correction NOT applied to lane reference",
+  "clear_frames": [
+    44,
+    50,
+    56,
+    62
+  ],
+  "snow_frames": [
+    0,
+    10,
+    20,
+    30,
+    38
+  ],
+  "selection": "world z 0..7m relative to snowy initial IMU origin; |road lateral| 6..19m; road station -10..12m; 0.12m voxel; closest-distance below1m",
+  "clear_points": 6437,
+  "snow_points": 20094,
+  "overlap_points": 6294,
+  "raw_nearest_distance_median_m": 0.18677381942599916,
+  "raw_nearest_distance_p90_m": 0.5107369856706565,
+  "diagnostic_translation_world_m": [
+    -0.06379249287892819,
+    -0.043932016571656796,
+    0.009374504835067798
+  ],
+  "diagnostic_translation_road_m": [
+    0.025605694212977235,
+    -0.07310165970504319
+  ],
+  "translated_distance_median_m": 0.1818457645582604,
+  "interpretation": "Nearest-surface consistency diagnostic, not an annotated landmark registration error; sampling and visible facade differences affect residuals; no extra registration applied."
+}

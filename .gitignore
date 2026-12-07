@@ -3,3 +3,8 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 *.log
+datas/runtime/python/
+datas/runtime/cache/
+datas/runtime/config/
+datas/runtime/ipython/
+datas/runtime/jupyter/

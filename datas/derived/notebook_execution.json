@@ -1,0 +1,33 @@
+[
+  {
+    "notebook": "notebooks/01_原始数据与传感器几何.ipynb",
+    "executed_code_cells": 2,
+    "status": "passed",
+    "sha256": "28938c5f7a6199dd92217f769249460d2a597ea4195fa373fc914bdea6f6b4bc"
+  },
+  {
+    "notebook": "notebooks/02_CLRNet逐帧图像检测.ipynb",
+    "executed_code_cells": 2,
+    "status": "passed",
+    "sha256": "e0416706446bc74e6297597cba4b7f8ae831d11c53b86826f12443c6918b99c3"
+  },
+  {
+    "notebook": "notebooks/03_米制观测与晴天先验.ipynb",
+    "executed_code_cells": 2,
+    "status": "passed",
+    "sha256": "9c58b0f1bd937ff0c553c825402d1ccb534e86a2778c32659837e1942e0bfc64"
+  },
+  {
+    "notebook": "notebooks/04_车辆运动融合与模糊范围.ipynb",
+    "executed_code_cells": 2,
+    "status": "passed",
+    "sha256": "50babe39444aedb3321bff5141443293d01d3a639d972f2e43b74d64d7dc7bc3"
+  },
+  {
+    "notebook": "notebooks/05_全序列结果与核验.ipynb",
+    "executed_code_cells": 3,
+    "status": "passed",
+    "sha256": "daa5fd1dcda514aefe04266f0534f62889faa550dd90373c71e95639d67332bd",
+    "preview_note": "Refreshed figure-label previews only; computation outputs unchanged."
+  }
+]

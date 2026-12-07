@@ -1,0 +1,23 @@
+{
+  "physical_marking_id": "shared_yellow_marking_2018_0070_2019_0027",
+  "clear_sequence": "2018_04_02/0070",
+  "snow_sequence": "2019_02_27/0027",
+  "prediction_support_world_s_m": [
+    0.0,
+    6.5
+  ],
+  "road_frame_path": "datas/clear_assistance/reference/road_frame.json",
+  "prior_path": "datas/clear_assistance/filter/frozen_prior.json",
+  "raw_clear_root": "datas/clear_reference",
+  "train_rule": "s < -4 m",
+  "calibration_rule": "-4 <= s < 0 m",
+  "test_rule": "s >= 0 m",
+  "state_fit_uses_train_only": true,
+  "test_labels_for_evaluation_only": true,
+  "calibration_scale_used_by_snow_tracker": false,
+  "uncertainty": "GUM/JCGM 101 Monte Carlo Q05/Q95; frozen_prior calibration_scale is archived prior-only metadata and is NOT a snow-tracker scale",
+  "opposite_travel_directions": true,
+  "association": "same physical marking in common world coordinates, never left-to-left name matching",
+  "reference_kind": "Semiautomatic visible yellow-paint color-ridge reference, not surveyed ground truth",
+  "fixed_lane_width_used": false
+}

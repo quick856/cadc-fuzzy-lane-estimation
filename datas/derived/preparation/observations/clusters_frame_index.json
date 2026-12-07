@@ -1,0 +1,1175 @@
+[
+  {
+    "frame": 0,
+    "raw_observations": 21,
+    "groups": 4,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "000_000",
+      "000_001",
+      "000_002",
+      "000_003"
+    ]
+  },
+  {
+    "frame": 1,
+    "raw_observations": 22,
+    "groups": 5,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "001_000",
+      "001_001",
+      "001_002",
+      "001_003"
+    ]
+  },
+  {
+    "frame": 2,
+    "raw_observations": 21,
+    "groups": 5,
+    "measurement_clusters": 5,
+    "cluster_ids": [
+      "002_000",
+      "002_001",
+      "002_002",
+      "002_003",
+      "002_004"
+    ]
+  },
+  {
+    "frame": 3,
+    "raw_observations": 25,
+    "groups": 5,
+    "measurement_clusters": 5,
+    "cluster_ids": [
+      "003_000",
+      "003_001",
+      "003_002",
+      "003_003",
+      "003_004"
+    ]
+  },
+  {
+    "frame": 4,
+    "raw_observations": 29,
+    "groups": 8,
+    "measurement_clusters": 5,
+    "cluster_ids": [
+      "004_000",
+      "004_001",
+      "004_002",
+      "004_003",
+      "004_006"
+    ]
+  },
+  {
+    "frame": 5,
+    "raw_observations": 22,
+    "groups": 5,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "005_000",
+      "005_001",
+      "005_002",
+      "005_003"
+    ]
+  },
+  {
+    "frame": 6,
+    "raw_observations": 15,
+    "groups": 3,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "006_000",
+      "006_001",
+      "006_002"
+    ]
+  },
+  {
+    "frame": 7,
+    "raw_observations": 15,
+    "groups": 4,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "007_000",
+      "007_001",
+      "007_002"
+    ]
+  },
+  {
+    "frame": 8,
+    "raw_observations": 23,
+    "groups": 6,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "008_000",
+      "008_001",
+      "008_002",
+      "008_003"
+    ]
+  },
+  {
+    "frame": 9,
+    "raw_observations": 28,
+    "groups": 8,
+    "measurement_clusters": 6,
+    "cluster_ids": [
+      "009_000",
+      "009_001",
+      "009_002",
+      "009_004",
+      "009_005",
+      "009_007"
+    ]
+  },
+  {
+    "frame": 10,
+    "raw_observations": 20,
+    "groups": 4,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "010_000",
+      "010_001",
+      "010_002",
+      "010_003"
+    ]
+  },
+  {
+    "frame": 11,
+    "raw_observations": 18,
+    "groups": 5,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "011_000",
+      "011_001",
+      "011_002",
+      "011_003"
+    ]
+  },
+  {
+    "frame": 12,
+    "raw_observations": 21,
+    "groups": 6,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "012_000",
+      "012_001",
+      "012_002"
+    ]
+  },
+  {
+    "frame": 13,
+    "raw_observations": 24,
+    "groups": 7,
+    "measurement_clusters": 6,
+    "cluster_ids": [
+      "013_000",
+      "013_001",
+      "013_002",
+      "013_003",
+      "013_004",
+      "013_005"
+    ]
+  },
+  {
+    "frame": 14,
+    "raw_observations": 20,
+    "groups": 5,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "014_000",
+      "014_001",
+      "014_002",
+      "014_003"
+    ]
+  },
+  {
+    "frame": 15,
+    "raw_observations": 21,
+    "groups": 6,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "015_000",
+      "015_001",
+      "015_002"
+    ]
+  },
+  {
+    "frame": 16,
+    "raw_observations": 22,
+    "groups": 6,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "016_000",
+      "016_001",
+      "016_002",
+      "016_004"
+    ]
+  },
+  {
+    "frame": 17,
+    "raw_observations": 27,
+    "groups": 6,
+    "measurement_clusters": 6,
+    "cluster_ids": [
+      "017_000",
+      "017_001",
+      "017_002",
+      "017_003",
+      "017_004",
+      "017_005"
+    ]
+  },
+  {
+    "frame": 18,
+    "raw_observations": 22,
+    "groups": 6,
+    "measurement_clusters": 5,
+    "cluster_ids": [
+      "018_000",
+      "018_001",
+      "018_002",
+      "018_003",
+      "018_005"
+    ]
+  },
+  {
+    "frame": 19,
+    "raw_observations": 22,
+    "groups": 5,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "019_000",
+      "019_001",
+      "019_002",
+      "019_003"
+    ]
+  },
+  {
+    "frame": 20,
+    "raw_observations": 24,
+    "groups": 6,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "020_000",
+      "020_001",
+      "020_002",
+      "020_003"
+    ]
+  },
+  {
+    "frame": 21,
+    "raw_observations": 18,
+    "groups": 4,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "021_000",
+      "021_001",
+      "021_002"
+    ]
+  },
+  {
+    "frame": 22,
+    "raw_observations": 14,
+    "groups": 3,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "022_000",
+      "022_001",
+      "022_002"
+    ]
+  },
+  {
+    "frame": 23,
+    "raw_observations": 25,
+    "groups": 6,
+    "measurement_clusters": 5,
+    "cluster_ids": [
+      "023_000",
+      "023_001",
+      "023_002",
+      "023_003",
+      "023_004"
+    ]
+  },
+  {
+    "frame": 24,
+    "raw_observations": 18,
+    "groups": 4,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "024_000",
+      "024_001",
+      "024_002",
+      "024_003"
+    ]
+  },
+  {
+    "frame": 25,
+    "raw_observations": 16,
+    "groups": 3,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "025_000",
+      "025_001",
+      "025_002"
+    ]
+  },
+  {
+    "frame": 26,
+    "raw_observations": 19,
+    "groups": 6,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "026_000",
+      "026_001",
+      "026_002",
+      "026_004"
+    ]
+  },
+  {
+    "frame": 27,
+    "raw_observations": 15,
+    "groups": 4,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "027_000",
+      "027_001",
+      "027_002"
+    ]
+  },
+  {
+    "frame": 28,
+    "raw_observations": 23,
+    "groups": 6,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "028_000",
+      "028_001",
+      "028_002",
+      "028_003"
+    ]
+  },
+  {
+    "frame": 29,
+    "raw_observations": 14,
+    "groups": 4,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "029_000",
+      "029_001",
+      "029_002"
+    ]
+  },
+  {
+    "frame": 30,
+    "raw_observations": 5,
+    "groups": 2,
+    "measurement_clusters": 2,
+    "cluster_ids": [
+      "030_000",
+      "030_001"
+    ]
+  },
+  {
+    "frame": 31,
+    "raw_observations": 6,
+    "groups": 3,
+    "measurement_clusters": 2,
+    "cluster_ids": [
+      "031_000",
+      "031_001"
+    ]
+  },
+  {
+    "frame": 32,
+    "raw_observations": 0,
+    "groups": 0,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 33,
+    "raw_observations": 0,
+    "groups": 0,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 34,
+    "raw_observations": 3,
+    "groups": 1,
+    "measurement_clusters": 1,
+    "cluster_ids": [
+      "034_000"
+    ]
+  },
+  {
+    "frame": 35,
+    "raw_observations": 5,
+    "groups": 4,
+    "measurement_clusters": 1,
+    "cluster_ids": [
+      "035_000"
+    ]
+  },
+  {
+    "frame": 36,
+    "raw_observations": 1,
+    "groups": 1,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 37,
+    "raw_observations": 0,
+    "groups": 0,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 38,
+    "raw_observations": 0,
+    "groups": 0,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 39,
+    "raw_observations": 2,
+    "groups": 1,
+    "measurement_clusters": 1,
+    "cluster_ids": [
+      "039_000"
+    ]
+  },
+  {
+    "frame": 40,
+    "raw_observations": 1,
+    "groups": 1,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 41,
+    "raw_observations": 4,
+    "groups": 2,
+    "measurement_clusters": 1,
+    "cluster_ids": [
+      "041_000"
+    ]
+  },
+  {
+    "frame": 42,
+    "raw_observations": 3,
+    "groups": 1,
+    "measurement_clusters": 1,
+    "cluster_ids": [
+      "042_000"
+    ]
+  },
+  {
+    "frame": 43,
+    "raw_observations": 3,
+    "groups": 1,
+    "measurement_clusters": 1,
+    "cluster_ids": [
+      "043_000"
+    ]
+  },
+  {
+    "frame": 44,
+    "raw_observations": 9,
+    "groups": 3,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "044_000",
+      "044_001",
+      "044_002"
+    ]
+  },
+  {
+    "frame": 45,
+    "raw_observations": 6,
+    "groups": 1,
+    "measurement_clusters": 1,
+    "cluster_ids": [
+      "045_000"
+    ]
+  },
+  {
+    "frame": 46,
+    "raw_observations": 6,
+    "groups": 2,
+    "measurement_clusters": 2,
+    "cluster_ids": [
+      "046_000",
+      "046_001"
+    ]
+  },
+  {
+    "frame": 47,
+    "raw_observations": 0,
+    "groups": 0,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 48,
+    "raw_observations": 0,
+    "groups": 0,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 49,
+    "raw_observations": 0,
+    "groups": 0,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 50,
+    "raw_observations": 0,
+    "groups": 0,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 51,
+    "raw_observations": 0,
+    "groups": 0,
+    "measurement_clusters": 0,
+    "cluster_ids": []
+  },
+  {
+    "frame": 52,
+    "raw_observations": 10,
+    "groups": 8,
+    "measurement_clusters": 2,
+    "cluster_ids": [
+      "052_001",
+      "052_006"
+    ]
+  },
+  {
+    "frame": 53,
+    "raw_observations": 27,
+    "groups": 17,
+    "measurement_clusters": 7,
+    "cluster_ids": [
+      "053_001",
+      "053_005",
+      "053_007",
+      "053_008",
+      "053_009",
+      "053_010",
+      "053_014"
+    ]
+  },
+  {
+    "frame": 54,
+    "raw_observations": 29,
+    "groups": 24,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "054_001",
+      "054_012",
+      "054_014",
+      "054_020"
+    ]
+  },
+  {
+    "frame": 55,
+    "raw_observations": 36,
+    "groups": 27,
+    "measurement_clusters": 8,
+    "cluster_ids": [
+      "055_000",
+      "055_001",
+      "055_007",
+      "055_011",
+      "055_014",
+      "055_015",
+      "055_017",
+      "055_020"
+    ]
+  },
+  {
+    "frame": 56,
+    "raw_observations": 36,
+    "groups": 25,
+    "measurement_clusters": 8,
+    "cluster_ids": [
+      "056_000",
+      "056_007",
+      "056_013",
+      "056_016",
+      "056_017",
+      "056_018",
+      "056_020",
+      "056_022"
+    ]
+  },
+  {
+    "frame": 57,
+    "raw_observations": 33,
+    "groups": 24,
+    "measurement_clusters": 7,
+    "cluster_ids": [
+      "057_000",
+      "057_002",
+      "057_004",
+      "057_008",
+      "057_009",
+      "057_011",
+      "057_018"
+    ]
+  },
+  {
+    "frame": 58,
+    "raw_observations": 33,
+    "groups": 23,
+    "measurement_clusters": 6,
+    "cluster_ids": [
+      "058_004",
+      "058_008",
+      "058_009",
+      "058_011",
+      "058_012",
+      "058_017"
+    ]
+  },
+  {
+    "frame": 59,
+    "raw_observations": 31,
+    "groups": 25,
+    "measurement_clusters": 5,
+    "cluster_ids": [
+      "059_001",
+      "059_007",
+      "059_008",
+      "059_015",
+      "059_016"
+    ]
+  },
+  {
+    "frame": 60,
+    "raw_observations": 32,
+    "groups": 21,
+    "measurement_clusters": 9,
+    "cluster_ids": [
+      "060_003",
+      "060_005",
+      "060_006",
+      "060_007",
+      "060_009",
+      "060_011",
+      "060_012",
+      "060_015",
+      "060_016"
+    ]
+  },
+  {
+    "frame": 61,
+    "raw_observations": 28,
+    "groups": 20,
+    "measurement_clusters": 6,
+    "cluster_ids": [
+      "061_000",
+      "061_002",
+      "061_004",
+      "061_007",
+      "061_008",
+      "061_016"
+    ]
+  },
+  {
+    "frame": 62,
+    "raw_observations": 36,
+    "groups": 25,
+    "measurement_clusters": 9,
+    "cluster_ids": [
+      "062_000",
+      "062_002",
+      "062_004",
+      "062_006",
+      "062_008",
+      "062_009",
+      "062_010",
+      "062_012",
+      "062_018"
+    ]
+  },
+  {
+    "frame": 63,
+    "raw_observations": 31,
+    "groups": 21,
+    "measurement_clusters": 7,
+    "cluster_ids": [
+      "063_003",
+      "063_007",
+      "063_009",
+      "063_010",
+      "063_017",
+      "063_018",
+      "063_019"
+    ]
+  },
+  {
+    "frame": 64,
+    "raw_observations": 31,
+    "groups": 24,
+    "measurement_clusters": 6,
+    "cluster_ids": [
+      "064_000",
+      "064_002",
+      "064_006",
+      "064_012",
+      "064_014",
+      "064_018"
+    ]
+  },
+  {
+    "frame": 65,
+    "raw_observations": 34,
+    "groups": 19,
+    "measurement_clusters": 11,
+    "cluster_ids": [
+      "065_000",
+      "065_001",
+      "065_003",
+      "065_004",
+      "065_007",
+      "065_008",
+      "065_011",
+      "065_012",
+      "065_013",
+      "065_014",
+      "065_017"
+    ]
+  },
+  {
+    "frame": 66,
+    "raw_observations": 32,
+    "groups": 22,
+    "measurement_clusters": 7,
+    "cluster_ids": [
+      "066_000",
+      "066_001",
+      "066_003",
+      "066_004",
+      "066_007",
+      "066_011",
+      "066_012"
+    ]
+  },
+  {
+    "frame": 67,
+    "raw_observations": 33,
+    "groups": 23,
+    "measurement_clusters": 8,
+    "cluster_ids": [
+      "067_001",
+      "067_002",
+      "067_004",
+      "067_009",
+      "067_010",
+      "067_015",
+      "067_016",
+      "067_019"
+    ]
+  },
+  {
+    "frame": 68,
+    "raw_observations": 29,
+    "groups": 22,
+    "measurement_clusters": 5,
+    "cluster_ids": [
+      "068_000",
+      "068_002",
+      "068_007",
+      "068_011",
+      "068_018"
+    ]
+  },
+  {
+    "frame": 69,
+    "raw_observations": 33,
+    "groups": 22,
+    "measurement_clusters": 8,
+    "cluster_ids": [
+      "069_003",
+      "069_004",
+      "069_006",
+      "069_009",
+      "069_010",
+      "069_011",
+      "069_013",
+      "069_015"
+    ]
+  },
+  {
+    "frame": 70,
+    "raw_observations": 23,
+    "groups": 16,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "070_000",
+      "070_002",
+      "070_003",
+      "070_010"
+    ]
+  },
+  {
+    "frame": 71,
+    "raw_observations": 31,
+    "groups": 19,
+    "measurement_clusters": 9,
+    "cluster_ids": [
+      "071_000",
+      "071_001",
+      "071_002",
+      "071_003",
+      "071_008",
+      "071_009",
+      "071_012",
+      "071_013",
+      "071_014"
+    ]
+  },
+  {
+    "frame": 72,
+    "raw_observations": 35,
+    "groups": 26,
+    "measurement_clusters": 7,
+    "cluster_ids": [
+      "072_001",
+      "072_003",
+      "072_005",
+      "072_010",
+      "072_012",
+      "072_016",
+      "072_024"
+    ]
+  },
+  {
+    "frame": 73,
+    "raw_observations": 32,
+    "groups": 27,
+    "measurement_clusters": 5,
+    "cluster_ids": [
+      "073_000",
+      "073_003",
+      "073_006",
+      "073_010",
+      "073_015"
+    ]
+  },
+  {
+    "frame": 74,
+    "raw_observations": 31,
+    "groups": 22,
+    "measurement_clusters": 7,
+    "cluster_ids": [
+      "074_000",
+      "074_003",
+      "074_010",
+      "074_014",
+      "074_016",
+      "074_018",
+      "074_021"
+    ]
+  },
+  {
+    "frame": 75,
+    "raw_observations": 33,
+    "groups": 23,
+    "measurement_clusters": 8,
+    "cluster_ids": [
+      "075_000",
+      "075_003",
+      "075_004",
+      "075_005",
+      "075_007",
+      "075_009",
+      "075_016",
+      "075_018"
+    ]
+  },
+  {
+    "frame": 76,
+    "raw_observations": 30,
+    "groups": 20,
+    "measurement_clusters": 7,
+    "cluster_ids": [
+      "076_000",
+      "076_001",
+      "076_002",
+      "076_003",
+      "076_009",
+      "076_012",
+      "076_018"
+    ]
+  },
+  {
+    "frame": 77,
+    "raw_observations": 34,
+    "groups": 27,
+    "measurement_clusters": 6,
+    "cluster_ids": [
+      "077_000",
+      "077_002",
+      "077_004",
+      "077_008",
+      "077_019",
+      "077_023"
+    ]
+  },
+  {
+    "frame": 78,
+    "raw_observations": 32,
+    "groups": 27,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "078_009",
+      "078_015",
+      "078_016",
+      "078_018"
+    ]
+  },
+  {
+    "frame": 79,
+    "raw_observations": 31,
+    "groups": 19,
+    "measurement_clusters": 7,
+    "cluster_ids": [
+      "079_001",
+      "079_008",
+      "079_009",
+      "079_010",
+      "079_013",
+      "079_015",
+      "079_017"
+    ]
+  },
+  {
+    "frame": 80,
+    "raw_observations": 24,
+    "groups": 18,
+    "measurement_clusters": 5,
+    "cluster_ids": [
+      "080_004",
+      "080_005",
+      "080_007",
+      "080_012",
+      "080_017"
+    ]
+  },
+  {
+    "frame": 81,
+    "raw_observations": 18,
+    "groups": 16,
+    "measurement_clusters": 2,
+    "cluster_ids": [
+      "081_001",
+      "081_006"
+    ]
+  },
+  {
+    "frame": 82,
+    "raw_observations": 13,
+    "groups": 11,
+    "measurement_clusters": 2,
+    "cluster_ids": [
+      "082_006",
+      "082_007"
+    ]
+  },
+  {
+    "frame": 83,
+    "raw_observations": 20,
+    "groups": 14,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "083_003",
+      "083_005",
+      "083_006",
+      "083_009"
+    ]
+  },
+  {
+    "frame": 84,
+    "raw_observations": 18,
+    "groups": 16,
+    "measurement_clusters": 2,
+    "cluster_ids": [
+      "084_004",
+      "084_005"
+    ]
+  },
+  {
+    "frame": 85,
+    "raw_observations": 16,
+    "groups": 11,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "085_002",
+      "085_006",
+      "085_010"
+    ]
+  },
+  {
+    "frame": 86,
+    "raw_observations": 16,
+    "groups": 12,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "086_000",
+      "086_003",
+      "086_006",
+      "086_007"
+    ]
+  },
+  {
+    "frame": 87,
+    "raw_observations": 13,
+    "groups": 9,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "087_000",
+      "087_001",
+      "087_006"
+    ]
+  },
+  {
+    "frame": 88,
+    "raw_observations": 20,
+    "groups": 16,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "088_002",
+      "088_005",
+      "088_008",
+      "088_015"
+    ]
+  },
+  {
+    "frame": 89,
+    "raw_observations": 18,
+    "groups": 12,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "089_000",
+      "089_002",
+      "089_003",
+      "089_004"
+    ]
+  },
+  {
+    "frame": 90,
+    "raw_observations": 13,
+    "groups": 11,
+    "measurement_clusters": 1,
+    "cluster_ids": [
+      "090_000"
+    ]
+  },
+  {
+    "frame": 91,
+    "raw_observations": 11,
+    "groups": 9,
+    "measurement_clusters": 1,
+    "cluster_ids": [
+      "091_002"
+    ]
+  },
+  {
+    "frame": 92,
+    "raw_observations": 11,
+    "groups": 9,
+    "measurement_clusters": 2,
+    "cluster_ids": [
+      "092_000",
+      "092_002"
+    ]
+  },
+  {
+    "frame": 93,
+    "raw_observations": 10,
+    "groups": 6,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "093_000",
+      "093_003",
+      "093_004",
+      "093_005"
+    ]
+  },
+  {
+    "frame": 94,
+    "raw_observations": 14,
+    "groups": 13,
+    "measurement_clusters": 1,
+    "cluster_ids": [
+      "094_008"
+    ]
+  },
+  {
+    "frame": 95,
+    "raw_observations": 19,
+    "groups": 17,
+    "measurement_clusters": 2,
+    "cluster_ids": [
+      "095_001",
+      "095_007"
+    ]
+  },
+  {
+    "frame": 96,
+    "raw_observations": 21,
+    "groups": 16,
+    "measurement_clusters": 4,
+    "cluster_ids": [
+      "096_000",
+      "096_002",
+      "096_003",
+      "096_005"
+    ]
+  },
+  {
+    "frame": 97,
+    "raw_observations": 24,
+    "groups": 17,
+    "measurement_clusters": 6,
+    "cluster_ids": [
+      "097_000",
+      "097_001",
+      "097_003",
+      "097_005",
+      "097_013",
+      "097_014"
+    ]
+  },
+  {
+    "frame": 98,
+    "raw_observations": 21,
+    "groups": 18,
+    "measurement_clusters": 3,
+    "cluster_ids": [
+      "098_000",
+      "098_007",
+      "098_009"
+    ]
+  },
+  {
+    "frame": 99,
+    "raw_observations": 20,
+    "groups": 18,
+    "measurement_clusters": 2,
+    "cluster_ids": [
+      "099_000",
+      "099_011"
+    ]
+  }
+]

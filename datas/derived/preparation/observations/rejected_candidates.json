@@ -1,0 +1,471 @@
+[
+  {
+    "frame": 47,
+    "variant": 4,
+    "detection_id": 0,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 63,
+    "variant": 0,
+    "detection_id": 3,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 63,
+    "variant": 1,
+    "detection_id": 9,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 63,
+    "variant": 3,
+    "detection_id": 21,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 63,
+    "variant": 4,
+    "detection_id": 27,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 63,
+    "variant": 5,
+    "detection_id": 32,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 64,
+    "variant": 0,
+    "detection_id": 4,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 64,
+    "variant": 1,
+    "detection_id": 7,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 64,
+    "variant": 3,
+    "detection_id": 19,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 64,
+    "variant": 4,
+    "detection_id": 25,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 64,
+    "variant": 5,
+    "detection_id": 31,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 66,
+    "variant": 3,
+    "detection_id": 20,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 66,
+    "variant": 4,
+    "detection_id": 27,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 66,
+    "variant": 5,
+    "detection_id": 33,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 87,
+    "variant": 3,
+    "detection_id": 9,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 87,
+    "variant": 4,
+    "detection_id": 13,
+    "valid_points": 1,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 87,
+    "variant": 5,
+    "detection_id": 14,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 88,
+    "variant": 1,
+    "detection_id": 4,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 88,
+    "variant": 3,
+    "detection_id": 11,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 88,
+    "variant": 4,
+    "detection_id": 16,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 88,
+    "variant": 5,
+    "detection_id": 20,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 89,
+    "variant": 3,
+    "detection_id": 9,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 89,
+    "variant": 4,
+    "detection_id": 14,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 89,
+    "variant": 5,
+    "detection_id": 16,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 90,
+    "variant": 3,
+    "detection_id": 4,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 90,
+    "variant": 4,
+    "detection_id": 9,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 90,
+    "variant": 5,
+    "detection_id": 12,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 91,
+    "variant": 0,
+    "detection_id": 0,
+    "valid_points": 1,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 91,
+    "variant": 1,
+    "detection_id": 1,
+    "valid_points": 1,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 91,
+    "variant": 3,
+    "detection_id": 4,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 91,
+    "variant": 4,
+    "detection_id": 8,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 91,
+    "variant": 5,
+    "detection_id": 13,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 92,
+    "variant": 0,
+    "detection_id": 0,
+    "valid_points": 1,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 92,
+    "variant": 1,
+    "detection_id": 1,
+    "valid_points": 1,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 92,
+    "variant": 3,
+    "detection_id": 6,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 92,
+    "variant": 4,
+    "detection_id": 9,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 92,
+    "variant": 5,
+    "detection_id": 13,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 93,
+    "variant": 3,
+    "detection_id": 4,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 93,
+    "variant": 4,
+    "detection_id": 7,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 93,
+    "variant": 5,
+    "detection_id": 10,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 94,
+    "variant": 0,
+    "detection_id": 0,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 94,
+    "variant": 1,
+    "detection_id": 2,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 94,
+    "variant": 3,
+    "detection_id": 8,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 94,
+    "variant": 4,
+    "detection_id": 11,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 94,
+    "variant": 5,
+    "detection_id": 16,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 95,
+    "variant": 1,
+    "detection_id": 5,
+    "valid_points": 1,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 95,
+    "variant": 3,
+    "detection_id": 11,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 95,
+    "variant": 4,
+    "detection_id": 15,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 95,
+    "variant": 5,
+    "detection_id": 20,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 96,
+    "variant": 0,
+    "detection_id": 1,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 96,
+    "variant": 1,
+    "detection_id": 3,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 96,
+    "variant": 2,
+    "detection_id": 9,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 96,
+    "variant": 3,
+    "detection_id": 11,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 96,
+    "variant": 4,
+    "detection_id": 17,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 96,
+    "variant": 5,
+    "detection_id": 25,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 97,
+    "variant": 1,
+    "detection_id": 6,
+    "valid_points": 1,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 98,
+    "variant": 0,
+    "detection_id": 3,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 98,
+    "variant": 1,
+    "detection_id": 7,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 98,
+    "variant": 2,
+    "detection_id": 11,
+    "valid_points": 1,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 98,
+    "variant": 3,
+    "detection_id": 13,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 98,
+    "variant": 4,
+    "detection_id": 18,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 98,
+    "variant": 5,
+    "detection_id": 24,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 99,
+    "variant": 0,
+    "detection_id": 2,
+    "valid_points": 1,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 99,
+    "variant": 1,
+    "detection_id": 6,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 99,
+    "variant": 3,
+    "detection_id": 11,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 99,
+    "variant": 4,
+    "detection_id": 16,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  },
+  {
+    "frame": 99,
+    "variant": 5,
+    "detection_id": 22,
+    "valid_points": 0,
+    "reason": "fewer_than_two_finite_points_inside_physical_roi"
+  }
+]

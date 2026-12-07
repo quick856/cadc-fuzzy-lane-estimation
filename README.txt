@@ -1,85 +1,140 @@
-CADC雪天车道几何与模糊范围估计
-2026年12月2日本地复算版本
+CADC 雪天车道线识别、车辆运动补全与晴天辅助
+本地完整序列版本：2026-12-07
 
-一 当前结果
-本仓库包含CADC 2019_02_27/0027的100帧前视图、同步激光雷达、NovAtel位姿、
-标定文件和CLRNet ONNX权重。序列29.7秒，每0.3秒一帧。运行时不下载数据或
-模型，不依赖每日任务目录；Python科学计算软件依赖见requirements.txt。
+完整处理100帧；左标线89帧、右标线95帧、车道中心79帧存在可用曲线与
+相应范围。这些数量包含时序预测，不是检测正确率；少量边缘端点缺乏
+足够蒙特卡洛支持，保留空值并在逐点状态中标明。
 
-本轮完成图像估计、运动预测、融合估计三组，分别在53、59、65帧输出数值。
-图像估计使用当帧候选；运动预测先用最后一次有效图像初始化，然后仅以位姿
-搬运已有曲线，当前帧图像不进入当帧预测；融合估计共同拟合过去及当前观测。
-运动预测最长0.9秒，且不延伸到未覆盖的纵向范围。车道外的历史结果不再输出。
+1. 先看结果
 
-固定10个连续3帧检测缺失窗口，全部增强版本一并移除，按时间重新建图。
-其中7个窗口、17帧、24个左右侧观测可配对评价。对留出原图CLRNet观测的
-一致性RMSE为：运动预测0.304541米，融合0.251467米；区间覆盖率分别
-50.748%和58.544%，平均范围宽度0.477834米和0.458885米。
-这是对留出检测的一致性，不是相对真实油漆标线的精度。原图审核14帧未取得
-可信的本车左右油漆标线点列，审核记录也随结果保存。
+双击“查看全部结果.html”，逐帧切换或播放全部100帧。左边为原图，右边为
+同图叠加的车道线融合估计，图例只区分左标线、车道中心、右标线和模糊
+范围。暂无结果的对象另行注明；具体信息来源放在可展开详情中。
+当前晴天约束主要作用于已配准的那段左侧黄色标线。原始图像未被覆盖。
 
-二 实际方法
-CLRNet提供图像候选；LiDAR路面与相机标定把它们转换为米制点；NovAtel位姿
-将同一段道路的多帧观测对齐。固定车辆位姿后，以Catmull–Rom样条表示局部
-车道中心，同时估计局部常数宽度，左右标线由中心加减半宽生成。对观测使用
-Huber稳健加权最小二乘。每个局部走廊具有track编号，重新关联时建立新编号。
-这借鉴MonoLaM的样条、多帧关联思路，不是原论文完整SLAM复现，未联合优化
-车辆位姿，也没有声称完成交叉路口的拓扑车道网络。
+figs/final/frames/                  全100帧原图与估计并排图
+figs/final/contact_sheets/          覆盖全部帧的联系表
+figs/final/逐帧输出状态.png          三类道路要素的全时段状态
+figs/final/位置与模糊范围.png        车前6.5米断面的逐帧位置与范围
+datas/derived/current/frame_summary.csv      每帧数值表
+datas/derived/current/all_curve_points.csv   全部断面、中心和模糊上下界
+datas/derived/current/sequence_results.jsonl 每帧完整曲线、来源与关联
+datas/derived/current/reference_evaluation/  晴天参考对照与误差表
 
-200次重采样中，同一原始帧共享位姿、路面扰动；按连续帧块抽样，不把增强
-版本及同一曲线锚点视为独立相机观测。5%/95%分位构成点态范围，必要时扩展
-以包含稳健众数，再表示为三角模糊数。分位水平不等于已验证的90%真实覆盖率。
-宽度先验均值3.375米、标准差0.15米，约束2.9至4.0米；这些是模型先验。
-原始路面、图像没有明确标线时，输出仍属于观测与先验共同约束的候选估计。
+“位置可用帧”指该帧存在一段有支持的曲线，不代表整幅图都识别成功。
+没有可靠支持的部分留空；图像和历史信息的来源保留在详情及数据字段中。不同物理标线
+不连成同一条时间曲线。6.5米断面随车前移，坐标变化不是油漆标线移动。
 
-三 文件位置
-datas/cadc/                    100帧原始图像、点云、位姿和标定
-datas/derived/detections.json   100帧×6种增强的网络候选
-datas/derived/motion_fusion/    三组数值、200组样本、留出误差、审核与验证
-checkpoints/                   CLRNet DLA34 ONNX和来源说明
-codes/                         计算、绘图、验证和有意义的小型回归测试
-notebooks/01、02、03             数据/检测/早期方法复算
-notebooks/04                    最新图像运动融合及留出实验，已执行
-figs/final/motion_fusion/       最新三组同帧叠加、时序模糊范围、固定坐标图、留出误差
-figs/raw/                      四个示例原图；全部100张原图在datas中
+2. 数据和目录
 
-早期七帧二次曲线方法仍可复算，其历史车道有效性检查已修复。当前研究结果
-以motion_fusion子目录为准；旧结果不与新三组试验混合。
+datas/          所有运行输入、计算数据、内置环境和离线安装包
+notebooks/      01至05：数据核验、检测、米制观测/晴天先验、运动融合、结果核验
+checkpoints/    CLRNet DLA34 ONNX推理权重、来源和许可证
+figs/           raw全部原图；intermediate中间候选；final完整结果
+codes/          当前计算、绘图、评价和核验代码
 
-四 复算命令
-在仓库根目录，以Python3.9或3.11运行：
-  python -m pip install -r requirements.txt
-  python codes/run.py all
-  python codes/run.py verify
+雪天CADC 2019_02_27/0027：100张前视image_00图、100帧点云、100条NovAtel
+位姿和原始标定，间隔0.3秒，首末29.7秒。这里只包含实际使用的前视序列。
+晴天CADC 2018_04_02/0070：本地50张偶数帧图、50帧点云、100条位姿。
+可用图像首末9.8秒；原100条图像时间戳首末9.9秒。晴雪行驶方向相反，
+用物理位置配准同一条标线，不按相机中的左右名称对应。
 
-只重新计算最新三组，使用已核验的图像检测缓存：
-  python codes/run.py compare --bootstrap 200
+datas/cadc/                 雪天原始数据
+datas/clear_reference/      晴天原始数据及独立标定
+datas/clear_assistance/     冻结配准、参考、空间划分和先验核验基准
+datas/derived/detections.json    100帧、六种增强的CLRNet候选
+datas/derived/preparation/      从原始数据重建的米制观测、参考和先验
+datas/derived/current/          当前完整结果
+datas/runtime/python/           已安装的Windows x64 Python及依赖
+datas/installers/               Python压缩包、wheelhouse、哈希锁与离线恢复脚本
 
-单独重新运行原始图像识别：
-  python codes/run.py infer
+3. 方法与本次增量
 
-独立检查：
-  python -m unittest codes.test_motion_fusion
-  python -m codes.motion_fusion --verify
+CLRNet沿用现有DLA34模型及六种亮度/镜像增强，输出候选标线。增强版本
+不是独立采集的图像。权重已包含，ONNX Runtime执行CPU推理，无需额外
+下载PyTorch或在线模型。激光雷达拟合路面，相机标定将曲线投影到米制
+地面坐标。CADC图像已经去畸变，不再重复去畸变。
 
-04 notebook实际重新计算全部三组和留出窗口，不只是读取已有图片。
-版本中的检查包括因果性、无观测外推、历史过期、样条重现、Bootstrap端点及
-留出统计重算；检查通过不代表油漆标线已被物理真值验证。
+连续车辆位姿将历史标线转换到当前车辆坐标，形成更新前运动预测，再
+与当前图像匹配并用Huber稳健加权Catmull–Rom样条更新。Huber降低少量
+异常观测的影响，样条用连续小段曲线表示标线。多条线采用一对一匹配
+（匈牙利算法），避免一条新观测同时更新多条历史线。原有走向、位置
+残差和创新门控不变；取消固定0.9秒后删除历史的旧时限，只传播仍有
+当前空间和走向支持的历史曲线。
 
-五 复算口径
-method_estimates.csv每个方法有100行，无有效输出时保留空值和reason。
-left/centre/right各有lower、mode、upper，单位米，表格断面为当帧车前6.5米。
-横向向左为正。各帧取的是随车移动的断面；固定道路坐标图单独绘制，不将
-随车横坐标变化解释为油漆标线移动。图像带按完整曲线投影，并保留未覆盖区间。
-误差先对每帧左右侧平均，再对窗口平均，最后各有效窗口等权。留出观测没有
-参与相应窗口的识别、关联与地图优化，也未用于调整参数到指定覆盖率。
-三角数仅是区间到模糊输入的表示约定。真实当前车道身份仍需独立参考检查。
+左右独立估计，不用3.375米固定宽度生成缺失侧。原有2.65–4.25米间距
+只检查两条独立候选能否配成车道，不是宽度标定或缺失侧生成规则。
+仅在左右共同支持且顺序、走向相容的断面取中点；相交部分不生成中线。
 
-六 维护和来源
-本轮只更新本地Git仓库，没有配置或推送远程。新开发先在每日任务目录进行，
-通过复算后才保留当前运行代码、数据、执行过的notebook及最终图。
-原图、点云、权重及样本NPZ采用Git LFS；当前工作目录保留完整文件。
-CADC: https://github.com/mpitropov/cadc_devkit  数据许可CC BY-NC 4.0。
-CLRNet: https://github.com/Turoad/CLRNet  算法代码Apache-2.0。
-所附ONNX为第三方导出；确切来源与SHA在checkpoints说明中。
-方法文献与当前实现的区别见方法选择与后续融合方案.txt。
+晴天先验只辅助已配准的同一黄色标线及道路坐标0–6.5米区域：用后方
+晴天训练段构建直行和曲率假设，雪天图像更新两者权重；先验作为附加
+约束进入原图像与运动融合。离开该物理范围后不用于其他道路分支。
+测试段不用于拟合参数；旧0.1977范围缩放系数没有进入当前雪天流程。
+
+4. 模糊范围的固定规则
+
+采用蒙特卡洛不确定度传播法（JCGM 101:2008）：扰动图像、路面、位姿、
+残差和先验，再重新求解。同一原始帧的位姿、路面等扰动在左右侧共享。
+连续历史按两帧块重采样，各标线使用各自已有历史；同帧锚点不是独立图像。
+
+全序列默认400次抽样，固定随机种子；--mc-draws 3200可提高抽样精度，
+不改变方法、分位水平或中心。algorithm_validation.json记录前200次与
+400次端点差，400次不代表所有端点已经达到厘米级数值收敛。
+
+q05_m/q95_m（同lower_m/upper_m）是原5%和95%分位，用于区间评价。
+mode_m是原稳健中心。若中心落在分位区间外，仅将三角模糊支撑扩为：
+fuzzy_lower_m=min(q05_m,mode_m)，fuzzy_upper_m=max(q95_m,mode_m)。
+原分位数和中心都不改。图片半透明带使用模糊支撑；评价分别列两种覆盖率。
+抽样支持不足的边缘端点留空，并保存有效mask、抽样数与状态，不补造带宽。
+名义5%–95%点态范围不等于已经证实90%真实覆盖率。
+
+5. 运行和安装版本
+
+已安装Windows x64 Python 3.11.9及117项锁定依赖，不调用系统Python、
+旧每日任务runtime、网络权重或在线字体。主要版本：NumPy 1.26.4、SciPy
+1.13.1、pandas 2.3.3、Pillow 11.1.0、Matplotlib 3.9.2、PyYAML 6.0.2、
+pyproj 3.6.1、ONNX Runtime 1.19.2、OpenCV headless 4.10.0.84、
+JupyterLab 4.2.5、Notebook 7.2.2。requirements.txt列直接依赖，全部
+版本和SHA256见datas/installers/requirements-win64-py311.lock。
+
+双击“运行全部.cmd”：从原图执行所有阶段。
+双击“启动Notebooks.cmd”：打开notebook，选择CADC repository Python内核。
+双击“执行全部Notebooks.cmd”：完整复算五本notebook。
+
+命令行（仓库根目录）：
+  .\datas\runtime\python\python.exe codes/run.py all
+  .\datas\runtime\python\python.exe codes/run.py track --mc-draws 3200
+  .\datas\runtime\python\python.exe codes/run.py figures
+  .\datas\runtime\python\python.exe codes/run.py verify
+
+all依次执行data、infer、prepare、track、figures、verify，也可单独运行。
+改变抽样数后，再执行figures和verify，使图片与指标一致。
+
+整份复制到其他Windows x64目录即可运行。环境已从零离线重建并实际移动
+目录，迁移后导入、CLRNet推理、notebook内核验证通过，见datas/runtime/audit。
+启动脚本按当前位置注册内核。如需恢复环境：
+  powershell -NoProfile -ExecutionPolicy Bypass -File datas/installers/bootstrap_runtime.ps1
+恢复只使用仓库内安装包，不需要网络。中文字体也随仓库提供。
+
+6. 核验、评价与来源
+
+所有100帧保留记录。source_frames列实际历史来源；clear_target单独保存
+晴天对应的物理标线，不随当前“左侧/右侧”名称改变身份。
+motion_before_update与image_only_tracks保留中间名义曲线，便于核对融合。
+
+晴天误差只比较同一物理位置及可见断面；主指标按道路断面等权，另附全部
+frame-station记录、有效帧和独立断面数。原Q区间覆盖、计入缺失的有效
+覆盖及模糊支撑覆盖分别报告。晴天参考由可见标线提取、投影和配准得到，
+不是测绘真值；没有右侧独立参考，不编造右侧精度或整个CADC的普遍精度。
+
+CADC：https://github.com/mpitropov/cadc_devkit（CC BY-NC 4.0）
+CLRNet：Zheng等，CVPR 2022，Cross Layer Refinement Network for Lane Detection。
+https://github.com/Turoad/CLRNet
+所用ONNX为第三方导出，来源、SHA和许可证在checkpoints内。
+Huber：Robust Estimation of a Location Parameter，1964。
+JCGM 101:2008：https://www.bipm.org/en/doi/10.59161/jcgm101-2008
+Künsch：The Jackknife and the Bootstrap for General Stationary Observations，1989。
+
+旧代码与结果已移到每日任务2026-12-07/cadc_repository_update/previous_release，
+不再和当前入口混用。本次继续原CLRNet、运动补全和局部晴天辅助；增量是
+全100帧多标线、完整数值/图像和独立运行环境。仅更新本地，未推送GitHub。

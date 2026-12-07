@@ -1,0 +1,23 @@
+{
+  "reason": "Preserve the pre-existing fixed evaluation station s=6.50m without clipping held-out raw evidence at that grid endpoint. All s>=0 remains held-out test; score only 0..6.5. Same-split bracketing near 6.4/6.6 is allowed.",
+  "created_utc": "2026-12-04T14:23:52.690395+00:00",
+  "raw_test_old": "0<=s<=6.5",
+  "raw_test_new": "s>=0",
+  "evaluation_grid_unchanged": "0..6.5m step0.25",
+  "model_predictions_or_test_scores_read": false,
+  "train_calibration_csv_sha256_unchanged": {
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train.csv": "4f162ec7ba72a9fec0ebb8357c980618c7d15b8bb4e145384aa7d70258a8016e",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train_supported.csv": "0894dfac3e1d1b12ad50c15f80a8ac34e83d4456426d0c15f54be27f3c17809d",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train_raw_points.csv": "fee5ec62e71873d9f208e0b656b89c430679ca240674679fc646ee21c178bd88",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train_per_frame_samples.csv": "b1410ade03464e5e0c782a65102e65d085eec85a3e05ad3cb1be7027c6b5104c",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration.csv": "45430b5a78b0f1f6f8c9dcea1a19f7ace30dc0b7658a8e39e4ece6b863a897bf",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration_supported.csv": "029bfb0e7e2704c1333b04699708b97eb7905e751842877cf89a7b9aa913e559",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration_raw_points.csv": "3e1a83552380b660ebd314634e36bab8d7751e5f1595b73f56211a40220458b8",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration_per_frame_samples.csv": "f8f309d0cf4e2d78c7992b8beb4fac38c5f218e5c13d5db8008b754b57f5c319"
+  },
+  "test_s0_still_missing": true,
+  "calibration_s_minus4_not_modified": true,
+  "test_s6_5_supported": true,
+  "test_s6_5_n_frames": 5,
+  "same_split_interpolation_only": true
+}

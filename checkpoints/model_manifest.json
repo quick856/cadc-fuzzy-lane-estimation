@@ -1,0 +1,36 @@
+{
+  "file": "checkpoints/culane_dla34.onnx",
+  "bytes": 63868504,
+  "sha256": "e50e749faead640caa422927621d069d7a2e5c84b6f99ee2acde9d4b9718a8f8",
+  "algorithm": "CLRNet",
+  "backbone": "DLA34",
+  "training_dataset_as_declared_by_exporter": "CULane",
+  "format": "ONNX",
+  "input": {
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      320,
+      800
+    ],
+    "dtype": "float32"
+  },
+  "output": {
+    "name": "3261",
+    "shape": [
+      1,
+      192,
+      78
+    ],
+    "dtype": "float32"
+  },
+  "model_file_includes_weights": true,
+  "pytorch_checkpoint_required_for_inference": false,
+  "export_is_third_party": true,
+  "release_url": "https://github.com/Mr-Nothing-L/clrnet-lane-detection/releases/download/v1.0.0/culane_dla34.onnx",
+  "official_algorithm_url": "https://github.com/Turoad/CLRNet",
+  "original_pytorch_equivalence_verified": false,
+  "source_readme": "checkpoints/licenses/ONNX-export-source-README.txt",
+  "official_algorithm_license": "checkpoints/licenses/CLRNet-Apache-2.0.txt"
+}

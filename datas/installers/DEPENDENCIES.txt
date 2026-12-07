@@ -1,0 +1,38 @@
+运行环境与离线恢复说明
+
+本仓库自带 Windows x64 版本的 CPython 3.11.9，无需使用已有的 Conda 或系统 Python。计算使用 CPU 版 ONNX Runtime；不需要 CUDA，也不需要下载 PyTorch 权重。
+
+直接运行：
+  .\datas\runtime\python\python.exe -m pip check
+  .\datas\runtime\run_python.ps1 .\datas\installers\verify_runtime.py --onnx --kernel
+
+如果内置 Python 目录损坏，可在仓库根目录执行：
+  powershell -ExecutionPolicy Bypass -File .\datas\installers\bootstrap_runtime.ps1
+该脚本从随仓库提供的官方 Python 压缩包和 wheelhouse 恢复环境；逐一核对 SHA256，只读取本地安装文件，不联网、不安装到系统或用户 Python。
+
+完整依赖锁定文件：datas/installers/requirements-win64-py311.lock。
+wheel_inventory.json 保存每个安装包的版本、SHA256、发布主页及软件包自带许可信息。各安装包原始许可文件保留在 wheel 与安装目录的 dist-info 中。
+
+主要版本：
+  numpy 1.26.4；scipy 1.13.1；pandas 2.3.3；Pillow 11.1.0；matplotlib 3.9.2；PyYAML 6.0.2；pyproj 3.6.1
+  onnxruntime 1.19.2；onnx 1.17.0；opencv-python-headless 4.10.0.84
+  nbformat 5.10.4；nbclient 0.10.2；ipykernel 6.29.5；jupyterlab 4.2.5；notebook 7.2.2
+
+可移动性：Python 的 ._pth 只包含仓库内部相对路径，不读取 PYTHONPATH、PYTHONHOME、系统注册表及用户 site-packages。请使用上述 python.exe、run_python.ps1 或仓库主启动脚本，不直接调用 Scripts 下由 pip 生成的 exe 启动器；这类通用启动器可能保存安装时路径。Jupyter 内核通过当前 Python 解释器启动。
+
+Windows 原生组件：ONNX Runtime 官方说明要求 Visual C++ 2019 或兼容的新版本运行库。当前机器已有该组件，未更改系统。全新 Windows 机器若提示缺少 MSVCP/VCRUNTIME DLL，可离线运行 datas/installers/vc_redist.x64.exe；这是微软官方、数字签名有效的原始安装包，按安装程序提示完成即可。
+
+Jupyter 在本机进程之间通过 127.0.0.1 通信。普通本地运行无需联网；若在限制本机回环通信的沙箱中运行，需要允许本机通信。执行 notebook 并不需要访问外部网络。
+
+中文字体：datas/runtime/fonts/NotoSansCJKsc-Regular.otf。字体来自 Noto CJK 官方仓库，SIL Open Font License 1.1 全文在同目录 LICENSE.txt。
+
+模型来源：保留既有 checkpoints/culane_dla34.onnx，其 SHA256 为 e50e749faead640caa422927621d069d7a2e5c84b6f99ee2acde9d4b9718a8f8。它是第三方发布的 CLRNet DLA34/CULane ONNX 导出文件；官方 CLRNet 代码采用 Apache-2.0。代码许可证与模型导出权重的授权说明是不同事项，本记录不将第三方 README 中的 MIT 描述自动视为该权重的独立许可。仓库中的既有模型来源说明予以保留。
+
+主要官方来源：
+  https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip
+  https://docs.python.org/3.11/using/windows.html
+  https://onnxruntime.ai/docs/install/
+  https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/
+  https://github.com/Turoad/CLRNet
+  https://github.com/Mr-Nothing-L/clrnet-lane-detection/releases/tag/v1.0.0
+  https://github.com/notofonts/noto-cjk

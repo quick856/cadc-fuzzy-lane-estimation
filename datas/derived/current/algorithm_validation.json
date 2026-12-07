@@ -1,0 +1,97 @@
+{
+  "synthetic": {
+    "crossing_pair_support": [
+      [
+        4.5,
+        9.75
+      ]
+    ],
+    "forward_motion_sign": true,
+    "lateral_motion_sign": true,
+    "quantiles_unchanged_by_fuzzy_representation": true,
+    "insufficient_mc_support_not_filled": true
+  },
+  "audit": {
+    "frames": 100,
+    "unique_current_sources": 1781,
+    "no_image_but_motion_prediction_frames": [
+      32,
+      33,
+      36,
+      37,
+      38,
+      40,
+      47,
+      48,
+      49
+    ],
+    "interval_counts": {
+      "left": {
+        "position_frames": 89,
+        "points": 2564,
+        "interval_points": 2511,
+        "outside_quantiles": 0,
+        "interval_missing_points": 53
+      },
+      "right": {
+        "position_frames": 95,
+        "points": 2288,
+        "interval_points": 2235,
+        "outside_quantiles": 0,
+        "interval_missing_points": 53
+      },
+      "center": {
+        "position_frames": 79,
+        "points": 1688,
+        "interval_points": 1638,
+        "outside_quantiles": 0,
+        "interval_missing_points": 50
+      },
+      "clear_target": {
+        "position_frames": 33,
+        "points": 310,
+        "interval_points": 294,
+        "outside_quantiles": 0,
+        "interval_missing_points": 16
+      }
+    },
+    "source_causality": true,
+    "no_duplicate_assimilation": true,
+    "pre_update_motion_excludes_current_observation": true,
+    "independent_current_image_intermediate": true,
+    "center_from_valid_independent_pair": true
+  },
+  "mc": {
+    "available": true,
+    "kind": "nested-prefix Monte Carlo numerical diagnostic; not a coverage guarantee",
+    "comparison": "first half versus all saved Monte Carlo draws",
+    "results": {
+      "left": {
+        "compared_endpoints": 5010,
+        "max_change_m": 0.10095926319495882,
+        "p95_change_m": 0.03213610688032377,
+        "fraction_within_2cm": 0.9011976047904192
+      },
+      "right": {
+        "compared_endpoints": 4452,
+        "max_change_m": 0.28928024291588716,
+        "p95_change_m": 0.021187019059683447,
+        "fraction_within_2cm": 0.9409254267744834
+      },
+      "center": {
+        "compared_endpoints": 3262,
+        "max_change_m": 0.08478812014911885,
+        "p95_change_m": 0.02095316395488335,
+        "fraction_within_2cm": 0.9426732066217045
+      },
+      "clear_target": {
+        "compared_endpoints": 586,
+        "max_change_m": 0.10095926319495882,
+        "p95_change_m": 0.07059388163549164,
+        "fraction_within_2cm": 0.44368600682593856
+      }
+    }
+  },
+  "prediction_sha256": "c74ff63cb2dda5a500fa960dfb13f36ee03a3a83d648deca06d4f440bacec41c",
+  "test_labels_read": false
+}

@@ -1,0 +1,270 @@
+{
+  "root": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels",
+  "files": [
+    {
+      "path": "calibration.csv",
+      "bytes": 3474,
+      "sha256": "45430b5a78b0f1f6f8c9dcea1a19f7ace30dc0b7658a8e39e4ece6b863a897bf"
+    },
+    {
+      "path": "calibration_per_frame_samples.csv",
+      "bytes": 16127,
+      "sha256": "f8f309d0cf4e2d78c7992b8beb4fac38c5f218e5c13d5db8008b754b57f5c319"
+    },
+    {
+      "path": "calibration_raw_points.csv",
+      "bytes": 89230,
+      "sha256": "3e1a83552380b660ebd314634e36bab8d7751e5f1595b73f56211a40220458b8"
+    },
+    {
+      "path": "calibration_supported.csv",
+      "bytes": 3392,
+      "sha256": "029bfb0e7e2704c1333b04699708b97eb7905e751842877cf89a7b9aa913e559"
+    },
+    {
+      "path": "clear_road_planes.json",
+      "bytes": 20864,
+      "sha256": "2305dff926ae57aa90f0cab1bbcba388979be4fdc8a34d137bbbacd23692bbb3"
+    },
+    {
+      "path": "frame_point_counts.csv",
+      "bytes": 455,
+      "sha256": "333ccd6d442d2eaeec19344454c16186409af21c9b78223f0bfb31c986543e75"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 21184,
+      "sha256": "9c103db6055fc470dc67a55617cb3e041fb8a400a5128782ed7b3450d3658cd6"
+    },
+    {
+      "path": "overlays/frame_040.jpg",
+      "bytes": 288013,
+      "sha256": "b2853c330f2e49a6e224ffa5098df7b8578bd644f4a55d9f86d14cd48944f882"
+    },
+    {
+      "path": "overlays/frame_042.jpg",
+      "bytes": 289160,
+      "sha256": "c48f9c2582b85b08f26c45285a0d1f5abd03f58b785aecbb3cce62e41c18f5b6"
+    },
+    {
+      "path": "overlays/frame_044.jpg",
+      "bytes": 291027,
+      "sha256": "59fe8ec1fb4c30efc51025f134051a6633e7c8d86d2ca5c3a204adbeab757ee7"
+    },
+    {
+      "path": "overlays/frame_046.jpg",
+      "bytes": 290590,
+      "sha256": "b2c09701c532113a5cdcc5d40efb2fbcae038ee52fee0da7ba14c2272e8a038d"
+    },
+    {
+      "path": "overlays/frame_048.jpg",
+      "bytes": 291041,
+      "sha256": "a00f988117893b39d3d1a5bba5b98f2d2103344e730015d41444f2b79868a265"
+    },
+    {
+      "path": "overlays/frame_050.jpg",
+      "bytes": 285571,
+      "sha256": "6f91d11db5e6e37a4de6b4394e7022edf0ba518f532bef0e726cfc70a7373a96"
+    },
+    {
+      "path": "overlays/frame_052.jpg",
+      "bytes": 283023,
+      "sha256": "83ea98d1e20b533bfcefc8c55c1b83c5fc12e7d5fb9b89d1dc163d18454cb0ce"
+    },
+    {
+      "path": "overlays/frame_054.jpg",
+      "bytes": 283116,
+      "sha256": "dc1a5901ea3eab25bfd3b12c4f7a6502f545f438759d67d3bdafd7d7157f0cb9"
+    },
+    {
+      "path": "overlays/frame_056.jpg",
+      "bytes": 283711,
+      "sha256": "01db7c7752c9016024a5522777af99ab87648326bafacb13240d63c615d8c1d7"
+    },
+    {
+      "path": "overlays/frame_058.jpg",
+      "bytes": 280401,
+      "sha256": "e38eef7c11d7afbf9f394a144cc1bbabe1e304a31e45d9efb3e97213a89a4a1c"
+    },
+    {
+      "path": "overlays/frame_060.jpg",
+      "bytes": 279916,
+      "sha256": "e9f0533725183d422f42a3e94eb2b599103d6d78a53091e8bc1f035750e9eb02"
+    },
+    {
+      "path": "overlays/frame_062.jpg",
+      "bytes": 277815,
+      "sha256": "9c55153d34f16acb12a7e7d4e8b26122bb1979d4606918e38c3a31e4543c19ef"
+    },
+    {
+      "path": "overlays/frame_064.jpg",
+      "bytes": 275883,
+      "sha256": "b5e75d70cd88cae68a21eb34b5dbbba47ff3cda649246c078f5587480f8f1f48"
+    },
+    {
+      "path": "overlays/frame_066.jpg",
+      "bytes": 276318,
+      "sha256": "737540f331fb4bbfdddb2f57de0d3cc47d507ba090d89a7a366afa8b769c8f88"
+    },
+    {
+      "path": "overlays/frame_068.jpg",
+      "bytes": 277115,
+      "sha256": "d1c435e99be790216949c1bd926681edb6058996644dc36edaa744c133a1ead9"
+    },
+    {
+      "path": "overlays/frame_070.jpg",
+      "bytes": 272668,
+      "sha256": "f206422b65208c2b51e07aae3c220a6ea25f8f8e1611fb9bde1639e03178d49d"
+    },
+    {
+      "path": "overlays/frame_072.jpg",
+      "bytes": 273115,
+      "sha256": "d24837d7cb12e52a00851019efa074333a6e120184f38c5cd6a1904c2f96779b"
+    },
+    {
+      "path": "overlays/frame_074.jpg",
+      "bytes": 271006,
+      "sha256": "f7412f7e79cd5c68f2ec643457cf803a4e1822c762a47e1080c4dd895f048f9a"
+    },
+    {
+      "path": "overlays/frame_076.jpg",
+      "bytes": 271450,
+      "sha256": "50ff3e49e2a1df06126f847248fb15354c93778ffe18b2290c64d4c6585a94a2"
+    },
+    {
+      "path": "overlays/frame_078.jpg",
+      "bytes": 270811,
+      "sha256": "c38f197bfaa4e517f84128a272a06c0805873176cda96870a803f15848e34aa3"
+    },
+    {
+      "path": "overlays/frame_080.jpg",
+      "bytes": 268828,
+      "sha256": "54cbb5fa5505358fb8460c26c559e59fb478634a52a901e6f23ee86dfc1a78fd"
+    },
+    {
+      "path": "raw_color_peaks_with_geometry_status.json",
+      "bytes": 1110143,
+      "sha256": "c70a9f924c8764d6c421061f6edce7d5200967a9860e7e22b92a2a02707b185d"
+    },
+    {
+      "path": "raw_points_grouped.json",
+      "bytes": 1157681,
+      "sha256": "0a471bb86b01bc34b89743073420eee319f8cf56cd8c8ddf5d4bac42c99281cc"
+    },
+    {
+      "path": "raw_projected_points.csv",
+      "bytes": 463839,
+      "sha256": "6c6d06739b58b7860c931ff80a5cb55e88e01c474e8a6f6619863e067d3c8291"
+    },
+    {
+      "path": "source_snapshot/geometry.py",
+      "bytes": 24485,
+      "sha256": "c9d063866d16a6f09a71767fe7ed5fb00128aab3b81c6b7e33b379558b43461f"
+    },
+    {
+      "path": "source_snapshot/original_extract_visible_paint.py",
+      "bytes": 4863,
+      "sha256": "5e79cd676e801aae22f01f83981b189fdc3b4c46f20d12d373e44864b52163f0"
+    },
+    {
+      "path": "test.csv",
+      "bytes": 5517,
+      "sha256": "e57fce6b66ea7dfd0e5120b0b79c3ed883c054b833016e9156ca95abee8d13c8"
+    },
+    {
+      "path": "test_boundary_revision_v1/metadata.json",
+      "bytes": 18944,
+      "sha256": "5d1bc0ce9f7ec1cb8a7cc3670fbca92937c01cae100480d10eb17ac8eff6d859"
+    },
+    {
+      "path": "test_boundary_revision_v1/test.csv",
+      "bytes": 5398,
+      "sha256": "4c785b0659606977c779c0999fe4c5a0494ec3dd6bbd24d6c8df4beb78c04926"
+    },
+    {
+      "path": "test_boundary_revision_v1/test_per_frame_samples.csv",
+      "bytes": 21383,
+      "sha256": "21fe0e40e97b37ae44a43ebcd1fd264c4afde9d2472e9ca1d81d5d1b36734071"
+    },
+    {
+      "path": "test_boundary_revision_v1/test_raw_points.csv",
+      "bytes": 135155,
+      "sha256": "59c65100da04730e1053abe0526630151cdb27678703c1bcc04f062980310e63"
+    },
+    {
+      "path": "test_boundary_revision_v1/test_supported.csv",
+      "bytes": 5250,
+      "sha256": "0e14af0c5fc4cc5bc7a35f47e412c93b4740667ea80ab32e84d25eef402f3063"
+    },
+    {
+      "path": "test_boundary_revision_v1/verification.json",
+      "bytes": 764,
+      "sha256": "b9668fe1e2845fec3d5b2579a045df43cd4d3e51c2ec3481582bfd600507b191"
+    },
+    {
+      "path": "test_per_frame_samples.csv",
+      "bytes": 21929,
+      "sha256": "bafc7959b9018609f3bfdc8487b959c57b0d5a94a42d9fe453ccaa2a0d121f7e"
+    },
+    {
+      "path": "test_raw_domain_revision.json",
+      "bytes": 2110,
+      "sha256": "95c520a3b135dbf726148d042ee6dcb3cb21434372d818a8acac621e6615cb7f"
+    },
+    {
+      "path": "test_raw_points.csv",
+      "bytes": 148144,
+      "sha256": "385e028fe623906b874cf0fd6d697a5e3052c8a709ff1715eee62846a9e3ae5e"
+    },
+    {
+      "path": "test_supported.csv",
+      "bytes": 5443,
+      "sha256": "bbd7931f3b7dc9a93b3b51d2d48409b193c5360ebf5f952c66fd67b61999f14e"
+    },
+    {
+      "path": "train.csv",
+      "bytes": 13906,
+      "sha256": "4f162ec7ba72a9fec0ebb8357c980618c7d15b8bb4e145384aa7d70258a8016e"
+    },
+    {
+      "path": "train_per_frame_samples.csv",
+      "bytes": 40763,
+      "sha256": "b1410ade03464e5e0c782a65102e65d085eec85a3e05ad3cb1be7027c6b5104c"
+    },
+    {
+      "path": "train_raw_points.csv",
+      "bytes": 226895,
+      "sha256": "fee5ec62e71873d9f208e0b656b89c430679ca240674679fc646ee21c178bd88"
+    },
+    {
+      "path": "train_supported.csv",
+      "bytes": 12345,
+      "sha256": "0894dfac3e1d1b12ad50c15f80a8ac34e83d4456426d0c15f54be27f3c17809d"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 950,
+      "sha256": "a4bbb028b094f90710aac1b3c73c9d0fe333f40e592e724f3d21abbc3841958c"
+    }
+  ],
+  "generator": {
+    "path": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\revise_test_raw_domain.py",
+    "sha256": "537a3eeea6203346ba9992c46991fdd902ec67ccb2f58e93c260cf010bebe03f"
+  },
+  "base_generator": {
+    "path": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\rebuild_spatial_labels.py",
+    "sha256": "40535affebda43c9fff9ad377482ac37c4a5481f0d8105b8b0440e17d91b78a5"
+  },
+  "train_calibration_frozen_hashes": {
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train.csv": "4f162ec7ba72a9fec0ebb8357c980618c7d15b8bb4e145384aa7d70258a8016e",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train_supported.csv": "0894dfac3e1d1b12ad50c15f80a8ac34e83d4456426d0c15f54be27f3c17809d",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train_raw_points.csv": "fee5ec62e71873d9f208e0b656b89c430679ca240674679fc646ee21c178bd88",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train_per_frame_samples.csv": "b1410ade03464e5e0c782a65102e65d085eec85a3e05ad3cb1be7027c6b5104c",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration.csv": "45430b5a78b0f1f6f8c9dcea1a19f7ace30dc0b7658a8e39e4ece6b863a897bf",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration_supported.csv": "029bfb0e7e2704c1333b04699708b97eb7905e751842877cf89a7b9aa913e559",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration_raw_points.csv": "3e1a83552380b660ebd314634e36bab8d7751e5f1595b73f56211a40220458b8",
+    "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration_per_frame_samples.csv": "f8f309d0cf4e2d78c7992b8beb4fac38c5f218e5c13d5db8008b754b57f5c319"
+  },
+  "original_sources_unchanged": true,
+  "labels_not_neural_predictions": true
+}

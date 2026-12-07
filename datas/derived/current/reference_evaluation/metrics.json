@@ -1,0 +1,64 @@
+{
+  "prediction_sha256": "c74ff63cb2dda5a500fa960dfb13f36ee03a3a83d648deca06d4f440bacec41c",
+  "reference_kind": "Semiautomatic clear-weather visible-paint reconstruction; not surveyed ground truth.",
+  "physical_marking_id": "shared_yellow_marking_2018_0070_2019_0027",
+  "error_interpretation": "Includes clear/snow coordinate registration and image-to-road projection errors.",
+  "right_marking_accuracy_available": false,
+  "center_accuracy_available": false,
+  "no_prediction_refit_or_reference_based_selection": true,
+  "same_physical_identity_required": true,
+  "nominal_quantile_content": 0.9,
+  "interpolation": "Separate finite supported polylines in fixed-world coordinates, with no extrapolation or bridging gaps.",
+  "quantile_scoring": "Transform the unexpanded pointwise Q05/Q95 boundary curves to common world-road sections; score that geometric envelope. It is distinct from the optionally expanded fuzzy support.",
+  "visibility": "Reference XY lifted onto each current snow road plane; local x [4.5,16] m, abs(y)<7 m and actual CLRNet crop inside the image.",
+  "aggregation": "Primary results give every eligible physical road station equal weight after averaging repeated views. Pooled frame-station metrics are also retained.",
+  "sources": {
+    "strict_test": {
+      "eligible_frame_station_samples": 242,
+      "point_samples": 228,
+      "quantile_interval_samples": 210,
+      "fuzzy_interval_samples": 210,
+      "eligible_frames": 32,
+      "output_frames": 32,
+      "eligible_unique_stations": 8,
+      "output_unique_stations": 8,
+      "interval_unique_stations": 7,
+      "station_balanced": {
+        "RMSE_m": 0.14446641862484894,
+        "MAE_m": 0.1144014630012799,
+        "bias_m": -0.03761430106377067,
+        "PICP90": 1.0,
+        "MPIW_m": 0.7709875154766742,
+        "IS90_m": 0.7709875154766742,
+        "fuzzy_support_coverage": 1.0,
+        "fuzzy_support_mean_width_m": 0.7709875154766742,
+        "point_availability": 0.9453125,
+        "interval_availability": 0.875,
+        "effective_quantile_coverage": 0.875
+      },
+      "frame_station_pooled": {
+        "RMSE_m": 0.14403170818532401,
+        "MAE_m": 0.11266445683242647,
+        "bias_m": -0.037368695362236054,
+        "PICP90": 1.0,
+        "MPIW_m": 0.7726304180020516,
+        "IS90_m": 0.7726304180020516,
+        "fuzzy_support_coverage": 1.0,
+        "fuzzy_support_mean_width_m": 0.7726304180020516
+      },
+      "reference_sha256": "bbd7931f3b7dc9a93b3b51d2d48409b193c5360ebf5f952c66fd67b61999f14e",
+      "reference_path": "datas/clear_assistance/labels/test_supported.csv",
+      "frames_total": 100,
+      "frame_status_counts": {
+        "evaluated": 32,
+        "no_visible_reference": 68
+      },
+      "evaluated_frame_track_status_counts": {
+        "clear_prior": 9,
+        "observed": 1,
+        "predicted": 22
+      },
+      "comparison_role": "primary held-out spatial test reference"
+    }
+  }
+}

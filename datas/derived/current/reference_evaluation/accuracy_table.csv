@@ -1,0 +1,2 @@
+﻿reference,RMSE_m,MAE_m,bias_m,PICP90,MPIW_m,IS90_m,fuzzy_support_coverage,fuzzy_support_mean_width_m,point_availability,interval_availability,effective_quantile_coverage,unique_stations,frames,point_samples,quantile_samples
+strict_test,0.14446641862484894,0.1144014630012799,-0.03761430106377067,1.0,0.7709875154766742,0.7709875154766742,1.0,0.7709875154766742,0.9453125,0.875,0.875,8,32,228,210

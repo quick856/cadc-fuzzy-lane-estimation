@@ -1,0 +1,5452 @@
+[
+  {
+    "frame": 1,
+    "cluster_id": "001_004",
+    "source_observation_ids": [
+      "original:1:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 4,
+    "cluster_id": "004_004",
+    "source_observation_ids": [
+      "original:4:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 4,
+    "cluster_id": "004_005",
+    "source_observation_ids": [
+      "original:4:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 4,
+    "cluster_id": "004_007",
+    "source_observation_ids": [
+      "original:4:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 5,
+    "cluster_id": "005_004",
+    "source_observation_ids": [
+      "original:5:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 7,
+    "cluster_id": "007_003",
+    "source_observation_ids": [
+      "original:7:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 8,
+    "cluster_id": "008_004",
+    "source_observation_ids": [
+      "original:8:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 8,
+    "cluster_id": "008_005",
+    "source_observation_ids": [
+      "original:8:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 9,
+    "cluster_id": "009_003",
+    "source_observation_ids": [
+      "original:9:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 9,
+    "cluster_id": "009_006",
+    "source_observation_ids": [
+      "original:9:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 11,
+    "cluster_id": "011_004",
+    "source_observation_ids": [
+      "original:11:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 12,
+    "cluster_id": "012_003",
+    "source_observation_ids": [
+      "original:12:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 12,
+    "cluster_id": "012_004",
+    "source_observation_ids": [
+      "original:12:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 12,
+    "cluster_id": "012_005",
+    "source_observation_ids": [
+      "original:12:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 13,
+    "cluster_id": "013_006",
+    "source_observation_ids": [
+      "original:13:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 14,
+    "cluster_id": "014_004",
+    "source_observation_ids": [
+      "original:14:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 15,
+    "cluster_id": "015_003",
+    "source_observation_ids": [
+      "original:15:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 15,
+    "cluster_id": "015_004",
+    "source_observation_ids": [
+      "original:15:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 15,
+    "cluster_id": "015_005",
+    "source_observation_ids": [
+      "original:15:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 16,
+    "cluster_id": "016_003",
+    "source_observation_ids": [
+      "original:16:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 16,
+    "cluster_id": "016_005",
+    "source_observation_ids": [
+      "original:16:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 18,
+    "cluster_id": "018_004",
+    "source_observation_ids": [
+      "original:18:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 19,
+    "cluster_id": "019_004",
+    "source_observation_ids": [
+      "original:19:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 20,
+    "cluster_id": "020_004",
+    "source_observation_ids": [
+      "original:20:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 20,
+    "cluster_id": "020_005",
+    "source_observation_ids": [
+      "original:20:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 21,
+    "cluster_id": "021_003",
+    "source_observation_ids": [
+      "original:21:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 23,
+    "cluster_id": "023_005",
+    "source_observation_ids": [
+      "original:23:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 26,
+    "cluster_id": "026_003",
+    "source_observation_ids": [
+      "original:26:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 26,
+    "cluster_id": "026_005",
+    "source_observation_ids": [
+      "original:26:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 27,
+    "cluster_id": "027_003",
+    "source_observation_ids": [
+      "original:27:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 28,
+    "cluster_id": "028_004",
+    "source_observation_ids": [
+      "original:28:6",
+      "original:28:7",
+      "original:28:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 28,
+    "cluster_id": "028_005",
+    "source_observation_ids": [
+      "original:28:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 29,
+    "cluster_id": "029_003",
+    "source_observation_ids": [
+      "original:29:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 31,
+    "cluster_id": "031_002",
+    "source_observation_ids": [
+      "original:31:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 35,
+    "cluster_id": "035_001",
+    "source_observation_ids": [
+      "original:35:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 35,
+    "cluster_id": "035_002",
+    "source_observation_ids": [
+      "original:35:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 35,
+    "cluster_id": "035_003",
+    "source_observation_ids": [
+      "original:35:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 36,
+    "cluster_id": "036_000",
+    "source_observation_ids": [
+      "original:36:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 40,
+    "cluster_id": "040_000",
+    "source_observation_ids": [
+      "original:40:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 41,
+    "cluster_id": "041_001",
+    "source_observation_ids": [
+      "original:41:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 52,
+    "cluster_id": "052_000",
+    "source_observation_ids": [
+      "original:52:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 52,
+    "cluster_id": "052_002",
+    "source_observation_ids": [
+      "original:52:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 52,
+    "cluster_id": "052_003",
+    "source_observation_ids": [
+      "original:52:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 52,
+    "cluster_id": "052_004",
+    "source_observation_ids": [
+      "original:52:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 52,
+    "cluster_id": "052_005",
+    "source_observation_ids": [
+      "original:52:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 52,
+    "cluster_id": "052_007",
+    "source_observation_ids": [
+      "original:52:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 53,
+    "cluster_id": "053_000",
+    "source_observation_ids": [
+      "original:53:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 53,
+    "cluster_id": "053_002",
+    "source_observation_ids": [
+      "original:53:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 53,
+    "cluster_id": "053_003",
+    "source_observation_ids": [
+      "original:53:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 53,
+    "cluster_id": "053_004",
+    "source_observation_ids": [
+      "original:53:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 53,
+    "cluster_id": "053_006",
+    "source_observation_ids": [
+      "original:53:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 53,
+    "cluster_id": "053_011",
+    "source_observation_ids": [
+      "original:53:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 53,
+    "cluster_id": "053_012",
+    "source_observation_ids": [
+      "original:53:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 53,
+    "cluster_id": "053_013",
+    "source_observation_ids": [
+      "original:53:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 53,
+    "cluster_id": "053_015",
+    "source_observation_ids": [
+      "original:53:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 53,
+    "cluster_id": "053_016",
+    "source_observation_ids": [
+      "original:53:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_000",
+    "source_observation_ids": [
+      "original:54:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_002",
+    "source_observation_ids": [
+      "original:54:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_003",
+    "source_observation_ids": [
+      "original:54:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_004",
+    "source_observation_ids": [
+      "original:54:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_005",
+    "source_observation_ids": [
+      "original:54:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_006",
+    "source_observation_ids": [
+      "original:54:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_007",
+    "source_observation_ids": [
+      "original:54:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_008",
+    "source_observation_ids": [
+      "original:54:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_009",
+    "source_observation_ids": [
+      "original:54:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_010",
+    "source_observation_ids": [
+      "original:54:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_011",
+    "source_observation_ids": [
+      "original:54:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_013",
+    "source_observation_ids": [
+      "original:54:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_015",
+    "source_observation_ids": [
+      "original:54:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_016",
+    "source_observation_ids": [
+      "original:54:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_017",
+    "source_observation_ids": [
+      "original:54:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_018",
+    "source_observation_ids": [
+      "original:54:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_019",
+    "source_observation_ids": [
+      "original:54:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_021",
+    "source_observation_ids": [
+      "original:54:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_022",
+    "source_observation_ids": [
+      "original:54:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 54,
+    "cluster_id": "054_023",
+    "source_observation_ids": [
+      "original:54:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_002",
+    "source_observation_ids": [
+      "original:55:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_003",
+    "source_observation_ids": [
+      "original:55:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_004",
+    "source_observation_ids": [
+      "original:55:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_005",
+    "source_observation_ids": [
+      "original:55:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_006",
+    "source_observation_ids": [
+      "original:55:30"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_008",
+    "source_observation_ids": [
+      "original:55:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_009",
+    "source_observation_ids": [
+      "original:55:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_010",
+    "source_observation_ids": [
+      "original:55:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_012",
+    "source_observation_ids": [
+      "original:55:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_013",
+    "source_observation_ids": [
+      "original:55:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_016",
+    "source_observation_ids": [
+      "original:55:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_018",
+    "source_observation_ids": [
+      "original:55:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_019",
+    "source_observation_ids": [
+      "original:55:32"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_021",
+    "source_observation_ids": [
+      "original:55:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_022",
+    "source_observation_ids": [
+      "original:55:33"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_023",
+    "source_observation_ids": [
+      "original:55:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_024",
+    "source_observation_ids": [
+      "original:55:34"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_025",
+    "source_observation_ids": [
+      "original:55:35"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 55,
+    "cluster_id": "055_026",
+    "source_observation_ids": [
+      "original:55:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_001",
+    "source_observation_ids": [
+      "original:56:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_002",
+    "source_observation_ids": [
+      "original:56:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_003",
+    "source_observation_ids": [
+      "original:56:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_004",
+    "source_observation_ids": [
+      "original:56:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_005",
+    "source_observation_ids": [
+      "original:56:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_006",
+    "source_observation_ids": [
+      "original:56:30"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_008",
+    "source_observation_ids": [
+      "original:56:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_009",
+    "source_observation_ids": [
+      "original:56:31"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_010",
+    "source_observation_ids": [
+      "original:56:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_011",
+    "source_observation_ids": [
+      "original:56:32"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_012",
+    "source_observation_ids": [
+      "original:56:20"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_014",
+    "source_observation_ids": [
+      "original:56:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_015",
+    "source_observation_ids": [
+      "original:56:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_019",
+    "source_observation_ids": [
+      "original:56:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_021",
+    "source_observation_ids": [
+      "original:56:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_023",
+    "source_observation_ids": [
+      "original:56:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 56,
+    "cluster_id": "056_024",
+    "source_observation_ids": [
+      "original:56:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_001",
+    "source_observation_ids": [
+      "original:57:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_003",
+    "source_observation_ids": [
+      "original:57:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_005",
+    "source_observation_ids": [
+      "original:57:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_006",
+    "source_observation_ids": [
+      "original:57:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_007",
+    "source_observation_ids": [
+      "original:57:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_010",
+    "source_observation_ids": [
+      "original:57:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_012",
+    "source_observation_ids": [
+      "original:57:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_013",
+    "source_observation_ids": [
+      "original:57:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_014",
+    "source_observation_ids": [
+      "original:57:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_015",
+    "source_observation_ids": [
+      "original:57:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_016",
+    "source_observation_ids": [
+      "original:57:30"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_017",
+    "source_observation_ids": [
+      "original:57:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_019",
+    "source_observation_ids": [
+      "original:57:32"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_020",
+    "source_observation_ids": [
+      "original:57:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_021",
+    "source_observation_ids": [
+      "original:57:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_022",
+    "source_observation_ids": [
+      "original:57:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 57,
+    "cluster_id": "057_023",
+    "source_observation_ids": [
+      "original:57:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_000",
+    "source_observation_ids": [
+      "original:58:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_001",
+    "source_observation_ids": [
+      "original:58:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_002",
+    "source_observation_ids": [
+      "original:58:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_003",
+    "source_observation_ids": [
+      "original:58:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_005",
+    "source_observation_ids": [
+      "original:58:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_006",
+    "source_observation_ids": [
+      "original:58:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_007",
+    "source_observation_ids": [
+      "original:58:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_010",
+    "source_observation_ids": [
+      "original:58:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_013",
+    "source_observation_ids": [
+      "original:58:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_014",
+    "source_observation_ids": [
+      "original:58:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_015",
+    "source_observation_ids": [
+      "original:58:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_016",
+    "source_observation_ids": [
+      "original:58:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_018",
+    "source_observation_ids": [
+      "original:58:30"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_019",
+    "source_observation_ids": [
+      "original:58:31"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_020",
+    "source_observation_ids": [
+      "original:58:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_021",
+    "source_observation_ids": [
+      "original:58:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 58,
+    "cluster_id": "058_022",
+    "source_observation_ids": [
+      "original:58:32"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_000",
+    "source_observation_ids": [
+      "original:59:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_002",
+    "source_observation_ids": [
+      "original:59:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_003",
+    "source_observation_ids": [
+      "original:59:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_004",
+    "source_observation_ids": [
+      "original:59:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_005",
+    "source_observation_ids": [
+      "original:59:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_006",
+    "source_observation_ids": [
+      "original:59:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_009",
+    "source_observation_ids": [
+      "original:59:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_010",
+    "source_observation_ids": [
+      "original:59:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_011",
+    "source_observation_ids": [
+      "original:59:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_012",
+    "source_observation_ids": [
+      "original:59:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_013",
+    "source_observation_ids": [
+      "original:59:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_014",
+    "source_observation_ids": [
+      "original:59:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_017",
+    "source_observation_ids": [
+      "original:59:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_018",
+    "source_observation_ids": [
+      "original:59:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_019",
+    "source_observation_ids": [
+      "original:59:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_020",
+    "source_observation_ids": [
+      "original:59:30"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_021",
+    "source_observation_ids": [
+      "original:59:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_022",
+    "source_observation_ids": [
+      "original:59:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_023",
+    "source_observation_ids": [
+      "original:59:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 59,
+    "cluster_id": "059_024",
+    "source_observation_ids": [
+      "original:59:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_000",
+    "source_observation_ids": [
+      "original:60:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_001",
+    "source_observation_ids": [
+      "original:60:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_002",
+    "source_observation_ids": [
+      "original:60:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_004",
+    "source_observation_ids": [
+      "original:60:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_008",
+    "source_observation_ids": [
+      "original:60:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_010",
+    "source_observation_ids": [
+      "original:60:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_013",
+    "source_observation_ids": [
+      "original:60:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_014",
+    "source_observation_ids": [
+      "original:60:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_017",
+    "source_observation_ids": [
+      "original:60:30"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_018",
+    "source_observation_ids": [
+      "original:60:31"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_019",
+    "source_observation_ids": [
+      "original:60:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 60,
+    "cluster_id": "060_020",
+    "source_observation_ids": [
+      "original:60:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_001",
+    "source_observation_ids": [
+      "original:61:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_003",
+    "source_observation_ids": [
+      "original:61:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_005",
+    "source_observation_ids": [
+      "original:61:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_006",
+    "source_observation_ids": [
+      "original:61:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_009",
+    "source_observation_ids": [
+      "original:61:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_010",
+    "source_observation_ids": [
+      "original:61:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_011",
+    "source_observation_ids": [
+      "original:61:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_012",
+    "source_observation_ids": [
+      "original:61:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_013",
+    "source_observation_ids": [
+      "original:61:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_014",
+    "source_observation_ids": [
+      "original:61:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_015",
+    "source_observation_ids": [
+      "original:61:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_017",
+    "source_observation_ids": [
+      "original:61:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_018",
+    "source_observation_ids": [
+      "original:61:20"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 61,
+    "cluster_id": "061_019",
+    "source_observation_ids": [
+      "original:61:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_001",
+    "source_observation_ids": [
+      "original:62:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_003",
+    "source_observation_ids": [
+      "original:62:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_005",
+    "source_observation_ids": [
+      "original:62:31"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_007",
+    "source_observation_ids": [
+      "original:62:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_011",
+    "source_observation_ids": [
+      "original:62:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_013",
+    "source_observation_ids": [
+      "original:62:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_014",
+    "source_observation_ids": [
+      "original:62:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_015",
+    "source_observation_ids": [
+      "original:62:33"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_016",
+    "source_observation_ids": [
+      "original:62:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_017",
+    "source_observation_ids": [
+      "original:62:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_019",
+    "source_observation_ids": [
+      "original:62:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_020",
+    "source_observation_ids": [
+      "original:62:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_021",
+    "source_observation_ids": [
+      "original:62:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_022",
+    "source_observation_ids": [
+      "original:62:34"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_023",
+    "source_observation_ids": [
+      "original:62:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 62,
+    "cluster_id": "062_024",
+    "source_observation_ids": [
+      "original:62:35"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_000",
+    "source_observation_ids": [
+      "original:63:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_001",
+    "source_observation_ids": [
+      "original:63:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_002",
+    "source_observation_ids": [
+      "original:63:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_004",
+    "source_observation_ids": [
+      "original:63:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_005",
+    "source_observation_ids": [
+      "original:63:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_006",
+    "source_observation_ids": [
+      "original:63:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_008",
+    "source_observation_ids": [
+      "original:63:30"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_011",
+    "source_observation_ids": [
+      "original:63:33"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_012",
+    "source_observation_ids": [
+      "original:63:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_013",
+    "source_observation_ids": [
+      "original:63:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_014",
+    "source_observation_ids": [
+      "original:63:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_015",
+    "source_observation_ids": [
+      "original:63:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_016",
+    "source_observation_ids": [
+      "original:63:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 63,
+    "cluster_id": "063_020",
+    "source_observation_ids": [
+      "original:63:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_001",
+    "source_observation_ids": [
+      "original:64:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_003",
+    "source_observation_ids": [
+      "original:64:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_004",
+    "source_observation_ids": [
+      "original:64:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_005",
+    "source_observation_ids": [
+      "original:64:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_007",
+    "source_observation_ids": [
+      "original:64:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_008",
+    "source_observation_ids": [
+      "original:64:32"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_009",
+    "source_observation_ids": [
+      "original:64:20"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_010",
+    "source_observation_ids": [
+      "original:64:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_011",
+    "source_observation_ids": [
+      "original:64:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_013",
+    "source_observation_ids": [
+      "original:64:33"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_015",
+    "source_observation_ids": [
+      "original:64:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_016",
+    "source_observation_ids": [
+      "original:64:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_017",
+    "source_observation_ids": [
+      "original:64:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_019",
+    "source_observation_ids": [
+      "original:64:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_020",
+    "source_observation_ids": [
+      "original:64:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_021",
+    "source_observation_ids": [
+      "original:64:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_022",
+    "source_observation_ids": [
+      "original:64:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 64,
+    "cluster_id": "064_023",
+    "source_observation_ids": [
+      "original:64:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 65,
+    "cluster_id": "065_002",
+    "source_observation_ids": [
+      "original:65:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 65,
+    "cluster_id": "065_005",
+    "source_observation_ids": [
+      "original:65:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 65,
+    "cluster_id": "065_006",
+    "source_observation_ids": [
+      "original:65:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 65,
+    "cluster_id": "065_009",
+    "source_observation_ids": [
+      "original:65:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 65,
+    "cluster_id": "065_010",
+    "source_observation_ids": [
+      "original:65:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 65,
+    "cluster_id": "065_015",
+    "source_observation_ids": [
+      "original:65:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 65,
+    "cluster_id": "065_016",
+    "source_observation_ids": [
+      "original:65:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 65,
+    "cluster_id": "065_018",
+    "source_observation_ids": [
+      "original:65:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_002",
+    "source_observation_ids": [
+      "original:66:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_005",
+    "source_observation_ids": [
+      "original:66:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_006",
+    "source_observation_ids": [
+      "original:66:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_008",
+    "source_observation_ids": [
+      "original:66:32"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_009",
+    "source_observation_ids": [
+      "original:66:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_010",
+    "source_observation_ids": [
+      "original:66:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_013",
+    "source_observation_ids": [
+      "original:66:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_014",
+    "source_observation_ids": [
+      "original:66:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_015",
+    "source_observation_ids": [
+      "original:66:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_016",
+    "source_observation_ids": [
+      "original:66:34"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_017",
+    "source_observation_ids": [
+      "original:66:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_018",
+    "source_observation_ids": [
+      "original:66:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_019",
+    "source_observation_ids": [
+      "original:66:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_020",
+    "source_observation_ids": [
+      "original:66:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 66,
+    "cluster_id": "066_021",
+    "source_observation_ids": [
+      "original:66:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_000",
+    "source_observation_ids": [
+      "original:67:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_003",
+    "source_observation_ids": [
+      "original:67:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_005",
+    "source_observation_ids": [
+      "original:67:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_006",
+    "source_observation_ids": [
+      "original:67:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_007",
+    "source_observation_ids": [
+      "original:67:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_008",
+    "source_observation_ids": [
+      "original:67:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_011",
+    "source_observation_ids": [
+      "original:67:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_012",
+    "source_observation_ids": [
+      "original:67:30"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_013",
+    "source_observation_ids": [
+      "original:67:31"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_014",
+    "source_observation_ids": [
+      "original:67:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_017",
+    "source_observation_ids": [
+      "original:67:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_018",
+    "source_observation_ids": [
+      "original:67:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_020",
+    "source_observation_ids": [
+      "original:67:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_021",
+    "source_observation_ids": [
+      "original:67:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 67,
+    "cluster_id": "067_022",
+    "source_observation_ids": [
+      "original:67:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_001",
+    "source_observation_ids": [
+      "original:68:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_003",
+    "source_observation_ids": [
+      "original:68:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_004",
+    "source_observation_ids": [
+      "original:68:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_005",
+    "source_observation_ids": [
+      "original:68:20"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_006",
+    "source_observation_ids": [
+      "original:68:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_008",
+    "source_observation_ids": [
+      "original:68:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_009",
+    "source_observation_ids": [
+      "original:68:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_010",
+    "source_observation_ids": [
+      "original:68:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_012",
+    "source_observation_ids": [
+      "original:68:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_013",
+    "source_observation_ids": [
+      "original:68:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_014",
+    "source_observation_ids": [
+      "original:68:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_015",
+    "source_observation_ids": [
+      "original:68:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_016",
+    "source_observation_ids": [
+      "original:68:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_017",
+    "source_observation_ids": [
+      "original:68:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_019",
+    "source_observation_ids": [
+      "original:68:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_020",
+    "source_observation_ids": [
+      "original:68:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 68,
+    "cluster_id": "068_021",
+    "source_observation_ids": [
+      "original:68:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_000",
+    "source_observation_ids": [
+      "original:69:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_001",
+    "source_observation_ids": [
+      "original:69:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_002",
+    "source_observation_ids": [
+      "original:69:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_005",
+    "source_observation_ids": [
+      "original:69:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_007",
+    "source_observation_ids": [
+      "original:69:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_008",
+    "source_observation_ids": [
+      "original:69:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_012",
+    "source_observation_ids": [
+      "original:69:31"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_014",
+    "source_observation_ids": [
+      "original:69:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_016",
+    "source_observation_ids": [
+      "original:69:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_017",
+    "source_observation_ids": [
+      "original:69:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_018",
+    "source_observation_ids": [
+      "original:69:32"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_019",
+    "source_observation_ids": [
+      "original:69:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_020",
+    "source_observation_ids": [
+      "original:69:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 69,
+    "cluster_id": "069_021",
+    "source_observation_ids": [
+      "original:69:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_001",
+    "source_observation_ids": [
+      "original:70:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_004",
+    "source_observation_ids": [
+      "original:70:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_005",
+    "source_observation_ids": [
+      "original:70:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_006",
+    "source_observation_ids": [
+      "original:70:20"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_007",
+    "source_observation_ids": [
+      "original:70:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_008",
+    "source_observation_ids": [
+      "original:70:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_009",
+    "source_observation_ids": [
+      "original:70:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_011",
+    "source_observation_ids": [
+      "original:70:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_012",
+    "source_observation_ids": [
+      "original:70:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_013",
+    "source_observation_ids": [
+      "original:70:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_014",
+    "source_observation_ids": [
+      "original:70:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 70,
+    "cluster_id": "070_015",
+    "source_observation_ids": [
+      "original:70:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 71,
+    "cluster_id": "071_004",
+    "source_observation_ids": [
+      "original:71:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 71,
+    "cluster_id": "071_005",
+    "source_observation_ids": [
+      "original:71:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 71,
+    "cluster_id": "071_006",
+    "source_observation_ids": [
+      "original:71:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 71,
+    "cluster_id": "071_007",
+    "source_observation_ids": [
+      "original:71:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 71,
+    "cluster_id": "071_010",
+    "source_observation_ids": [
+      "original:71:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 71,
+    "cluster_id": "071_011",
+    "source_observation_ids": [
+      "original:71:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 71,
+    "cluster_id": "071_015",
+    "source_observation_ids": [
+      "original:71:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 71,
+    "cluster_id": "071_016",
+    "source_observation_ids": [
+      "original:71:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 71,
+    "cluster_id": "071_017",
+    "source_observation_ids": [
+      "original:71:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 71,
+    "cluster_id": "071_018",
+    "source_observation_ids": [
+      "original:71:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_000",
+    "source_observation_ids": [
+      "original:72:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_002",
+    "source_observation_ids": [
+      "original:72:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_004",
+    "source_observation_ids": [
+      "original:72:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_006",
+    "source_observation_ids": [
+      "original:72:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_007",
+    "source_observation_ids": [
+      "original:72:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_008",
+    "source_observation_ids": [
+      "original:72:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_009",
+    "source_observation_ids": [
+      "original:72:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_011",
+    "source_observation_ids": [
+      "original:72:31"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_013",
+    "source_observation_ids": [
+      "original:72:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_014",
+    "source_observation_ids": [
+      "original:72:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_015",
+    "source_observation_ids": [
+      "original:72:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_017",
+    "source_observation_ids": [
+      "original:72:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_018",
+    "source_observation_ids": [
+      "original:72:33"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_019",
+    "source_observation_ids": [
+      "original:72:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_020",
+    "source_observation_ids": [
+      "original:72:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_021",
+    "source_observation_ids": [
+      "original:72:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_022",
+    "source_observation_ids": [
+      "original:72:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_023",
+    "source_observation_ids": [
+      "original:72:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 72,
+    "cluster_id": "072_025",
+    "source_observation_ids": [
+      "original:72:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_001",
+    "source_observation_ids": [
+      "original:73:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_002",
+    "source_observation_ids": [
+      "original:73:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_004",
+    "source_observation_ids": [
+      "original:73:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_005",
+    "source_observation_ids": [
+      "original:73:20"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_007",
+    "source_observation_ids": [
+      "original:73:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_008",
+    "source_observation_ids": [
+      "original:73:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_009",
+    "source_observation_ids": [
+      "original:73:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_011",
+    "source_observation_ids": [
+      "original:73:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_012",
+    "source_observation_ids": [
+      "original:73:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_013",
+    "source_observation_ids": [
+      "original:73:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_014",
+    "source_observation_ids": [
+      "original:73:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_016",
+    "source_observation_ids": [
+      "original:73:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_017",
+    "source_observation_ids": [
+      "original:73:30"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_018",
+    "source_observation_ids": [
+      "original:73:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_019",
+    "source_observation_ids": [
+      "original:73:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_020",
+    "source_observation_ids": [
+      "original:73:31"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_021",
+    "source_observation_ids": [
+      "original:73:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_022",
+    "source_observation_ids": [
+      "original:73:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_023",
+    "source_observation_ids": [
+      "original:73:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_024",
+    "source_observation_ids": [
+      "original:73:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_025",
+    "source_observation_ids": [
+      "original:73:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 73,
+    "cluster_id": "073_026",
+    "source_observation_ids": [
+      "original:73:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_001",
+    "source_observation_ids": [
+      "original:74:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_002",
+    "source_observation_ids": [
+      "original:74:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_004",
+    "source_observation_ids": [
+      "original:74:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_005",
+    "source_observation_ids": [
+      "original:74:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_006",
+    "source_observation_ids": [
+      "original:74:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_007",
+    "source_observation_ids": [
+      "original:74:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_008",
+    "source_observation_ids": [
+      "original:74:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_009",
+    "source_observation_ids": [
+      "original:74:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_011",
+    "source_observation_ids": [
+      "original:74:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_012",
+    "source_observation_ids": [
+      "original:74:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_013",
+    "source_observation_ids": [
+      "original:74:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_015",
+    "source_observation_ids": [
+      "original:74:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_017",
+    "source_observation_ids": [
+      "original:74:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_019",
+    "source_observation_ids": [
+      "original:74:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 74,
+    "cluster_id": "074_020",
+    "source_observation_ids": [
+      "original:74:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_001",
+    "source_observation_ids": [
+      "original:75:28"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_002",
+    "source_observation_ids": [
+      "original:75:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_006",
+    "source_observation_ids": [
+      "original:75:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_008",
+    "source_observation_ids": [
+      "original:75:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_010",
+    "source_observation_ids": [
+      "original:75:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_011",
+    "source_observation_ids": [
+      "original:75:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_012",
+    "source_observation_ids": [
+      "original:75:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_013",
+    "source_observation_ids": [
+      "original:75:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_014",
+    "source_observation_ids": [
+      "original:75:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_015",
+    "source_observation_ids": [
+      "original:75:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_017",
+    "source_observation_ids": [
+      "original:75:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_019",
+    "source_observation_ids": [
+      "original:75:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_020",
+    "source_observation_ids": [
+      "original:75:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_021",
+    "source_observation_ids": [
+      "original:75:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 75,
+    "cluster_id": "075_022",
+    "source_observation_ids": [
+      "original:75:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_004",
+    "source_observation_ids": [
+      "original:76:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_005",
+    "source_observation_ids": [
+      "original:76:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_006",
+    "source_observation_ids": [
+      "original:76:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_007",
+    "source_observation_ids": [
+      "original:76:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_008",
+    "source_observation_ids": [
+      "original:76:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_010",
+    "source_observation_ids": [
+      "original:76:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_011",
+    "source_observation_ids": [
+      "original:76:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_013",
+    "source_observation_ids": [
+      "original:76:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_014",
+    "source_observation_ids": [
+      "original:76:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_015",
+    "source_observation_ids": [
+      "original:76:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_016",
+    "source_observation_ids": [
+      "original:76:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_017",
+    "source_observation_ids": [
+      "original:76:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 76,
+    "cluster_id": "076_019",
+    "source_observation_ids": [
+      "original:76:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_001",
+    "source_observation_ids": [
+      "original:77:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_003",
+    "source_observation_ids": [
+      "original:77:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_005",
+    "source_observation_ids": [
+      "original:77:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_006",
+    "source_observation_ids": [
+      "original:77:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_007",
+    "source_observation_ids": [
+      "original:77:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_009",
+    "source_observation_ids": [
+      "original:77:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_010",
+    "source_observation_ids": [
+      "original:77:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_011",
+    "source_observation_ids": [
+      "original:77:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_012",
+    "source_observation_ids": [
+      "original:77:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_013",
+    "source_observation_ids": [
+      "original:77:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_014",
+    "source_observation_ids": [
+      "original:77:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_015",
+    "source_observation_ids": [
+      "original:77:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_016",
+    "source_observation_ids": [
+      "original:77:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_017",
+    "source_observation_ids": [
+      "original:77:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_018",
+    "source_observation_ids": [
+      "original:77:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_020",
+    "source_observation_ids": [
+      "original:77:31"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_021",
+    "source_observation_ids": [
+      "original:77:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_022",
+    "source_observation_ids": [
+      "original:77:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_024",
+    "source_observation_ids": [
+      "original:77:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_025",
+    "source_observation_ids": [
+      "original:77:32"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 77,
+    "cluster_id": "077_026",
+    "source_observation_ids": [
+      "original:77:33"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_000",
+    "source_observation_ids": [
+      "original:78:20"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_001",
+    "source_observation_ids": [
+      "original:78:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_002",
+    "source_observation_ids": [
+      "original:78:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_003",
+    "source_observation_ids": [
+      "original:78:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_004",
+    "source_observation_ids": [
+      "original:78:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_005",
+    "source_observation_ids": [
+      "original:78:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_006",
+    "source_observation_ids": [
+      "original:78:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_007",
+    "source_observation_ids": [
+      "original:78:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_008",
+    "source_observation_ids": [
+      "original:78:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_010",
+    "source_observation_ids": [
+      "original:78:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_011",
+    "source_observation_ids": [
+      "original:78:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_012",
+    "source_observation_ids": [
+      "original:78:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_013",
+    "source_observation_ids": [
+      "original:78:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_014",
+    "source_observation_ids": [
+      "original:78:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_017",
+    "source_observation_ids": [
+      "original:78:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_019",
+    "source_observation_ids": [
+      "original:78:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_020",
+    "source_observation_ids": [
+      "original:78:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_021",
+    "source_observation_ids": [
+      "original:78:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_022",
+    "source_observation_ids": [
+      "original:78:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_023",
+    "source_observation_ids": [
+      "original:78:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_024",
+    "source_observation_ids": [
+      "original:78:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_025",
+    "source_observation_ids": [
+      "original:78:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 78,
+    "cluster_id": "078_026",
+    "source_observation_ids": [
+      "original:78:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_000",
+    "source_observation_ids": [
+      "original:79:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_002",
+    "source_observation_ids": [
+      "original:79:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_003",
+    "source_observation_ids": [
+      "original:79:27"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_004",
+    "source_observation_ids": [
+      "original:79:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_005",
+    "source_observation_ids": [
+      "original:79:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_006",
+    "source_observation_ids": [
+      "original:79:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_007",
+    "source_observation_ids": [
+      "original:79:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_011",
+    "source_observation_ids": [
+      "original:79:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_012",
+    "source_observation_ids": [
+      "original:79:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_014",
+    "source_observation_ids": [
+      "original:79:29"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_016",
+    "source_observation_ids": [
+      "original:79:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 79,
+    "cluster_id": "079_018",
+    "source_observation_ids": [
+      "original:79:30"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_000",
+    "source_observation_ids": [
+      "original:80:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_001",
+    "source_observation_ids": [
+      "original:80:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_002",
+    "source_observation_ids": [
+      "original:80:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_003",
+    "source_observation_ids": [
+      "original:80:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_006",
+    "source_observation_ids": [
+      "original:80:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_008",
+    "source_observation_ids": [
+      "original:80:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_009",
+    "source_observation_ids": [
+      "original:80:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_010",
+    "source_observation_ids": [
+      "original:80:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_011",
+    "source_observation_ids": [
+      "original:80:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_013",
+    "source_observation_ids": [
+      "original:80:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_014",
+    "source_observation_ids": [
+      "original:80:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_015",
+    "source_observation_ids": [
+      "original:80:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 80,
+    "cluster_id": "080_016",
+    "source_observation_ids": [
+      "original:80:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_000",
+    "source_observation_ids": [
+      "original:81:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_002",
+    "source_observation_ids": [
+      "original:81:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_003",
+    "source_observation_ids": [
+      "original:81:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_004",
+    "source_observation_ids": [
+      "original:81:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_005",
+    "source_observation_ids": [
+      "original:81:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_007",
+    "source_observation_ids": [
+      "original:81:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_008",
+    "source_observation_ids": [
+      "original:81:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_009",
+    "source_observation_ids": [
+      "original:81:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_010",
+    "source_observation_ids": [
+      "original:81:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_011",
+    "source_observation_ids": [
+      "original:81:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_012",
+    "source_observation_ids": [
+      "original:81:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_013",
+    "source_observation_ids": [
+      "original:81:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_014",
+    "source_observation_ids": [
+      "original:81:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 81,
+    "cluster_id": "081_015",
+    "source_observation_ids": [
+      "original:81:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 82,
+    "cluster_id": "082_000",
+    "source_observation_ids": [
+      "original:82:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 82,
+    "cluster_id": "082_001",
+    "source_observation_ids": [
+      "original:82:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 82,
+    "cluster_id": "082_002",
+    "source_observation_ids": [
+      "original:82:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 82,
+    "cluster_id": "082_003",
+    "source_observation_ids": [
+      "original:82:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 82,
+    "cluster_id": "082_004",
+    "source_observation_ids": [
+      "original:82:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 82,
+    "cluster_id": "082_005",
+    "source_observation_ids": [
+      "original:82:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 82,
+    "cluster_id": "082_008",
+    "source_observation_ids": [
+      "original:82:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 82,
+    "cluster_id": "082_009",
+    "source_observation_ids": [
+      "original:82:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 82,
+    "cluster_id": "082_010",
+    "source_observation_ids": [
+      "original:82:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 83,
+    "cluster_id": "083_000",
+    "source_observation_ids": [
+      "original:83:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 83,
+    "cluster_id": "083_001",
+    "source_observation_ids": [
+      "original:83:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 83,
+    "cluster_id": "083_002",
+    "source_observation_ids": [
+      "original:83:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 83,
+    "cluster_id": "083_004",
+    "source_observation_ids": [
+      "original:83:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 83,
+    "cluster_id": "083_007",
+    "source_observation_ids": [
+      "original:83:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 83,
+    "cluster_id": "083_008",
+    "source_observation_ids": [
+      "original:83:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 83,
+    "cluster_id": "083_010",
+    "source_observation_ids": [
+      "original:83:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 83,
+    "cluster_id": "083_011",
+    "source_observation_ids": [
+      "original:83:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 83,
+    "cluster_id": "083_012",
+    "source_observation_ids": [
+      "original:83:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 83,
+    "cluster_id": "083_013",
+    "source_observation_ids": [
+      "original:83:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_000",
+    "source_observation_ids": [
+      "original:84:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_001",
+    "source_observation_ids": [
+      "original:84:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_002",
+    "source_observation_ids": [
+      "original:84:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_003",
+    "source_observation_ids": [
+      "original:84:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_006",
+    "source_observation_ids": [
+      "original:84:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_007",
+    "source_observation_ids": [
+      "original:84:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_008",
+    "source_observation_ids": [
+      "original:84:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_009",
+    "source_observation_ids": [
+      "original:84:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_010",
+    "source_observation_ids": [
+      "original:84:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_011",
+    "source_observation_ids": [
+      "original:84:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_012",
+    "source_observation_ids": [
+      "original:84:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_013",
+    "source_observation_ids": [
+      "original:84:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_014",
+    "source_observation_ids": [
+      "original:84:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 84,
+    "cluster_id": "084_015",
+    "source_observation_ids": [
+      "original:84:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 85,
+    "cluster_id": "085_000",
+    "source_observation_ids": [
+      "original:85:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 85,
+    "cluster_id": "085_001",
+    "source_observation_ids": [
+      "original:85:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 85,
+    "cluster_id": "085_003",
+    "source_observation_ids": [
+      "original:85:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 85,
+    "cluster_id": "085_004",
+    "source_observation_ids": [
+      "original:85:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 85,
+    "cluster_id": "085_005",
+    "source_observation_ids": [
+      "original:85:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 85,
+    "cluster_id": "085_007",
+    "source_observation_ids": [
+      "original:85:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 85,
+    "cluster_id": "085_008",
+    "source_observation_ids": [
+      "original:85:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 85,
+    "cluster_id": "085_009",
+    "source_observation_ids": [
+      "original:85:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 86,
+    "cluster_id": "086_001",
+    "source_observation_ids": [
+      "original:86:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 86,
+    "cluster_id": "086_002",
+    "source_observation_ids": [
+      "original:86:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 86,
+    "cluster_id": "086_004",
+    "source_observation_ids": [
+      "original:86:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 86,
+    "cluster_id": "086_005",
+    "source_observation_ids": [
+      "original:86:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 86,
+    "cluster_id": "086_008",
+    "source_observation_ids": [
+      "original:86:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 86,
+    "cluster_id": "086_009",
+    "source_observation_ids": [
+      "original:86:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 86,
+    "cluster_id": "086_010",
+    "source_observation_ids": [
+      "original:86:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 86,
+    "cluster_id": "086_011",
+    "source_observation_ids": [
+      "original:86:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 87,
+    "cluster_id": "087_002",
+    "source_observation_ids": [
+      "original:87:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 87,
+    "cluster_id": "087_003",
+    "source_observation_ids": [
+      "original:87:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 87,
+    "cluster_id": "087_004",
+    "source_observation_ids": [
+      "original:87:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 87,
+    "cluster_id": "087_005",
+    "source_observation_ids": [
+      "original:87:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 87,
+    "cluster_id": "087_007",
+    "source_observation_ids": [
+      "original:87:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 87,
+    "cluster_id": "087_008",
+    "source_observation_ids": [
+      "original:87:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_000",
+    "source_observation_ids": [
+      "original:88:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_001",
+    "source_observation_ids": [
+      "original:88:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_003",
+    "source_observation_ids": [
+      "original:88:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_004",
+    "source_observation_ids": [
+      "original:88:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_006",
+    "source_observation_ids": [
+      "original:88:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_007",
+    "source_observation_ids": [
+      "original:88:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_009",
+    "source_observation_ids": [
+      "original:88:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_010",
+    "source_observation_ids": [
+      "original:88:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_011",
+    "source_observation_ids": [
+      "original:88:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_012",
+    "source_observation_ids": [
+      "original:88:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_013",
+    "source_observation_ids": [
+      "original:88:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 88,
+    "cluster_id": "088_014",
+    "source_observation_ids": [
+      "original:88:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 89,
+    "cluster_id": "089_001",
+    "source_observation_ids": [
+      "original:89:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 89,
+    "cluster_id": "089_005",
+    "source_observation_ids": [
+      "original:89:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 89,
+    "cluster_id": "089_006",
+    "source_observation_ids": [
+      "original:89:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 89,
+    "cluster_id": "089_007",
+    "source_observation_ids": [
+      "original:89:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 89,
+    "cluster_id": "089_008",
+    "source_observation_ids": [
+      "original:89:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 89,
+    "cluster_id": "089_009",
+    "source_observation_ids": [
+      "original:89:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 89,
+    "cluster_id": "089_010",
+    "source_observation_ids": [
+      "original:89:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 89,
+    "cluster_id": "089_011",
+    "source_observation_ids": [
+      "original:89:20"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 90,
+    "cluster_id": "090_001",
+    "source_observation_ids": [
+      "original:90:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 90,
+    "cluster_id": "090_002",
+    "source_observation_ids": [
+      "original:90:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 90,
+    "cluster_id": "090_003",
+    "source_observation_ids": [
+      "original:90:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 90,
+    "cluster_id": "090_004",
+    "source_observation_ids": [
+      "original:90:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 90,
+    "cluster_id": "090_005",
+    "source_observation_ids": [
+      "original:90:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 90,
+    "cluster_id": "090_006",
+    "source_observation_ids": [
+      "original:90:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 90,
+    "cluster_id": "090_007",
+    "source_observation_ids": [
+      "original:90:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 90,
+    "cluster_id": "090_008",
+    "source_observation_ids": [
+      "original:90:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 90,
+    "cluster_id": "090_009",
+    "source_observation_ids": [
+      "original:90:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 90,
+    "cluster_id": "090_010",
+    "source_observation_ids": [
+      "original:90:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 91,
+    "cluster_id": "091_000",
+    "source_observation_ids": [
+      "original:91:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 91,
+    "cluster_id": "091_001",
+    "source_observation_ids": [
+      "original:91:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 91,
+    "cluster_id": "091_003",
+    "source_observation_ids": [
+      "original:91:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 91,
+    "cluster_id": "091_004",
+    "source_observation_ids": [
+      "original:91:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 91,
+    "cluster_id": "091_005",
+    "source_observation_ids": [
+      "original:91:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 91,
+    "cluster_id": "091_006",
+    "source_observation_ids": [
+      "original:91:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 91,
+    "cluster_id": "091_007",
+    "source_observation_ids": [
+      "original:91:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 91,
+    "cluster_id": "091_008",
+    "source_observation_ids": [
+      "original:91:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 92,
+    "cluster_id": "092_001",
+    "source_observation_ids": [
+      "original:92:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 92,
+    "cluster_id": "092_003",
+    "source_observation_ids": [
+      "original:92:11"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 92,
+    "cluster_id": "092_004",
+    "source_observation_ids": [
+      "original:92:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 92,
+    "cluster_id": "092_005",
+    "source_observation_ids": [
+      "original:92:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 92,
+    "cluster_id": "092_006",
+    "source_observation_ids": [
+      "original:92:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 92,
+    "cluster_id": "092_007",
+    "source_observation_ids": [
+      "original:92:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 92,
+    "cluster_id": "092_008",
+    "source_observation_ids": [
+      "original:92:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 93,
+    "cluster_id": "093_001",
+    "source_observation_ids": [
+      "original:93:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 93,
+    "cluster_id": "093_002",
+    "source_observation_ids": [
+      "original:93:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_000",
+    "source_observation_ids": [
+      "original:94:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_001",
+    "source_observation_ids": [
+      "original:94:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_002",
+    "source_observation_ids": [
+      "original:94:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_003",
+    "source_observation_ids": [
+      "original:94:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_004",
+    "source_observation_ids": [
+      "original:94:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_005",
+    "source_observation_ids": [
+      "original:94:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_006",
+    "source_observation_ids": [
+      "original:94:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_007",
+    "source_observation_ids": [
+      "original:94:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_009",
+    "source_observation_ids": [
+      "original:94:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_010",
+    "source_observation_ids": [
+      "original:94:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_011",
+    "source_observation_ids": [
+      "original:94:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 94,
+    "cluster_id": "094_012",
+    "source_observation_ids": [
+      "original:94:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_000",
+    "source_observation_ids": [
+      "original:95:13"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_002",
+    "source_observation_ids": [
+      "original:95:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_003",
+    "source_observation_ids": [
+      "original:95:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_004",
+    "source_observation_ids": [
+      "original:95:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_005",
+    "source_observation_ids": [
+      "original:95:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_006",
+    "source_observation_ids": [
+      "original:95:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_008",
+    "source_observation_ids": [
+      "original:95:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_009",
+    "source_observation_ids": [
+      "original:95:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_010",
+    "source_observation_ids": [
+      "original:95:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_011",
+    "source_observation_ids": [
+      "original:95:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_012",
+    "source_observation_ids": [
+      "original:95:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_013",
+    "source_observation_ids": [
+      "original:95:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_014",
+    "source_observation_ids": [
+      "original:95:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_015",
+    "source_observation_ids": [
+      "original:95:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 95,
+    "cluster_id": "095_016",
+    "source_observation_ids": [
+      "original:95:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_001",
+    "source_observation_ids": [
+      "original:96:22"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_004",
+    "source_observation_ids": [
+      "original:96:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_006",
+    "source_observation_ids": [
+      "original:96:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_007",
+    "source_observation_ids": [
+      "original:96:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_008",
+    "source_observation_ids": [
+      "original:96:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_009",
+    "source_observation_ids": [
+      "original:96:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_010",
+    "source_observation_ids": [
+      "original:96:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_011",
+    "source_observation_ids": [
+      "original:96:6"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_012",
+    "source_observation_ids": [
+      "original:96:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_013",
+    "source_observation_ids": [
+      "original:96:20"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_014",
+    "source_observation_ids": [
+      "original:96:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 96,
+    "cluster_id": "096_015",
+    "source_observation_ids": [
+      "original:96:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_002",
+    "source_observation_ids": [
+      "original:97:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_004",
+    "source_observation_ids": [
+      "original:97:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_006",
+    "source_observation_ids": [
+      "original:97:18"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_007",
+    "source_observation_ids": [
+      "original:97:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_008",
+    "source_observation_ids": [
+      "original:97:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_009",
+    "source_observation_ids": [
+      "original:97:2"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_010",
+    "source_observation_ids": [
+      "original:97:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_011",
+    "source_observation_ids": [
+      "original:97:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_012",
+    "source_observation_ids": [
+      "original:97:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_015",
+    "source_observation_ids": [
+      "original:97:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 97,
+    "cluster_id": "097_016",
+    "source_observation_ids": [
+      "original:97:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_001",
+    "source_observation_ids": [
+      "original:98:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_002",
+    "source_observation_ids": [
+      "original:98:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_003",
+    "source_observation_ids": [
+      "original:98:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_004",
+    "source_observation_ids": [
+      "original:98:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_005",
+    "source_observation_ids": [
+      "original:98:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_006",
+    "source_observation_ids": [
+      "original:98:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_008",
+    "source_observation_ids": [
+      "original:98:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_010",
+    "source_observation_ids": [
+      "original:98:20"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_011",
+    "source_observation_ids": [
+      "original:98:25"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_012",
+    "source_observation_ids": [
+      "original:98:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_013",
+    "source_observation_ids": [
+      "original:98:10"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_014",
+    "source_observation_ids": [
+      "original:98:26"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_015",
+    "source_observation_ids": [
+      "original:98:16"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_016",
+    "source_observation_ids": [
+      "original:98:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 98,
+    "cluster_id": "098_017",
+    "source_observation_ids": [
+      "original:98:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_001",
+    "source_observation_ids": [
+      "original:99:15"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_002",
+    "source_observation_ids": [
+      "original:99:4"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_003",
+    "source_observation_ids": [
+      "original:99:0"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_004",
+    "source_observation_ids": [
+      "original:99:21"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_005",
+    "source_observation_ids": [
+      "original:99:8"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_006",
+    "source_observation_ids": [
+      "original:99:9"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_007",
+    "source_observation_ids": [
+      "original:99:1"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_008",
+    "source_observation_ids": [
+      "original:99:5"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_009",
+    "source_observation_ids": [
+      "original:99:12"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_010",
+    "source_observation_ids": [
+      "original:99:17"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_012",
+    "source_observation_ids": [
+      "original:99:23"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_013",
+    "source_observation_ids": [
+      "original:99:19"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_014",
+    "source_observation_ids": [
+      "original:99:7"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_015",
+    "source_observation_ids": [
+      "original:99:3"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_016",
+    "source_observation_ids": [
+      "original:99:14"
+    ],
+    "reason": "fewer_than_two_variants"
+  },
+  {
+    "frame": 99,
+    "cluster_id": "099_017",
+    "source_observation_ids": [
+      "original:99:24"
+    ],
+    "reason": "fewer_than_two_variants"
+  }
+]

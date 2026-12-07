@@ -1,0 +1,117 @@
+{
+  "model": "three_state_single_marking_spatial_KF",
+  "version": 1,
+  "state_definition": [
+    "y(s_anchor)",
+    "dy/ds(s_anchor)",
+    "d2y/ds2(s_anchor)"
+  ],
+  "anchor_s": -4.25,
+  "posterior_state": [
+    2.0216700684762534,
+    -0.05597592071491228,
+    -0.012189105722977506
+  ],
+  "posterior_cov": [
+    [
+      0.002503365105755006,
+      0.000625057815540881,
+      6.617649339908846e-05
+    ],
+    [
+      0.000625057815540881,
+      0.00022472643449942376,
+      2.7453798755902484e-05
+    ],
+    [
+      6.617649339908846e-05,
+      2.7453798755902484e-05,
+      3.5777986985727493e-06
+    ]
+  ],
+  "q": 0.0,
+  "q_units": "m^-3",
+  "R": 0.014894421249195926,
+  "R_units": "m^2",
+  "R_definition": "Median of max(std_across_frames,mad_scale)^2, with its training median as per-section floor; no division by n_frames",
+  "observation_H_at_offset": "[1, ds, 0.5*ds^2]",
+  "F": "[[1,ds,ds^2/2],[0,1,ds],[0,0,1]]",
+  "Q": "q*[[L^5/20,r*L^4/8,L^3/6],[r*L^4/8,L^3/3,r*L^2/2],[L^3/6,r*L^2/2,L]], L=abs(ds), r=sign(ds)",
+  "training_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\derived\\preparation\\labels\\train_supported.csv",
+  "training_sha256": "0894dfac3e1d1b12ad50c15f80a8ac34e83d4456426d0c15f54be27f3c17809d",
+  "training_section_count": 62,
+  "training_station_range_m": [
+    -19.5,
+    -4.25
+  ],
+  "training_only_fit": true,
+  "calibration_read_during_fit": false,
+  "test_read": false,
+  "initialization": {
+    "prefix_sections": 16,
+    "anchor_s": -15.75,
+    "state": [
+      1.871038698268866,
+      0.12523828530451417,
+      0.014759594268886636
+    ],
+    "covariance": [
+      [
+        0.009189722898926073,
+        0.009411977485916113,
+        0.004035905370075028
+      ],
+      [
+        0.009411977485916097,
+        0.01264428520205489,
+        0.00607469064935193
+      ],
+      [
+        0.004035905370075019,
+        0.006074690649351925,
+        0.003109556036263479
+      ]
+    ],
+    "weighted_residual_variance_inflation": 1.0
+  },
+  "q_selection": {
+    "method": "Training-only conditional Gaussian innovation likelihood",
+    "negative_log_likelihood": -35.91060648285045,
+    "profile_grid_points": 98,
+    "q_grid_unit": 15.251887359176628,
+    "q_positive_grid_multipliers": "logspace(-10,2,97)",
+    "zero_process_noise_also_tested": true,
+    "optimum_is_zero": true,
+    "training_innovations_count": 46
+  },
+  "prediction_domain_s_m": [
+    0.0,
+    6.5
+  ],
+  "prediction_spacing_m": 0.25,
+  "confidence_label": "Nominal 90% Gaussian reference-prediction interval before empirical calibration",
+  "latent_paint_survey_accuracy_claimed": false,
+  "finite_sample_coverage_guarantee": false,
+  "fixed_lane_width_used": false,
+  "snow_update_applied": false,
+  "citations": [
+    {
+      "authors": "Thomaidis et al.",
+      "year": 2013,
+      "doi": "10.1049/iet-its.2011.0166",
+      "url": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/iet-its.2011.0166"
+    },
+    {
+      "authors": "Berntorp and Greiff",
+      "year": 2024,
+      "doi": "10.1016/j.conengprac.2024.106112",
+      "url": "https://www.merl.com/publications/docs/TR2024-163.pdf"
+    }
+  ],
+  "limitations": [
+    "Training sections and repeated clear frames are spatially correlated; innovation likelihood is a working model.",
+    "Scatter is repeatability relative to this clear reference, not complete absolute registration uncertainty.",
+    "Forecast is extrapolated clear-initialized geometry, not a visible snowy-paint observation.",
+    "c is a second derivative; geometric curvature is c/(1+b*b)^(3/2)."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "platform": "Windows x64",
+  "python_version": "3.11.9",
+  "packaging": "CPython embeddable with isolated relative ._pth and vendored wheels",
+  "runtime_executable": "datas/runtime/python/python.exe",
+  "lock_file": "datas/installers/requirements-win64-py311.lock",
+  "wheel_inventory": "datas/installers/wheel_inventory.json",
+  "wheel_count": 117,
+  "wheel_total_bytes": 223220745,
+  "runtime_files_bytes": 758965475,
+  "assets": [
+    {
+      "path": "datas/installers/python-3.11.9-embed-amd64.zip",
+      "bytes": 11249023,
+      "sha256": "009d6bf7e3b2ddca3d784fa09f90fe54336d5b60f0e0f305c37f400bf83cfd3b",
+      "source_url": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip"
+    },
+    {
+      "path": "datas/installers/vc_redist.x64.exe",
+      "bytes": 25635768,
+      "sha256": "cc0ff0eb1dc3f5188ae6300faef32bf5beeba4bdd6e8e445a9184072096b713b",
+      "source_url": "https://aka.ms/vs/17/release/vc_redist.x64.exe"
+    },
+    {
+      "path": "datas/runtime/fonts/NotoSansCJKsc-Regular.otf",
+      "bytes": 16437364,
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+      "source_url": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf"
+    },
+    {
+      "path": "datas/runtime/fonts/LICENSE.txt",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "source_url": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/LICENSE"
+    },
+    {
+      "path": "checkpoints/culane_dla34.onnx",
+      "bytes": 63868504,
+      "sha256": "e50e749faead640caa422927621d069d7a2e5c84b6f99ee2acde9d4b9718a8f8",
+      "source_url": "https://github.com/Mr-Nothing-L/clrnet-lane-detection/releases/download/v1.0.0/culane_dla34.onnx"
+    }
+  ],
+  "onnx_metadata": {
+    "producer_name": "pytorch",
+    "producer_version": "1.9",
+    "ir_version": 6,
+    "opset": 11,
+    "external_tensor_files": 0
+  },
+  "validation": {
+    "exact_versions_checked": 117,
+    "imports": "all required modules inside bundled runtime",
+    "real_cpu_onnx": true,
+    "offline_pyproj": true,
+    "jupyter_kernel": true,
+    "fresh_offline_rebuild": true,
+    "actual_directory_move": true,
+    "moved_runtime_onnx": true,
+    "moved_runtime_jupyter_kernel": true,
+    "ignores_injected_PYTHONPATH_and_PYTHONHOME": true,
+    "bundled_chinese_font_pillow": true
+  },
+  "prerequisites": {
+    "visual_cpp": "Official Microsoft redistributable is included offline; it was not installed on the current machine.",
+    "jupyter": "Local loopback communication is required; no external internet is required."
+  },
+  "model_license_note": "Official CLRNet code is Apache-2.0; third-party exported weights retain their recorded provenance and are not assigned a new license."
+}

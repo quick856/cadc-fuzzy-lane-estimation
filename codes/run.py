@@ -1,39 +1,50 @@
-"""Run the local, self-contained CADC lane-estimation stages."""
+"""One offline entry point: raw CADC -> CLRNet -> geometry -> temporal fusion -> figures."""
 from pathlib import Path
 import argparse
 import json
+import os
+import subprocess
 import sys
 
-if __package__ in (None,''):
-    sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
+
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('stage',choices=['infer','estimate','figures','compare','all','verify'])
-    parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1])
-    parser.add_argument('--bootstrap',type=int,default=200)
+    parser.add_argument('stage',choices=['data','infer','prepare','track','figures','verify','all'])
+    parser.add_argument('--root',type=Path,default=ROOT)
+    parser.add_argument('--mc-draws',type=int,default=400)
     args=parser.parse_args();root=args.root.resolve()
-    if args.stage in ['infer','all']:
-        from codes.detector import infer_sequence
-        infer_sequence(root)
-    if args.stage in ['estimate','all']:
-        from codes.estimation import estimate_sequence
-        estimate_sequence(root,{'bootstrap_replicates':args.bootstrap})
-    if args.stage in ['figures','all']:
-        from codes.figures import plot_all
-        plot_all(root)
-    if args.stage in ['compare','all']:
-        from codes.motion_fusion import run, verify as verify_comparison
-        from codes.comparison_figures import plot_comparison
-        destination=root/'datas/derived/motion_fusion'
-        run(root,destination,args.bootstrap)
-        plot_comparison(root,destination,root/'figs/final/motion_fusion')
-        print(json.dumps(verify_comparison(destination),indent=2))
-    if args.stage=='verify':
-        from codes.validation import verify
-        print(json.dumps(verify(root),ensure_ascii=False,indent=2))
-        if (root/'datas/derived/motion_fusion/comparison_summary.json').exists():
-            from codes.motion_fusion import verify as verify_comparison
-            print(json.dumps(verify_comparison(root/'datas/derived/motion_fusion'),indent=2))
+    os.environ['MPLCONFIGDIR']=str(root/'datas/runtime/cache/matplotlib')
+    os.environ['PROJ_NETWORK']='OFF'
+    stages=['data','infer','prepare','track','figures','verify'] if args.stage=='all' else [args.stage]
+    for stage in stages:
+        print(f'\n[{stage}]',flush=True)
+        if stage=='data':
+            from codes.release_validation import validate_inputs
+            print(json.dumps(validate_inputs(root),ensure_ascii=False,indent=2))
+        elif stage=='infer':
+            from codes.detector import infer_sequence
+            infer_sequence(root)
+        elif stage=='prepare':
+            subprocess.run([sys.executable,str(root/'codes/prepare_inputs.py'),'--repo-root',str(root),
+                            '--stage','all','--output',str(root/'datas/derived/preparation')],check=True,cwd=root)
+        elif stage=='track':
+            subprocess.run([sys.executable,str(root/'codes/sequence_tracker.py'),'--repo-root',str(root),
+                            '--output',str(root/'datas/derived/current'),'--mc-draws',str(args.mc_draws)],check=True,cwd=root)
+        elif stage=='figures':
+            from codes.export_tables import export
+            export(root)
+            from codes.visualization import render
+            render(root)
+        elif stage=='verify':
+            from codes.release_validation import verify
+            print(json.dumps(verify(root),ensure_ascii=False,indent=2))
+            subprocess.run([sys.executable,str(root/'codes/verify_sequence.py'),
+                            '--results',str(root/'datas/derived/current')],check=True,cwd=root)
+            subprocess.run([sys.executable,str(root/'codes/evaluate_reference.py'),'--root',str(root),
+                            '--results',str(root/'datas/derived/current')],check=True,cwd=root)
 
-if __name__=='__main__': main()
+
+if __name__=='__main__':main()

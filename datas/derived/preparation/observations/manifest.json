@@ -1,0 +1,48 @@
+{
+  "input_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\derived\\detections.json",
+  "input_sha256": "5032304f6a331ca6c84de02f006329516156bff4616e4ec29090f1a059914df3",
+  "ground_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\derived\\preparation\\observations\\ground_quality.jsonl",
+  "ground_sha256": "49d15dfdfa05aa3a0c1fb15ef3f433617038cb8cebc484bedbb02c36802079d7",
+  "output_file": "D:\\Desktop\\cadc-fuzzy-lane-estimation\\datas\\derived\\preparation\\observations\\all_raw_observations.jsonl",
+  "frames": 100,
+  "input_candidates": 1951,
+  "retained_candidates": 1884,
+  "retained_points": 45081,
+  "retained_candidates_under_2m_span": 625,
+  "rejected_candidates": 67,
+  "selection_rule": "At least 2 finite projected input points; 4.5<=LiDAR x<=16, abs(LiDAR y)<7. No span/slope/side/reference gate.",
+  "world_origin_utm_m": [
+    538630.5205395026,
+    4812610.112249747,
+    292.83700128169994
+  ],
+  "road_origin_xy_m": [
+    0.24894187369498522,
+    -1.1196866467566282
+  ],
+  "road_axes": [
+    [
+      0.2630304438380711,
+      0.9647875339235823
+    ],
+    [
+      -0.9647875339235823,
+      0.2630304438380711
+    ]
+  ],
+  "no_clear_reference_read": true,
+  "no_test_based_candidate_selection": true,
+  "no_curve_fitting": true,
+  "no_width_prior": true,
+  "no_extrapolation": true,
+  "core_only": true,
+  "old_inputs_unchanged": true,
+  "provenance_note": "These are the exact legacy CLRNet candidates used by the original baseline. Legacy postprocessing differs from the separately audited official decoder; no mixing or double-counting with corrected025 occurs.",
+  "correlation_note": "All anchors of one curve and six augmentations of one frame are correlated. Do not assimilate them as independent images.",
+  "interpolation_note": "Use each world_support_segments polyline separately; do not bridge missing anchors or assume a nonmonotonic segment is a single-valued y(s).",
+  "semantic_note": "Detector positions are unverified candidate markings, not visible paint annotations.",
+  "frame9_observation_ids": [
+    "original:9:18",
+    "original:9:23"
+  ]
+}

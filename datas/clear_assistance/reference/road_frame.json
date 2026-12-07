@@ -1,0 +1,27 @@
+{
+  "world_origin_utm": [
+    538630.5205395026,
+    4812610.112249747,
+    292.83700128169994
+  ],
+  "origin_xy": [
+    0.24894187369498522,
+    -1.1196866467566282
+  ],
+  "axes": [
+    [
+      0.2630304438380711,
+      0.9647875339235823
+    ],
+    [
+      -0.9647875339235823,
+      0.2630304438380711
+    ]
+  ],
+  "calibration": "own date calibration; labeled undistorted domain",
+  "alignment": "absolute NovAtel UTM + LiDAR leverarm; no fit to snowy estimates",
+  "pair": [
+    "2019_02_27/0027",
+    "2018_04_02/0070"
+  ]
+}

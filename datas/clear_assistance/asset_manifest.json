@@ -1,0 +1,1832 @@
+{
+  "schema_version": 1,
+  "paths_relative_to": "repository root",
+  "total_files": 252,
+  "total_bytes": 131971414,
+  "clear_local_images": 50,
+  "clear_local_lidar_frames": 50,
+  "clear_novatel_records": 100,
+  "clear_image_frame_ids": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    84,
+    86,
+    88,
+    90,
+    92,
+    94,
+    96,
+    98
+  ],
+  "clear_original_timestamp_count": 100,
+  "clear_available_images_first_to_last_seconds": 9.8,
+  "clear_all_timestamps_first_to_last_seconds": 9.9,
+  "snow_frames": 100,
+  "snow_first_to_last_seconds": 29.7,
+  "external_paths_are_provenance_only": true,
+  "files": [
+    {
+      "path": "datas/clear_reference/calib/calib/00.yaml",
+      "bytes": 422,
+      "sha256": "db0e2b12fffc88d7dee58d4ecf50e63fb470ce4dafc32fd8b1b3671e5cfd7924",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\calib\\calib\\00.yaml"
+    },
+    {
+      "path": "datas/clear_reference/calib/calib/01.yaml",
+      "bytes": 423,
+      "sha256": "29df50a1cf2a3804de2d04b2940aec96648ae736a09ad58f65faa53847111e60",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\calib\\calib\\01.yaml"
+    },
+    {
+      "path": "datas/clear_reference/calib/calib/02.yaml",
+      "bytes": 422,
+      "sha256": "a0ba50559362a80ad9e57954cf5aa42b3262645d7a36ea98cf18e9f12caee6ce",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\calib\\calib\\02.yaml"
+    },
+    {
+      "path": "datas/clear_reference/calib/calib/03.yaml",
+      "bytes": 425,
+      "sha256": "a071cdcd76c4f6e367a2d04adf35e16aae840bdda88176e37c6493962d0c3ada",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\calib\\calib\\03.yaml"
+    },
+    {
+      "path": "datas/clear_reference/calib/calib/04.yaml",
+      "bytes": 313,
+      "sha256": "d2577177a278b0ddf292239d327d3f9a56c71b59b01f33812d7dc6f7c58277bf",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\calib\\calib\\04.yaml"
+    },
+    {
+      "path": "datas/clear_reference/calib/calib/05.yaml",
+      "bytes": 425,
+      "sha256": "a25950ed77557a2dcdbb5a73cbc706c3e4c721161c5503447210ed21575ee7b4",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\calib\\calib\\05.yaml"
+    },
+    {
+      "path": "datas/clear_reference/calib/calib/06.yaml",
+      "bytes": 313,
+      "sha256": "9ffb8b2c9fe50695682e0011e1e5a9fd327114508d63c3b94a4786b1a85d35ed",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\calib\\calib\\06.yaml"
+    },
+    {
+      "path": "datas/clear_reference/calib/calib/07.yaml",
+      "bytes": 423,
+      "sha256": "25c4a5eb8645f1c8862c3e5794b0841050f694ff718fec98f69368d1323c48c5",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\calib\\calib\\07.yaml"
+    },
+    {
+      "path": "datas/clear_reference/calib/calib/extrinsics.yaml",
+      "bytes": 6092,
+      "sha256": "49d2a27f5a187a0fa1730e1a7a937ee1ab06f79be83d8c3098e97c5554c3fc7c",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\calib\\calib\\extrinsics.yaml"
+    },
+    {
+      "path": "datas/clear_reference/calib/calib/README.txt",
+      "bytes": 331,
+      "sha256": "d17c5f1a283131bcc0efd9256f2229077d812c05ccc3d21015422622d0ca912f",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\calib\\calib\\README.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000000.png",
+      "bytes": 1728142,
+      "sha256": "c57e97c9ebcb2be747f89f3119f030af43f3d37504baadc027792daa8cab1a51",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000000.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000002.png",
+      "bytes": 1733453,
+      "sha256": "b39dd5abf1bb876e56b22ab5b1b9bf3b852a444c10a2571c0e7c4eb0ad1e500a",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000002.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000004.png",
+      "bytes": 1744327,
+      "sha256": "59b272f87e3af12e62b6f0b72abd15b51b7b7f20b867f5ff2b0972eb2fecadb9",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000004.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000006.png",
+      "bytes": 1738473,
+      "sha256": "e78f186bd8a027b85a03919f9cd10b14a571f2c3edf1de32bccea24df2dcde20",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000006.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000008.png",
+      "bytes": 1740698,
+      "sha256": "1543374aa855b28f69c0b227810db8b89c948f9291597b73addb3e7c42ce1281",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000008.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000010.png",
+      "bytes": 1744572,
+      "sha256": "a57002005e9e75e9a6a8f2926dea9fee9ae1b0dd7ab6cf8dcddd67eedd134ce9",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000010.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000012.png",
+      "bytes": 1745263,
+      "sha256": "1cf1c36b4afb71939333e707a684bdc60119005c33c64eee0cecc6aa07c30d86",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000012.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000014.png",
+      "bytes": 1749314,
+      "sha256": "23e84c6f31dffbb871f65df82983bfcd86e03355b5a61a5064df52a1b3fd9a42",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000014.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000016.png",
+      "bytes": 1763801,
+      "sha256": "3acfa81da3330a35f7c6984f1c7f54f909d4f47750aaeb740b7bf538eaaf2314",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000016.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000018.png",
+      "bytes": 1768464,
+      "sha256": "875207b421831a5fef425f42b47d595c2a35251a2995b0da36d76f7dbb38049c",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000018.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000020.png",
+      "bytes": 1784950,
+      "sha256": "993c90a810bcaec170729236690a99458552145446acc288945ba58086617aa6",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000020.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000022.png",
+      "bytes": 1794558,
+      "sha256": "13ef72298a22deecc2f638d1fa4d439d232f3fb3e054a741ee655d7ea76edae0",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000022.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000024.png",
+      "bytes": 1807770,
+      "sha256": "9e9a7e0c25392d171fdbaaa684169792f98798be4975be094af1e1b27c735906",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000024.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000026.png",
+      "bytes": 1811034,
+      "sha256": "23b2a8bae1eefa85cbdda5b200ea838ef8b4d3814d31fbc5145dbb13eb4446f6",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000026.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000028.png",
+      "bytes": 1818763,
+      "sha256": "5cbaca813d6874f55c84f8e01348371fd5166e0b881c9caba13da5f753a8ebae",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000028.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000030.png",
+      "bytes": 1831659,
+      "sha256": "c5b34b41ef0715b2c7b07de8cdf71581b73e2294a8c18794bf158a8740a4c371",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000030.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000032.png",
+      "bytes": 1836694,
+      "sha256": "74b783156c06a85134bf1150ed63e4b64c129f764651f302bd6524ab881ea169",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000032.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000034.png",
+      "bytes": 1830649,
+      "sha256": "d31294cf22fd12ae2b32275053d1a3d28990a394a9d3009721557366c10619e4",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000034.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000036.png",
+      "bytes": 1831321,
+      "sha256": "138103a99475760bace5f6cc9efa749a9862852437eb49fc4ef7cbe798cb4daa",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000036.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000038.png",
+      "bytes": 1844726,
+      "sha256": "fd9e31bca0b305e3666a8d1a7919674750749f022388a1889e7ba85c1b40efac",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000038.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000040.png",
+      "bytes": 1853760,
+      "sha256": "a634b0b568f8446c8643940e615375d0417dd7ab178bcb60b81b63606001dbb7",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000040.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000042.png",
+      "bytes": 1855961,
+      "sha256": "c8e0e433a1bb8dd9cc9d4dd77334de9f0129cd92539a26fb8e087c091ab20d25",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000042.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000044.png",
+      "bytes": 1862478,
+      "sha256": "3e44a9b60d6a5ce770706fc95fa117b440c3bbbe56cfc796ed1e5d586c02250c",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000044.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000046.png",
+      "bytes": 1857942,
+      "sha256": "a549afb8a1c4ebfe7b56dee1a52faafb43ccc5ca33593b0ed93ba4c33e20f0d3",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000046.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000048.png",
+      "bytes": 1856664,
+      "sha256": "2faa137ec5469869a0e3aba11db6e7f435a444e2e7a98989897039863ba1aab6",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000048.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000050.png",
+      "bytes": 1834305,
+      "sha256": "7240157d6ad9886bc38a78867acb27ff84ca7e66db9948b04d42a2227f327838",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000050.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000052.png",
+      "bytes": 1809986,
+      "sha256": "330dc661d6dcc82fe77c99f1ae9e62de2a740765eb6c87768bb4e434dbd51e3e",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000052.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000054.png",
+      "bytes": 1800809,
+      "sha256": "85440b41c36bf8ea0c3ca5ce935b72113af3bb465a7905b02f60bb6c57e117f8",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000054.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000056.png",
+      "bytes": 1806009,
+      "sha256": "f986e6015d5a0153f254b4a0fd8ff7dd7316e37f87e324c2a0376b31ee239a31",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000056.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000058.png",
+      "bytes": 1788438,
+      "sha256": "6a607efa348c54512a89d4c75a2dd0407069e2ce5f00de7c94f51fb4d6eebf47",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000058.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000060.png",
+      "bytes": 1782961,
+      "sha256": "5409e7773bd76da292a8ea04b13c53fa50c5cbbd87a21015f46749e9796eaa6e",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000060.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000062.png",
+      "bytes": 1774686,
+      "sha256": "203454dfeb234af5528246f7f0fee6e86400a92261db44904aca74c1e71acd9c",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000062.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000064.png",
+      "bytes": 1767110,
+      "sha256": "0fe9e08ca165c6296a75b37583cf2fad15e10e8655b27f8f6f511fa95f5519a9",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000064.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000066.png",
+      "bytes": 1765329,
+      "sha256": "ffcf50f6ff333fac676ffde9ff80324da83dadead4ff9bd6f7f0503d81db16e3",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000066.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000068.png",
+      "bytes": 1761686,
+      "sha256": "e86072bdcfb28e86c8a12039a3d67823e5171700519a34179063b4fc7c289348",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000068.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000070.png",
+      "bytes": 1746451,
+      "sha256": "cba5adc823e2149b1c8a4b5eb28b1df48eb7a5af0fbde4010457807500cb17c5",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000070.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000072.png",
+      "bytes": 1745490,
+      "sha256": "c19ac3a3b3cb268fe3a4447f8ab1697a230f597d5c067a614ab224a5741e9530",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000072.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000074.png",
+      "bytes": 1738626,
+      "sha256": "f936bb743064b38b71afe3ac606fc238a2b6f835ef8447027c1f41323701797b",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000074.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000076.png",
+      "bytes": 1740581,
+      "sha256": "deb19a259514a6e6410aa58b80b1a60619726b14bf69bec5d1dc6f5eb66506c3",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000076.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000078.png",
+      "bytes": 1735676,
+      "sha256": "5d5b53a0a785b7a2788f82f544852fb7888db1d34764f17b059737354a4defcf",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000078.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000080.png",
+      "bytes": 1730909,
+      "sha256": "82b30f76f1b951e2dbed8957569461a1f78c71999b765d5bb073c9c83278dc78",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000080.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000082.png",
+      "bytes": 1714711,
+      "sha256": "ee5d502de0e48f83289a170a49be5c7ff625fd68158f262522b9c0b68a4cff22",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000082.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000084.png",
+      "bytes": 1717361,
+      "sha256": "bb9a760237cfefd5cb1a65d093b1d1d428684e2a09441cba673012377b156243",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000084.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000086.png",
+      "bytes": 1724492,
+      "sha256": "83f6c79406b653b5ae81db0be98229ba1c2487241edb8373255bed6b50710534",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000086.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000088.png",
+      "bytes": 1727119,
+      "sha256": "ca61f72d4825ce31e5151ebe55da40ad111877db99f951c9ccb300cbf325b04c",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000088.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000090.png",
+      "bytes": 1743692,
+      "sha256": "ecb4aea5bc8d48c3550ce800eeb319406feb2dc0a9d5dbb512085810ff8dd7b7",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000090.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000092.png",
+      "bytes": 1734400,
+      "sha256": "067f9652bc55bac3e52bf757d613028e298240419564e97df809315c21163bc3",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000092.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000094.png",
+      "bytes": 1732587,
+      "sha256": "25204ed2970453a73a746cb837c80390ad33ab34da7b89839adf8201f0de2764",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000094.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000096.png",
+      "bytes": 1723661,
+      "sha256": "881f2f7fbdca82bf45f3fe9461709ceb9f517769f13fde22537ff73c13cdddb2",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000096.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/data/0000000098.png",
+      "bytes": 1724072,
+      "sha256": "2b4806f5e8b7c3758249051e0d445f00d79afa09814dbc24b346fdd910bd32b0",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\data\\0000000098.png"
+    },
+    {
+      "path": "datas/clear_reference/labeled/image_00/timestamps.txt",
+      "bytes": 3000,
+      "sha256": "b20b14d39dc66efe201becb4b85404379ed609f43a417e66696b66b1fd3390bd",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\image_00\\timestamps.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000000.bin",
+      "bytes": 793280,
+      "sha256": "9facab6d0bb8762ae18d4c9ff28924691b4644a0bf9c297c1883b1462c671dd4",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000000.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000002.bin",
+      "bytes": 791168,
+      "sha256": "f75f346b3a03dc63aeefd2896edcbf7587b2abe4ef552067f404ee138a89ae80",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000002.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000004.bin",
+      "bytes": 789264,
+      "sha256": "b40ea82bc56dc1a9aba0c9e9c4aacfe33e6e9a27a852efd060ce5b459d19c6f5",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000004.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000006.bin",
+      "bytes": 788032,
+      "sha256": "7d862b501bf81c2b140b52bbacd22394fe18c29efdef95a62227d18001b8afe6",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000006.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000008.bin",
+      "bytes": 790320,
+      "sha256": "2966c15a65050ec7e5013a1e6807c72bc1439cec3127cfa81d5ae9036d2d06ae",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000008.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000010.bin",
+      "bytes": 790240,
+      "sha256": "f2edb4ced6874c5f18d943aaf8005d1372b8ce794b8c621a12d48e1899ff6c69",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000010.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000012.bin",
+      "bytes": 793120,
+      "sha256": "b054b906919dc39c13c042696de7a9e85fbac420ff955ad9e65a75546d304497",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000012.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000014.bin",
+      "bytes": 794448,
+      "sha256": "e4508cafb1e64605fa01aa5cb5501fb8e685d58e86f097adc20cc26cf9a03532",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000014.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000016.bin",
+      "bytes": 792672,
+      "sha256": "b76074b910e94c0a6a715ab804bc2713dd7eb76414fbadff19326268e9b99d05",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000016.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000018.bin",
+      "bytes": 794048,
+      "sha256": "70319721d633314724a83283b9543ae3b0270762c85533df7dab0fd5eb4a1aac",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000018.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000020.bin",
+      "bytes": 787392,
+      "sha256": "7267a955dbcf55ec2d32951346a3123568082a3d65c7e09444ea22de8313a6e2",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000020.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000022.bin",
+      "bytes": 787808,
+      "sha256": "fdf45b04998959f1981cad863d94bb1f29dc8d90a9afa21edfd9c62aedfd5d22",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000022.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000024.bin",
+      "bytes": 782816,
+      "sha256": "7e38084c54ce4dd3df0bf380c816c5f18e8de90877928d3fe450966b50b392fc",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000024.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000026.bin",
+      "bytes": 778656,
+      "sha256": "05e1d66ad3beb4753298522359b34dce4120d887ce5d46f68f86f8099a9ad8ad",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000026.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000028.bin",
+      "bytes": 781536,
+      "sha256": "12dbf8e81d2df443ea8a9e2f54a5bce5ceb9f1f432f81a82c814bac0014d8565",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000028.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000030.bin",
+      "bytes": 774000,
+      "sha256": "7d9d60a24d663f36c4cc92e59766bee7d99ca55d8b152b81ac39b32743920097",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000030.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000032.bin",
+      "bytes": 778080,
+      "sha256": "f84dfa4cdbf7fa8b50c2ff672f6bd9a3ea86f57ac3b27263ed8cf128700f671d",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000032.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000034.bin",
+      "bytes": 776336,
+      "sha256": "e0a0e686f00b8bf47e651926e444885784d0e8b4a679ac7ac6143dfec26e6f35",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000034.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000036.bin",
+      "bytes": 775312,
+      "sha256": "3731074fc48959fdee84506b49e36269072e39640adbffdd06e0e2f706790170",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000036.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000038.bin",
+      "bytes": 771600,
+      "sha256": "c244f09f826430d8a9fcfb4767cfd552ece2420744bf1939646003d6418cdda4",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000038.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000040.bin",
+      "bytes": 769280,
+      "sha256": "9691c6f9201c006f455446462a3526634e27149d394c09c9e9f23591983165ac",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000040.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000042.bin",
+      "bytes": 770272,
+      "sha256": "1dc3f8ba05d72fc757fc284b2e1625c899b271b07aebf98f3d91bc180fb84fe8",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000042.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000044.bin",
+      "bytes": 770400,
+      "sha256": "e73e6da967dd61065613f990d7994aee684ccc0b8ba256b6f080d3afb5206463",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000044.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000046.bin",
+      "bytes": 769984,
+      "sha256": "e5a3e8607eaeebb62caec6aa26d710f48348ee843b5620dcb1cb1630f49ff5ae",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000046.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000048.bin",
+      "bytes": 768208,
+      "sha256": "5363d18a3ddde748d554fc2e15b0d94fac0743d9a8890ff937cb05d82ab97529",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000048.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000050.bin",
+      "bytes": 761024,
+      "sha256": "e93f41a85b20c7c653fac2e6baeb6a4965c8e5179564c6f38526ad46ce176437",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000050.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000052.bin",
+      "bytes": 766480,
+      "sha256": "b03f13fbc0e5ed6a6109e724ea808f004c8c0ffd0a65899f6b83073cb3606efd",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000052.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000054.bin",
+      "bytes": 763840,
+      "sha256": "059e6e80509b1a131c219f0105b69c9092161f10e52e5ffd49feccc419d7d1be",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000054.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000056.bin",
+      "bytes": 772208,
+      "sha256": "b94be9758487616457ae48e53b99124de5ac43442db45f756b867788c02dace7",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000056.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000058.bin",
+      "bytes": 774400,
+      "sha256": "cc4dc11bd0df7f34fe2ad9ef1fedb7a82a065403b37aced25e2071f57a5f2735",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000058.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000060.bin",
+      "bytes": 769472,
+      "sha256": "bb789a93e872e84c83530b92b2c6e6fa0dfbbfe51d4278ca1bae1080ab0fa0ad",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000060.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000062.bin",
+      "bytes": 773520,
+      "sha256": "7ffba3bec48cf7a1e15d96b3c4e87ca9ad36c558ab93c88a9fa6e5e8ea725ad3",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000062.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000064.bin",
+      "bytes": 771696,
+      "sha256": "e67cc5a2363d57b9109e868e7992a46685a8e07432a52a5113f91103593011c4",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000064.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000066.bin",
+      "bytes": 775392,
+      "sha256": "05449cc5fa9ef6b01856aa077a837b7d15016ebb77554d59041a633c5d1d35f4",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000066.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000068.bin",
+      "bytes": 778832,
+      "sha256": "b855f2d69bd8239b6939b08428edede8f101b8970fb519c1cdffd212294282ab",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000068.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000070.bin",
+      "bytes": 775696,
+      "sha256": "5aec23d98ce4d1886a7e4093443f29629dee45dae7579bf9a05be414d1b4916c",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000070.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000072.bin",
+      "bytes": 781840,
+      "sha256": "64745d0f65ba007db6a70d662603b96a91cbebc1ba57d3545729d0e09fdfabf8",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000072.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000074.bin",
+      "bytes": 776112,
+      "sha256": "649c578f67855c480c70405c2fcb5ad386161bee05739fd7f633d58ccb5e2fea",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000074.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000076.bin",
+      "bytes": 782432,
+      "sha256": "ab1120f0259e59368c29811d2ba94fe48392dee0c8af10e35eb5944b53c25277",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000076.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000078.bin",
+      "bytes": 784320,
+      "sha256": "3f1c9d6e4b8f421e0ba02a07c481757de4a07be6e33a124d225466eb956b8103",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000078.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000080.bin",
+      "bytes": 782848,
+      "sha256": "3e9d9e47c4597c32682b4b3b224ec9fb6fd9442891cc2255ef7ca6686cbcc80e",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000080.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000082.bin",
+      "bytes": 785392,
+      "sha256": "e8116362afbb532cfd4f6bbe5f28aff3b335970fe27302bf2e9814f7d015d178",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000082.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000084.bin",
+      "bytes": 785136,
+      "sha256": "d76dd551e643f7582722a99a0a155331e63ba1d8ab6b26902a57ee43996d1fdc",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000084.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000086.bin",
+      "bytes": 786336,
+      "sha256": "2e5e699fcf5c79995aad73abd7fad9592c1e4da9613563a148b114dbbcf5d4b7",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000086.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000088.bin",
+      "bytes": 783232,
+      "sha256": "52345df84adc1ae0f47440dd3e213e91dbe191911a9fa39cc3d0d6de426fe143",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000088.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000090.bin",
+      "bytes": 782384,
+      "sha256": "9c0528f7452de3b3424abb1f62a7baeeccb613527ba454f7e9666b54ebdd20dc",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000090.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000092.bin",
+      "bytes": 783232,
+      "sha256": "10c992b18c77a488dc6542afe4a2dbdc65dd859b03cac51a0421fbbd5b88c280",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000092.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000094.bin",
+      "bytes": 783728,
+      "sha256": "de1e4c98818bcb69eea19987f06f881a8539d8adcf59f03dcbd91c623d3c5a79",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000094.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000096.bin",
+      "bytes": 783216,
+      "sha256": "6e3c663f1db73ba2d8970683b66527e28f062644d15ac8aac364705929b3851c",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000096.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/data/0000000098.bin",
+      "bytes": 780272,
+      "sha256": "b7786b93d5c9fae1180559f9f7a24b5ba909100e83412e0bbd2783acdbfdff2e",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\data\\0000000098.bin"
+    },
+    {
+      "path": "datas/clear_reference/labeled/lidar_points/timestamps.txt",
+      "bytes": 3000,
+      "sha256": "e12460fca790a5d16ee6640b4c95d09ca4e0b6291356b057c24515cf04a476d4",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\lidar_points\\timestamps.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000000.txt",
+      "bytes": 225,
+      "sha256": "da6bbdcdef723c295e91ba01fdaa9a9f3f72c2b9ebe575b8548d2f232909e42d",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000000.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000001.txt",
+      "bytes": 225,
+      "sha256": "56dc14ba0a8cd877adfc22dadd7fb76eab5f0913a1ab6bbeec42c2e679ab60f4",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000001.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000002.txt",
+      "bytes": 225,
+      "sha256": "d1a6ab043eff9debbd05f41443134f838a11167fc39ad7e9c949b9557eb17546",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000002.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000003.txt",
+      "bytes": 223,
+      "sha256": "9c637e286d6391e9a3618a83d2b2bf3a6f5bc78f4795e310829d21cc73673352",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000003.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000004.txt",
+      "bytes": 224,
+      "sha256": "43e1841a3653eba3955f21e23584a0589d594169d750dcf1a879af7bc695b1e6",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000004.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000005.txt",
+      "bytes": 225,
+      "sha256": "013c9bef37640043c9ccadc1eeee69776e89cdf596470b893d8452fc3569ea33",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000005.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000006.txt",
+      "bytes": 224,
+      "sha256": "0a7aeb0547c71af5c1e94e3a1593bdc77210e44d61203e3e259f14fa2e36ccd9",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000006.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000007.txt",
+      "bytes": 225,
+      "sha256": "930f99748314c57b00c04c327ae18775edc0581960640644b4deef09bead73ee",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000007.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000008.txt",
+      "bytes": 221,
+      "sha256": "78cfff2cb32e75eb9ff265ae5884688517bce8b6e3d8db4b7413be408ba1c75b",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000008.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000009.txt",
+      "bytes": 224,
+      "sha256": "0b574002e97b5c6a4bcb9db74cebe6871409dd5b4825a17367fedb548cea2697",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000009.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000010.txt",
+      "bytes": 225,
+      "sha256": "4f133bdb795cba7e40a0026e12ef20bad3a8dd71fa1f97867f69542d65d00c7b",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000010.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000011.txt",
+      "bytes": 223,
+      "sha256": "89e0d1324b9baf83d872bf1b9af7847780ad70439ac5a69c48283cd1c726b496",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000011.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000012.txt",
+      "bytes": 225,
+      "sha256": "66fb0ba8e9d3bb532ae019d1f51b81e9a5d700d7467a8e228d47e4ed94b69c72",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000012.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000013.txt",
+      "bytes": 223,
+      "sha256": "5992dab42868ed346f6583e3baec50d32d65a9c56233a5548fa1e96b85e0ad2d",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000013.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000014.txt",
+      "bytes": 224,
+      "sha256": "9bb70db7e96ea8b3d7f2f09620152fdcdc516677215b28997508530cf555596f",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000014.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000015.txt",
+      "bytes": 226,
+      "sha256": "8a237f72321e91d78dc054001bf1283df3890ef894635d76fd7bdb9387d99d6a",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000015.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000016.txt",
+      "bytes": 225,
+      "sha256": "4a9e03cc6dd18a7dce4a629beaab0929710cdc2e9de154f902fe6426fb26f0a3",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000016.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000017.txt",
+      "bytes": 225,
+      "sha256": "f53546c35982a792b1bf57e39046bf4767b5caccee4b3b32d6c85c50dcc34455",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000017.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000018.txt",
+      "bytes": 222,
+      "sha256": "84f74777b4ee57e043c2b38e18f43d4f2f867d5dfe5d9a80ba8ddff59e4cb6b6",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000018.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000019.txt",
+      "bytes": 225,
+      "sha256": "411ad5f549b6a16ae7054f9d3a232ce9e64518ab00545be10b8a156e0869f803",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000019.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000020.txt",
+      "bytes": 221,
+      "sha256": "d368047e4bac6eaed8b15844d2699672ca1ce8b5794c777c016389e3cd92aaca",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000020.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000021.txt",
+      "bytes": 224,
+      "sha256": "94bfee340fae278e76ef98a7666c15c0115ca09e0d9e2d1d0a1f4fd073ea37e9",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000021.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000022.txt",
+      "bytes": 224,
+      "sha256": "f468194ec7b963977699397eed0b1a2eb44d11652b6f78799159649f62b047dd",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000022.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000023.txt",
+      "bytes": 223,
+      "sha256": "edec468a956acb7c3b9fdd8ccec166dc8158e036d7fedd7f49313956cab5da80",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000023.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000024.txt",
+      "bytes": 224,
+      "sha256": "dc3a07746ae2517f6a5cbe7f58b322c75c26cb5d6063bf736c5f924e2655c431",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000024.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000025.txt",
+      "bytes": 223,
+      "sha256": "c277b80736c65ff87f35305c031e49f73a3af2b5610c626cc20f329e42d04657",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000025.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000026.txt",
+      "bytes": 224,
+      "sha256": "60068951a5a07617749ca5306941cdc8c5a19a0eca11afa29da2a9cd933450dc",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000026.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000027.txt",
+      "bytes": 224,
+      "sha256": "e758c156f6a7584bf9ad0793d460088a4467fe0ffbceb378d98a540ec739237e",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000027.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000028.txt",
+      "bytes": 223,
+      "sha256": "1e80182c7d710faaa9660e3a81a6d6a83136de49b71ab1479089fb8a663c4d65",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000028.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000029.txt",
+      "bytes": 225,
+      "sha256": "ef472f6dfaf254e9cd764c77a0f52a742252f385aa2bf7d860f68de8cc2bcc1b",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000029.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000030.txt",
+      "bytes": 225,
+      "sha256": "eaea1216c93e4e8ee8c93d01cdf4ed4c1db85f4aee586d8fdaf3ba532dc8310d",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000030.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000031.txt",
+      "bytes": 225,
+      "sha256": "8fcd83038fb9eebc233304b3d90e6d20a4b2faefd0b8a29041279dd88c92ccec",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000031.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000032.txt",
+      "bytes": 226,
+      "sha256": "08196ea32f7bd91327790efee2ea302c53a7379b8f4d8388cf95d6217bb823ca",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000032.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000033.txt",
+      "bytes": 224,
+      "sha256": "03cf8dd8193a3874775dec6803a3e56b5fa6905f0aec6a73ebbdc0208504d351",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000033.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000034.txt",
+      "bytes": 223,
+      "sha256": "34482de88909159e27b01bb3a4da92ffb8cdffde18a725b2044bde5524ef3223",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000034.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000035.txt",
+      "bytes": 224,
+      "sha256": "0c5db5ad06a7d86c223de1df5cbf2b0c0d1da2d8890f7dd332739e99a3e3278c",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000035.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000036.txt",
+      "bytes": 225,
+      "sha256": "64986c3c0829e106225d12810d14ef6aaa442cb00cac446b5b1bd67e8accd98f",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000036.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000037.txt",
+      "bytes": 229,
+      "sha256": "59e11575beeb021f7fc1c0feea182e079d494f555a8467634f76ff8ca8db05d3",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000037.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000038.txt",
+      "bytes": 225,
+      "sha256": "87c4c28929001e777c324573d83e825ce6f85fcf523c63ab04d29105a76ab209",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000038.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000039.txt",
+      "bytes": 227,
+      "sha256": "4ebcc87cb852127c9a8f3f214324ad6b7e7d5c50a5e9d66f993b2dc8b4c20db5",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000039.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000040.txt",
+      "bytes": 224,
+      "sha256": "7c28910636e570b48c8fe22017e6817d67b79b78605662fe95c22f5c57995176",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000040.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000041.txt",
+      "bytes": 226,
+      "sha256": "642792b041af0892b01a400bd44174857f5baf6d6b9890f964559eb9666b7775",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000041.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000042.txt",
+      "bytes": 227,
+      "sha256": "efa5c8e82148e8204b24b12d2b8e611ce21fdd8e383eae1c54a3870ed6a62331",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000042.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000043.txt",
+      "bytes": 224,
+      "sha256": "984fa5312b30516c3d82b2c1d0d57f9a7180832602607315097e39a356c0338b",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000043.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000044.txt",
+      "bytes": 226,
+      "sha256": "af839d227ad3afc858682f659005e221741c6baa4b08d96a9d6f4c3a0de92016",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000044.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000045.txt",
+      "bytes": 226,
+      "sha256": "f0b2b9ec3c4dfdc0ea371d78768b67f509d9d765032b7a93a30dbefc02b7b5a9",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000045.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000046.txt",
+      "bytes": 225,
+      "sha256": "1a226bc9d2e9faea43c220ffb46ea9cb7787db25db6b90d6c427eeae4052b3b9",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000046.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000047.txt",
+      "bytes": 226,
+      "sha256": "00ffc09f85f4d1d751b8a2cc61adf8e1f24418c3f3f861a244735751dd0f15be",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000047.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000048.txt",
+      "bytes": 225,
+      "sha256": "6732349ccca3d889fa1e804fb0035e720b18f9fe9f3b60ed48158ea0b4ca5bf4",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000048.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000049.txt",
+      "bytes": 227,
+      "sha256": "c94af748ae89946d1677930db490a34229b91b24a507aff22e695ad113bb4668",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000049.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000050.txt",
+      "bytes": 226,
+      "sha256": "116689eb101e7750cc996de82fa717db68359913d65e5eb4b3288919ab5677f9",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000050.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000051.txt",
+      "bytes": 227,
+      "sha256": "2b92029962170991112ace1ab836ed21ef911247a5d189e91a7d797d8a91cefe",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000051.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000052.txt",
+      "bytes": 226,
+      "sha256": "8cc4ff3468341e0328c276bf845481deadcb4fcebe8673be19d17fc6590acc79",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000052.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000053.txt",
+      "bytes": 224,
+      "sha256": "feb49563be233fc09cb0ca23a8c467524cd1535f774d4c935394f4157d567734",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000053.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000054.txt",
+      "bytes": 225,
+      "sha256": "faf29eb82e42511d98b706091c58fbdf248f6d19b9a65e968b211efd45ece0db",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000054.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000055.txt",
+      "bytes": 225,
+      "sha256": "a915808001d4a674b51f63cf605b5d8113b40dcb37868ee100a16b966ef82400",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000055.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000056.txt",
+      "bytes": 225,
+      "sha256": "c021112a66f883dd3b744c5422bd1aa5cbf7eb580eb9c5e042242cdef4af6f9e",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000056.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000057.txt",
+      "bytes": 225,
+      "sha256": "ec59e7432a75848370f7750720953c0b0395f5b773b129092b9f3d64d06e6b6f",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000057.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000058.txt",
+      "bytes": 226,
+      "sha256": "95061e60fd05f904c11698bf230705f645f40694b8f9ef64955dc36cc95812dd",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000058.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000059.txt",
+      "bytes": 224,
+      "sha256": "8967df64f6d6644d09a79712bba4bcdf878d77f621cba72f333fb4b554e494fb",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000059.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000060.txt",
+      "bytes": 224,
+      "sha256": "2a174c46d29fc6056631827b3dbda73cca3463b130ad2af7348f6ca3e0f55bfc",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000060.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000061.txt",
+      "bytes": 225,
+      "sha256": "55476c71aa435526f54b8a41193eea483c2fa3c70f3eb7efe85e67a980dab4be",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000061.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000062.txt",
+      "bytes": 223,
+      "sha256": "dfe4b489d6def5e4b05779ed6b6827c7f78daea3cc280df8036ebb5271c258ed",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000062.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000063.txt",
+      "bytes": 224,
+      "sha256": "303d0198866bb2ce3bf3797f194a4a46710fd9ae648b64a147d0afcc3724fdb0",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000063.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000064.txt",
+      "bytes": 225,
+      "sha256": "c6aeb80ae6b694727c591f68896b063304ff43ca55c830842bd7643e3e9c9c31",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000064.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000065.txt",
+      "bytes": 226,
+      "sha256": "d307a51831a6461c820a6c5420d91d4cfaccb6921a90c712737ba4885025f7fa",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000065.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000066.txt",
+      "bytes": 225,
+      "sha256": "bec1a312f2f9be32466463ac329340bf2cdfbb9aba012481ebe1871a2402aead",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000066.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000067.txt",
+      "bytes": 220,
+      "sha256": "69cab103944338d3638c93f620cb413282914b7f2d48f2237821b155275618ba",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000067.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000068.txt",
+      "bytes": 225,
+      "sha256": "b7fb84ca2f5b7601c8c5c75a9f764184e80a74cc295a3a350794b243ee8883d8",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000068.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000069.txt",
+      "bytes": 225,
+      "sha256": "6abee51e805bcd27579a4a677b8741b3d2acda7ab28c57ec176f7c34f38f5042",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000069.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000070.txt",
+      "bytes": 225,
+      "sha256": "42d6d5ab1848f5a3b781623c845b98b649378b88184ab1a55affb46a41afe3a2",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000070.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000071.txt",
+      "bytes": 225,
+      "sha256": "cef538f358b3dd9f1096606185f96edebcf90fc32fab6c5c08f5d07b4321d309",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000071.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000072.txt",
+      "bytes": 222,
+      "sha256": "a6433e9b02a7ff4770bb0f7418343b7bd87b0719d690cf422efa07c3ea629404",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000072.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000073.txt",
+      "bytes": 223,
+      "sha256": "68072c257a1118c0c382615d2d40a4b6ec291da876cd0206348340269ed63780",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000073.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000074.txt",
+      "bytes": 225,
+      "sha256": "fd083735924d67e57234d20b765f67592db038362848d1f6e43cf92a5778704f",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000074.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000075.txt",
+      "bytes": 220,
+      "sha256": "ec4d7163872d3b7fef4669192df1c5ddfbe674199108275dd680fb4e7a288abe",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000075.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000076.txt",
+      "bytes": 224,
+      "sha256": "f51ebc2f6cd39f31a428b628eab968e2ac155a4286303380b46a679a706e13d4",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000076.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000077.txt",
+      "bytes": 225,
+      "sha256": "eef51dce8af505142ef4450475a5206a008bf66ea198fbe48b8a0b6dff688a67",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000077.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000078.txt",
+      "bytes": 225,
+      "sha256": "17bf2a6e77a513dce7a708b059e031471b5d4d055662133bb02124d4bb5293e5",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000078.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000079.txt",
+      "bytes": 224,
+      "sha256": "84e21bf02485e00c6623e64d5258bbb9f2f053ba772f9c138fa5e4d12dc0c6e9",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000079.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000080.txt",
+      "bytes": 226,
+      "sha256": "99874590a9a40710aff30587e9eff2280706e124001088902fcc2a03b6a5eb46",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000080.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000081.txt",
+      "bytes": 224,
+      "sha256": "db51c5705fb0f0675734ba476c54eff185d8465a2e72f3fd55a7d6b083a5745b",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000081.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000082.txt",
+      "bytes": 224,
+      "sha256": "259d2b0476d97297b4d3034f316d1bf3c88b0e249e4bc6904fdefb1acc453f5d",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000082.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000083.txt",
+      "bytes": 225,
+      "sha256": "e241d37512eeec87b72aeacd3993862b3d1fe9b8156e7a3443e0bc04c0ac6bdf",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000083.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000084.txt",
+      "bytes": 225,
+      "sha256": "7d7fb3d97ef09c5a27a2eaa08524c87d8490be26a1c6f2f4107075057bce12d5",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000084.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000085.txt",
+      "bytes": 221,
+      "sha256": "53bba9e324481c8c8a6ad6e928647fef40632c60e753ce14000a6c2a96a58152",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000085.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000086.txt",
+      "bytes": 224,
+      "sha256": "86ec64f61211021315d4a404b121d6a990e6b8a0e32c11b4c18f8ec4d14522aa",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000086.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000087.txt",
+      "bytes": 224,
+      "sha256": "8da95f3280b24837f4fe5c8ad617f78f4717176e75a3a600c6a475efbbbae89e",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000087.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000088.txt",
+      "bytes": 225,
+      "sha256": "efd40d6af3606ed6e8c52cf6e956a052f253518f415dd08fec5cb51dfd4d1008",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000088.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000089.txt",
+      "bytes": 224,
+      "sha256": "7cf8b738c490f04269fd702d5e26bb305f2acd9ac9beb2ca73e1887e78d9a06d",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000089.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000090.txt",
+      "bytes": 225,
+      "sha256": "d852ee4bc0bc5a87520b6b6d260937ea28292c611de7fce6992583358e2ad6d0",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000090.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000091.txt",
+      "bytes": 224,
+      "sha256": "e27648dc0a35ec2a2a11aab810a2020194733a62d3448f7227aadcba8575fe68",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000091.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000092.txt",
+      "bytes": 224,
+      "sha256": "48c7f43fcfe091fdf54b7b6d772dbae91055515e2bf10936d1ab65d387d9b6dc",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000092.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000093.txt",
+      "bytes": 224,
+      "sha256": "5927bc0599bca620e72267207958a80a23a0587aebe1a3a0f54df75e9b51e4ba",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000093.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000094.txt",
+      "bytes": 224,
+      "sha256": "9870d37edf34377a7ad1b19a0b7ecc6e9a621961a3a81c0e6b9448aea6f2f0dc",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000094.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000095.txt",
+      "bytes": 225,
+      "sha256": "f897efdc37eb874a9d9837985158e8ac5fcb805268787eef4fdd7015d2b87784",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000095.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000096.txt",
+      "bytes": 226,
+      "sha256": "4ca34ec9a41dcf87179670fa05c859aacaa46ffd53077722bc3ba8c46633a013",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000096.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000097.txt",
+      "bytes": 226,
+      "sha256": "1dcf713e2d359d0ea2cb96ca713c1c640043677bb36fc38e6680071bb14fff88",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000097.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000098.txt",
+      "bytes": 223,
+      "sha256": "f01b8f5ecf303e442a21d2cdde370ad7e3705f1a1c87ad0e76e62690bc8f9b4c",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000098.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/data/0000000099.txt",
+      "bytes": 224,
+      "sha256": "83e15a5a5d963d29af12d4c7d532d7bf14affe95e910504492b15d27425fea11",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\data\\0000000099.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/dataformat.txt",
+      "bytes": 530,
+      "sha256": "e63ab7c0d11bc65184a4bfb280e0d9c64598c572ff5083f99ee0b05088ac4278",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\dataformat.txt"
+    },
+    {
+      "path": "datas/clear_reference/labeled/novatel/timestamps.txt",
+      "bytes": 3000,
+      "sha256": "c7b412803f104c99c1bd1e5ca23f9c63d5a0302dd1ce8c2dbdcf995b07e47b6f",
+      "category": "clear_raw",
+      "original_source": "D:\\Desktop\\每日任务\\2026-11-26\\CADC0027深度学习车道识别\\clear_reference\\labeled\\novatel\\timestamps.txt"
+    },
+    {
+      "path": "datas/clear_assistance/reference/road_frame.json",
+      "bytes": 556,
+      "sha256": "ea795e12085488d3462632a8bf23975203c04626c81358434e755f0fbeeda3e8",
+      "category": "clear_reference",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-03\\cadc_clear_validation\\reference\\road_frame.json"
+    },
+    {
+      "path": "datas/clear_assistance/reference/paired_poses.npz",
+      "bytes": 26372,
+      "sha256": "88a7ffbcc2670b49ae14c6cd91f7e4dc4bb82b0d26a036370c2d3d3d1df7b21c",
+      "category": "clear_reference",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-03\\cadc_clear_validation\\reference\\paired_poses.npz"
+    },
+    {
+      "path": "datas/clear_assistance/reference/visible_paint_points.csv",
+      "bytes": 220153,
+      "sha256": "458d33df7c14cb0902dd8d468d4342e16ae5eb5c836b10a8d4e58ebb89bce885",
+      "category": "clear_reference",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-03\\cadc_clear_validation\\reference\\visible_paint_points.csv"
+    },
+    {
+      "path": "datas/clear_assistance/reference/visible_paint_polylines.json",
+      "bytes": 434332,
+      "sha256": "622a8495e12b752a2a766c10a2ff7af09a1ac7d34709bf26c01db9ee93ff983d",
+      "category": "clear_reference",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-03\\cadc_clear_validation\\reference\\visible_paint_polylines.json"
+    },
+    {
+      "path": "datas/clear_assistance/reference/clear_visible_yellow_reference.csv",
+      "bytes": 19141,
+      "sha256": "4bacf2461b1fb410253052eab404e5630b631a0dffca552bee7fe0a1ea320aea",
+      "category": "clear_reference",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-03\\cadc_clear_validation\\reference\\clear_visible_yellow_reference.csv"
+    },
+    {
+      "path": "datas/clear_assistance/reference/reference_metadata.json",
+      "bytes": 2596,
+      "sha256": "5d67758ec1d616cb40b94b0ea3e6220e19e0c18fa7dfb94cbf83d739a0c78544",
+      "category": "clear_reference",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-03\\cadc_clear_validation\\reference\\reference_metadata.json"
+    },
+    {
+      "path": "datas/clear_assistance/reference/clear_road_planes.json",
+      "bytes": 20654,
+      "sha256": "033eab1af66b50afbf45ef7e54fb5ac398633c696d6d43ed4c8fa30c23ac855a",
+      "category": "clear_reference",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-03\\cadc_clear_validation\\reference\\clear_road_planes.json"
+    },
+    {
+      "path": "datas/clear_assistance/reference/static_lidar_alignment_check.json",
+      "bytes": 1117,
+      "sha256": "d4f1a4e037d7c31ebea360fcac1c1b50edc257166712af2ec0f76eed07bb32fd",
+      "category": "clear_reference",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-03\\cadc_clear_validation\\reference\\static_lidar_alignment_check.json"
+    },
+    {
+      "path": "datas/clear_assistance/labels/calibration.csv",
+      "bytes": 3474,
+      "sha256": "45430b5a78b0f1f6f8c9dcea1a19f7ace30dc0b7658a8e39e4ece6b863a897bf",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/calibration_per_frame_samples.csv",
+      "bytes": 16127,
+      "sha256": "f8f309d0cf4e2d78c7992b8beb4fac38c5f218e5c13d5db8008b754b57f5c319",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration_per_frame_samples.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/calibration_raw_points.csv",
+      "bytes": 89230,
+      "sha256": "3e1a83552380b660ebd314634e36bab8d7751e5f1595b73f56211a40220458b8",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration_raw_points.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/calibration_supported.csv",
+      "bytes": 3392,
+      "sha256": "029bfb0e7e2704c1333b04699708b97eb7905e751842877cf89a7b9aa913e559",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\calibration_supported.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/clear_road_planes.json",
+      "bytes": 20864,
+      "sha256": "2305dff926ae57aa90f0cab1bbcba388979be4fdc8a34d137bbbacd23692bbb3",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\clear_road_planes.json"
+    },
+    {
+      "path": "datas/clear_assistance/labels/frame_point_counts.csv",
+      "bytes": 455,
+      "sha256": "333ccd6d442d2eaeec19344454c16186409af21c9b78223f0bfb31c986543e75",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\frame_point_counts.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/manifest.json",
+      "bytes": 10260,
+      "sha256": "d121e9faa6ce3aab9f834ca987e7a18283c0029d1793e09c91f1bf41a6a54a9d",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\manifest.json"
+    },
+    {
+      "path": "datas/clear_assistance/labels/metadata.json",
+      "bytes": 21184,
+      "sha256": "9c103db6055fc470dc67a55617cb3e041fb8a400a5128782ed7b3450d3658cd6",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\metadata.json"
+    },
+    {
+      "path": "datas/clear_assistance/labels/raw_color_peaks_with_geometry_status.json",
+      "bytes": 1110143,
+      "sha256": "c70a9f924c8764d6c421061f6edce7d5200967a9860e7e22b92a2a02707b185d",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\raw_color_peaks_with_geometry_status.json"
+    },
+    {
+      "path": "datas/clear_assistance/labels/raw_points_grouped.json",
+      "bytes": 1157681,
+      "sha256": "0a471bb86b01bc34b89743073420eee319f8cf56cd8c8ddf5d4bac42c99281cc",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\raw_points_grouped.json"
+    },
+    {
+      "path": "datas/clear_assistance/labels/raw_projected_points.csv",
+      "bytes": 463839,
+      "sha256": "6c6d06739b58b7860c931ff80a5cb55e88e01c474e8a6f6619863e067d3c8291",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\raw_projected_points.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/test.csv",
+      "bytes": 5517,
+      "sha256": "e57fce6b66ea7dfd0e5120b0b79c3ed883c054b833016e9156ca95abee8d13c8",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\test.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/test_per_frame_samples.csv",
+      "bytes": 21929,
+      "sha256": "bafc7959b9018609f3bfdc8487b959c57b0d5a94a42d9fe453ccaa2a0d121f7e",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\test_per_frame_samples.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/test_raw_domain_revision.json",
+      "bytes": 2110,
+      "sha256": "95c520a3b135dbf726148d042ee6dcb3cb21434372d818a8acac621e6615cb7f",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\test_raw_domain_revision.json"
+    },
+    {
+      "path": "datas/clear_assistance/labels/test_raw_points.csv",
+      "bytes": 148144,
+      "sha256": "385e028fe623906b874cf0fd6d697a5e3052c8a709ff1715eee62846a9e3ae5e",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\test_raw_points.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/test_supported.csv",
+      "bytes": 5443,
+      "sha256": "bbd7931f3b7dc9a93b3b51d2d48409b193c5360ebf5f952c66fd67b61999f14e",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\test_supported.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/train.csv",
+      "bytes": 13906,
+      "sha256": "4f162ec7ba72a9fec0ebb8357c980618c7d15b8bb4e145384aa7d70258a8016e",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/train_per_frame_samples.csv",
+      "bytes": 40763,
+      "sha256": "b1410ade03464e5e0c782a65102e65d085eec85a3e05ad3cb1be7027c6b5104c",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train_per_frame_samples.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/train_raw_points.csv",
+      "bytes": 226895,
+      "sha256": "fee5ec62e71873d9f208e0b656b89c430679ca240674679fc646ee21c178bd88",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train_raw_points.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/train_supported.csv",
+      "bytes": 12345,
+      "sha256": "0894dfac3e1d1b12ad50c15f80a8ac34e83d4456426d0c15f54be27f3c17809d",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train_supported.csv"
+    },
+    {
+      "path": "datas/clear_assistance/labels/verification.json",
+      "bytes": 950,
+      "sha256": "a4bbb028b094f90710aac1b3c73c9d0fe333f40e592e724f3d21abbc3841958c",
+      "category": "clear_spatial_split",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\verification.json"
+    },
+    {
+      "path": "datas/clear_assistance/filter/frozen_prior.json",
+      "bytes": 1231,
+      "sha256": "e05050a47f8b4389e1786caa34b471a154ecd67d4cd41e9ed841ca87636ed905",
+      "category": "frozen_clear_prior",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\filter\\frozen_prior.json"
+    },
+    {
+      "path": "datas/clear_assistance/filter/model.json",
+      "bytes": 3679,
+      "sha256": "47d80ad76a1eed0b5b8f6162e4716a5dabbfd85894a39ef9a833f7439964b9a9",
+      "category": "frozen_clear_prior",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\filter\\model.json"
+    },
+    {
+      "path": "datas/clear_assistance/filter/calibration.json",
+      "bytes": 1675,
+      "sha256": "691c3170148fbb6c2e32c56c75b8640b4b29b5fcb12922d14c0b989c9ae7dc78",
+      "category": "frozen_clear_prior",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\filter\\calibration.json"
+    },
+    {
+      "path": "datas/clear_assistance/filter/training_diagnostics.json",
+      "bytes": 981,
+      "sha256": "5f7bfe6ea0bd87b26d6e5b0587b89b538d9472cc23317f15483d1769e441b3f6",
+      "category": "frozen_clear_prior",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\filter\\training_diagnostics.json"
+    },
+    {
+      "path": "datas/clear_assistance/filter/training_q_profile.csv",
+      "bytes": 4051,
+      "sha256": "fa2a3f105b81e9fbd56ecf0a12b7002519aeb98552cf3b4d7e299a7e5b8c2420",
+      "category": "frozen_clear_prior",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\filter\\training_q_profile.csv"
+    },
+    {
+      "path": "datas/clear_assistance/filter/training_innovations.csv",
+      "bytes": 7784,
+      "sha256": "ad6e32e013e11824dc1070157c6e536a165091d5d9f931a519f6dd63956b734c",
+      "category": "frozen_clear_prior",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\filter\\training_innovations.csv"
+    },
+    {
+      "path": "datas/clear_assistance/filter/frozen_interface.json",
+      "bytes": 1149,
+      "sha256": "8f362f925a08e4c3a8744da2c50441d1ee1b04401819c3ebccc0ff1cd22a54e0",
+      "category": "frozen_clear_prior",
+      "original_source": "D:\\Desktop\\每日任务\\2026-12-04\\cadc_clear_assisted\\filter\\frozen_interface.json"
+    },
+    {
+      "path": "datas/clear_assistance/prior_scope.json",
+      "bytes": 1071,
+      "sha256": "b1f1d12f8adab49b3f46810b7673814417a23f1674fdfd69dd2dfec690719156",
+      "category": "prior_scope"
+    },
+    {
+      "path": "datas/clear_assistance/reference/clear_paint_search_corridors.json",
+      "bytes": 759,
+      "sha256": "509e5b428865928511c7467e4e17113b9350ce7335c1c09e91e41ec5a80eb2a3",
+      "category": "clear_search_corridors"
+    }
+  ],
+  "observation_cache_note": "The duplicate historical cache is archived; current observations are rebuilt in datas/derived/preparation/observations."
+}

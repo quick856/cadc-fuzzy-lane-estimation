@@ -1,0 +1,42 @@
+{
+  "anchor_s": -4.25,
+  "state_mean3": [
+    2.0216700684762534,
+    -0.05597592071491228,
+    -0.012189105722977506
+  ],
+  "state_cov3x3": [
+    [
+      0.002503365105755006,
+      0.000625057815540881,
+      6.617649339908846e-05
+    ],
+    [
+      0.000625057815540881,
+      0.00022472643449942376,
+      2.7453798755902484e-05
+    ],
+    [
+      6.617649339908846e-05,
+      2.7453798755902484e-05,
+      3.5777986985727493e-06
+    ]
+  ],
+  "q": 0.0,
+  "calibration_scale": 0.1977611977016322,
+  "train_R_m2": 0.014894421249195926,
+  "gaussian_z90": 1.6448536269514722,
+  "calibration_q90_standardized": 0.32528822330979684,
+  "state_units": [
+    "m",
+    "dimensionless",
+    "m^-1"
+  ],
+  "q_units": "m^-3",
+  "scale_usage": "half_width = gaussian_z90 * calibration_scale * sqrt(state_position_variance + train_R_m2)",
+  "calibration_scope": "prior_only; no finite-sample coverage guarantee; not a calibrated snowy-update tracker",
+  "training_model_sha256": "47d80ad76a1eed0b5b8f6162e4716a5dabbfd85894a39ef9a833f7439964b9a9",
+  "calibration_sha256": "029bfb0e7e2704c1333b04699708b97eb7905e751842877cf89a7b9aa913e559",
+  "test_labels_read": false,
+  "point_prediction_shift": 0.0
+}

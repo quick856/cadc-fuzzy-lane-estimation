@@ -1,0 +1,45 @@
+{
+  "anchor_s": -4.25,
+  "posterior_state": [
+    2.0216700684762534,
+    -0.05597592071491228,
+    -0.012189105722977506
+  ],
+  "posterior_cov": [
+    [
+      0.002503365105755006,
+      0.000625057815540881,
+      6.617649339908846e-05
+    ],
+    [
+      0.000625057815540881,
+      0.00022472643449942376,
+      2.7453798755902484e-05
+    ],
+    [
+      6.617649339908846e-05,
+      2.7453798755902484e-05,
+      3.5777986985727493e-06
+    ]
+  ],
+  "q": 0.0,
+  "R": 0.014894421249195926,
+  "state_definition": [
+    "y(s_anchor)",
+    "dy/ds(s_anchor)",
+    "d2y/ds2(s_anchor)"
+  ],
+  "empirical_scale90": 0.1977611977016322,
+  "absolute_standardized_residual_quantile90": 0.32528822330979684,
+  "gaussian_z90": 1.6448536269514722,
+  "frozen_model_sha256": "47d80ad76a1eed0b5b8f6162e4716a5dabbfd85894a39ef9a833f7439964b9a9",
+  "calibration_sha256": "029bfb0e7e2704c1333b04699708b97eb7905e751842877cf89a7b9aa913e559",
+  "valid_for": "prior_only",
+  "calibration_labels_are_not_KF_updates": true,
+  "no_test_read": true,
+  "prediction_domain_s_m": [
+    0.0,
+    6.5
+  ],
+  "prediction_spacing_m": 0.25
+}

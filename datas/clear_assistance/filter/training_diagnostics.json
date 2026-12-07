@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "polynomial_origin_transport_max_error": 2.220446049250313e-16,
+    "process_covariance_semigroup_max_error": 1.734723475976807e-18,
+    "positive_and_negative_distance_Q_psd": true,
+    "Joseph_update_psd": true,
+    "zero_innovation_keeps_mean": true
+  },
+  "R_floor_m2": 0.014450162027086981,
+  "training_scatter_sigma_range_m": [
+    0.029860358812059278,
+    0.3636524510250878
+  ],
+  "training_scatter_sigma_median_m": 0.12015194830411219,
+  "training_standardized_innovation_rms": 0.30065277648136596,
+  "model_sha256": "47d80ad76a1eed0b5b8f6162e4716a5dabbfd85894a39ef9a833f7439964b9a9",
+  "predictions_raw_sha256": "9b04c51bdbd569bd20f24734d0d00ae93e489332dfc78b9a478754008166aecc",
+  "forecast_rows": 27,
+  "forecast_max_distance_m": 10.75,
+  "input_files_opened": [
+    "D:\\Desktop\\\u6bcf\u65e5\u4efb\u52a1\\2026-12-04\\cadc_clear_assisted\\inventory\\labels\\train_supported.csv"
+  ],
+  "no_calibration_or_test_input": true
+}
